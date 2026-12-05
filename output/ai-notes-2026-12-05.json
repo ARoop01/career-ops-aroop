@@ -1,0 +1,89 @@
+{
+ "https://www.google.com/about/careers/applications/jobs/results/122014095221105350-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Google Careers site, Google account + form"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Google Careers site, Google account + form"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/125395708730581702-data-engineer": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Google Careers site, Google account + form"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/93716158804304582-cloud-web-application-engineer": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Google Careers site, Google account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=145881": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=145704": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=141086": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=145518": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=146584": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=145892": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=140955": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=146562": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=146560": {
+  "note": "JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "IBM careers site, account + form"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557041948&domain=microsoft.com": {
+  "note": "'Software Engineer II' is usually a 2+ year level; JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Microsoft careers site, account + form"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557106306&domain=microsoft.com": {
+  "note": "'Software Engineer II' is usually a 2+ year level; JD could not be read from the cloud scanner; open it and check the years of experience before applying.",
+  "how_to_apply": "Microsoft careers site, account + form"
+ },
+ "https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde": {
+  "fit": 1.5,
+  "note": "Requires 3+ years of non-internship software development experience. Not a fresher role; skip.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde": {
+  "fit": 1.5,
+  "note": "Requires 3+ years of non-internship software development experience. Not a fresher role; skip.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-nexaora1795698961": {
+  "fit": 1.5,
+  "note": "RED FLAG: the company describes itself as an ed-tech that runs paid-style 'curated programs' to get freshers jobs. Likely a training/placement program, not a real analyst job. Verify before applying; never pay a fee.",
+  "how_to_apply": "Internshala 1-click (logged in)"
+ },
+ "https://internshala.com/job/detail/fresher-remote-data-analyst-job-at-skipto-ai-international-private-limited1792042502": {
+  "fit": 3.0,
+  "note": "Deadline is TODAY (5 Dec). Power BI/Excel/SQL dashboards fit you well, but it also asks for Articulate Storyline (e-learning) and data entry; pay range starts at 2.0 LPA.",
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "pitch": "At the National Informatics Centre I turned 10,000+ public social-media comments into dashboards tracking 15+ metrics for decision-makers, and automated the data collection with a scraping pipeline that cut manual effort by 85%. I work daily with Python, SQL, Excel and Power BI, and I'm completing ExcelR's Data Scientist program (NASSCOM & IIT Jammu). I enjoy cleaning messy data, finding the trend that matters and presenting it simply, which is exactly what your conversion and retention dashboards need. I learn new tools quickly and would pick up Articulate Storyline fast."
+ },
+ "https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-vitrina-ai1795692537": {
+  "fit": 3.8,
+  "note": "Real product company (AI for the film/TV supply chain). Good fit: dashboards, analysis, user feedback. Shortlisting is by an assignment, not by CV.",
+  "how_to_apply": "Assignment: sign up free at app.vitrina.ai, use their AI (VIQI) on a real industry question, submit 3 key findings",
+  "pitch": "I like turning raw data and user feedback into clear decisions. At the National Informatics Centre I analysed 10,000+ public comments with an NLP pipeline and built dashboards for 15+ metrics that leadership used to read public sentiment. I have also built full products end to end (a telehealth platform and an offline-first finance app), so I understand how requirements become features. For this role I will test VIQI on a real streaming-market question and share three specific, evidence-backed findings."
+ }
+}
