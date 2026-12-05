@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Daily job report for career-ops: reads data/pipeline.md + data/scan-history.tsv,
+writes output/jobs-YYYY-MM-DD.xlsx with sheets "New today" and "All open".
+Contacts are LinkedIn search links (nothing is scraped) plus a draft note you send yourself."""
+import csv, datetime, os, re, sys, urllib.parse
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment
+from openpyxl.worksheet.datavalidation import DataValidation
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+today = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
+
+def category(t):
+    t = t.lower()
+    if re.search(r'data (analy|scien)|analytics|business analyst|power ?bi|\bsql\b|\bmis\b|\bbi\b|reporting analyst|research analyst', t): return 'Data / Analyst', 3.0
+    if re.search(r'food|clinical|equity|trading|investment|risk|finance|sales|marketing|performance analyst \(match', t): return 'Other', 0.5
+    if re.search(r'\bai\b|\bml\b|machine learning|artificial|\bnlp\b|\bllm\b|gen ?ai|computer vision', t): return 'AI / ML', 2.5
+    if re.search(r'\bqa\b|test|quality', t): return 'QA / Testing', 1.5
+    if re.search(r'develop|engineer|stack|programmer|software|backend|frontend|web|\bapp\b|java|python|react|node|devops|cloud', t): return 'Software / Dev', 2.0
+    return 'Other', 0.5
+
+def loc_score(l):
+    if re.search(r'noida|bhubaneswar', l, re.I): return 1.0
+    if re.search(r'work from home|remote', l, re.I): return 0.8
+    if re.search(r'delhi|gurgaon|gurugram|ghaziabad|faridabad', l, re.I): return 0.7
+    return 0.0
+
+def lpa(s):
+    m = re.match(r'(\d+)-(\d+)', s or '')
+    return (int(m[1]) / 1e5, int(m[2]) / 1e5) if m else (None, None)
+
+def li(company, extra):
+    return 'https://www.linkedin.com/search/results/people/?' + urllib.parse.urlencode({'keywords': f'{company} {extra}'})
+
+def mailto(addr, role, company):
+    subj = f'Application: {role} - Aroop Pradhan (B.Tech 2026)'
+    body = (f'Dear Hiring Team,\n\nI would like to apply for the {role} role at {company}. I am a 2026 B.Tech '
+            f'(Computer and Communication Engineering) graduate from Manipal University Jaipur. During my internship at '
+            f'the National Informatics Centre I built an NLP pipeline that classified 10,000+ public comments and '
+            f'dashboards for 15+ metrics, and I have built ML and full-stack projects (github.com/ARoop01).\n\n'
+            f'My resume is attached. I would be glad to discuss how I can contribute.\n\nRegards,\nAroop Pradhan\n'
+            f'arooppradhan01@gmail.com | linkedin.com/in/aroop-pradhan')
+    return 'mailto:' + addr + '?' + urllib.parse.urlencode({'subject': subj, 'body': body}, quote_via=urllib.parse.quote)
+
+def note(role, company):
+    msg = (f"Hi! I'm Aroop, a 2026 B.Tech grad. At NIC I built an NLP pipeline that analysed 10,000+ public comments "
+           f"and dashboards for 15+ metrics. I'm interested in the {role} role at {company} and would love to connect.")
+    return msg if len(msg) <= 300 else msg[:297] + '...'
+
+first_seen, portal = {}, {}
+with open(os.path.join(ROOT, 'data/scan-history.tsv'), newline='') as f:
+    for r in csv.DictReader(f, delimiter='\t'):
+        first_seen.setdefault(r['url'], r['first_seen'])
+        portal.setdefault(r['url'], r['portal'])
+SMALL_BOARDS = ('internshala',)   # aggregator boards: mostly small local companies
+
+import json
+ai = {}
+ai_path = os.path.join(ROOT, f'output/ai-notes-{today}.json')
+if os.path.exists(ai_path):
+    ai = json.load(open(ai_path))   # {url: {"fit": 4.2, "note": "...", "contact": "Name, Title", "contact_url": "..."}}
+
+rows = []
+for line in open(os.path.join(ROOT, 'data/pipeline.md')):
+    if not line.startswith('- [ ] '): continue
+    p = [x.strip() for x in line[6:].split(' | ')]
+    if len(p) < 4: continue
+    url, company, role, loc = p[:4]
+    sal = next((x for x in p[4:] if 'INR' in x), '')
+    small = portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url
+    wfh = bool(re.search(r'work from home|remote', loc, re.I))
+    if small and not wfh:
+        continue   # rule: small/local companies only when the job is work-from-home
+    ctype = 'Small company (WFH)' if small else 'Established'
+    cat, w = category(role)
+    lo, hi = lpa(sal)
+    score = w + loc_score(loc) + (1.0 if ctype == 'Established' else 0) + (0.5 if hi and hi >= 4 else -0.5 if hi and hi < 3 else 0)
+    prio = 'High' if score >= 4.0 else 'Medium' if score >= 2.5 else 'Low'
+    rows.append(dict(ctype=ctype, prio=prio, score=round(score, 1), role=role, company=company, cat=cat, loc=loc,
+                     sal=f'{lo:.1f}-{hi:.1f}' if lo is not None else '', seen=first_seen.get(url, ''), url=url, ai=ai.get(url, {})))
+rows.sort(key=lambda r: (-r['score'], r['company']))
+
+HEAD = ['Priority', 'Score', 'AI fit (1-5)', 'AI note', 'Suggested contact', 'Role', 'Company', 'Company type', 'Category', 'Location', 'Salary (LPA)', 'First seen', 'Apply link',
+        'How to apply', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',
+        'Find recruiter/HR (LinkedIn)', 'Find team members (LinkedIn)', 'Outreach draft (you send it)', 'My status', 'Notes']
+fill = {'High': 'C6EFCE', 'Medium': 'FFEB9C', 'Low': 'F2F2F2'}
+
+def sheet(ws, data):
+    ws.append(HEAD)
+    for c in ws[1]:
+        c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='305496')
+    team = lambda cat: 'data analyst' if cat == 'Data / Analyst' else 'machine learning' if cat == 'AI / ML' else 'engineer'
+    for r in data:
+        a = r['ai']
+        how = a.get('how_to_apply') or ('Internshala: 1-click apply when logged in' if r['ctype'] != 'Established' else 'Company careers site (account needed)')
+        ws.append([r['prio'], r['score'], a.get('fit', ''), a.get('note', ''), a.get('contact', ''), r['role'], r['company'], r['ctype'], r['cat'], r['loc'], r['sal'], r['seen'], 'Apply',
+                   how, a.get('hr_email', ''), 'Draft email' if a.get('hr_email') else '', 'Open CV' if a.get('cv_path') else '',
+                   'Search', 'Search', note(r['role'], r['company']), 'To review', ''])
+        i = ws.max_row
+        if a.get('contact_url'): ws.cell(i, 5).hyperlink = a['contact_url']
+        ws.cell(i, 13).hyperlink = r['url']
+        links = [13, 18, 19]
+        if a.get('hr_email'):
+            ws.cell(i, 16).hyperlink = mailto(a['hr_email'], r['role'], r['company']); links.append(16)
+        if a.get('cv_path'):
+            ws.cell(i, 17).hyperlink = a['cv_path']; links.append(17)
+        ws.cell(i, 18).hyperlink = li(r['company'], 'recruiter OR HR OR talent')
+        ws.cell(i, 19).hyperlink = li(r['company'], team(r['cat']))
+        for col in links: ws.cell(i, col).font = Font(color='0563C1', underline='single')
+        ws.cell(i, 1).fill = PatternFill('solid', fgColor=fill[r['prio']])
+        for col in (4, 20): ws.cell(i, col).alignment = Alignment(wrap_text=True, vertical='top')
+    dv = DataValidation(type='list', formula1='"To review,Applied,Messaged,Interview,Rejected,Skip"', allow_blank=True)
+    ws.add_data_validation(dv); dv.add(f'U2:U{max(ws.max_row, 2)}')
+    for col, wd in zip('ABCDEFGHIJKLMNOPQRSTUV', [9, 6, 8, 40, 22, 40, 26, 18, 15, 18, 12, 11, 8, 30, 26, 14, 10, 14, 14, 60, 12, 25]):
+        ws.column_dimensions[col].width = wd
+    ws.freeze_panes = 'G2'; ws.auto_filter.ref = ws.dimensions
+
+wb = Workbook()
+new = [r for r in rows if r['seen'] == today]
+ws = wb.active; ws.title = 'New today'; sheet(ws, new)
+sheet(wb.create_sheet('All open'), rows)
+os.makedirs(os.path.join(ROOT, 'output'), exist_ok=True)
+out = os.path.join(ROOT, f'output/jobs-{today}.xlsx')
+wb.save(out)
+print(f'{out}: {len(new)} new today, {len(rows)} open, '
+      f'{sum(r["prio"] == "High" for r in new)} high-priority new')

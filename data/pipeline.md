@@ -1,0 +1,139 @@
+# Pipeline — Pending URLs
+
+Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
+
+## Pending
+
+- [ ] https://internshala.com/job/detail/ai-generalist-job-in-delhi-at-team-car-delight1795942449 | Team Car Delight | AI Generalist | Delhi | 200000-250000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-executive-job-in-noida-at-phoneme-solutions1796370702 | Phoneme Solutions | Artificial Intelligence (AI) Executive | Noida | 330000-660000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-film-production-trainee-job-in-delhi-at-delhi-film-academy1796328718 | Delhi Film Academy | Film Production Trainee | Delhi | 260000-540000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-creative-designer-job-in-delhi-at-ayurveda-house-private-limited1794910994 | Ayurveda House Private Limited | AI Creative Designer | Delhi | 250000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-video-editor-job-in-delhi-at-ayurveda-house-private-limited1794998649 | Ayurveda House Private Limited | AI Video Editor | Delhi | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/trainee-equity-trading-desk-job-in-greater-noida-west-at-phoneme-solutions1796214943 | Phoneme Solutions | Trainee - Equity Trading Desk | Greater Noida West | 320000-530000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-hospitality-trainee-job-in-gurgaon-at-hostie-holiday-homes-private-limited1796282525 | Hostie Holiday Homes Private Limited | Hospitality Trainee | Gurgaon | 200000-250000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-business-research-trainee-job-in-delhi-at-sahil-narula1796193511 | Sahil Narula | Business Research Trainee | Delhi | 200000-200002 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/test-automation-engineer-playwright-cypress-job-in-multiple-locations-at-appquarterz-technologies1796284904 | AppQuarterz Technologies | Test Automation Engineer (Playwright/Cypress) | Faridabad | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/investment-banking-analyst-job-in-gurgaon-at-ella-advisory-services-llp1795673615 | Ella Advisory Services LLP | Investment Banking Analyst | Gurgaon | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-content-e-commerce-management-trainee-job-in-delhi-at-vt-gems1795694202 | VT Gems | Content & E-commerce Management Trainee | Delhi | yrs: unread
+
+- [ ] https://internshala.com/job/detail/data-analytics-executive-job-in-gurgaon-at-bizloan-private-limited1794489291 | Bizloan Private Limited | Data Analytics Executive | Gurgaon | 250000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-quickhyre1795583748 | QuickHyre | Data Analytics Associate | Work from home | 2400000-2700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-nexaora1795698961 | Nexaora | Data Analytics Associate | Work from home | 550000-650000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-data-analyst-job-at-skipto-ai-international-private-limited1792042502 | Skipto Ai International Private Limited | Data Analyst | Work from home | 202900-605000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-mern-stack-job-at-skipto-ai-international-private-limited1792042207 | Skipto Ai International Private Limited | Full Stack Developer (MERN Stack) | Work from home | 210000-650000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-data-scientist-job-in-multiple-locations-at-softsensorai1795666664 | SoftSensor.ai | Associate Data Scientist | Gurgaon | 500000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/software-tester-qa-job-in-noida-at-vortexwebae1794814346 | Vortexweb.ae | Software Tester (QA) | Noida | 240324-334436 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-junior-qa-engineer-job-at-inspektlabs-incorporation1794989536 | Inspektlabs Incorporation | Junior QA Engineer | Work from home | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-associate-data-scientist-job-at-simpli-intern1794218037 | Simpli Intern | Associate Data Scientist | Work from home | 210000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-data-analyst-odia-oriya-speaker-job-at-peroptyx1795783917 | Peroptyx (Castlebar, Ireland) | Data Analyst (Odia/Oriya Speaker) | Work from home | 360000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/risk-operations-analyst-job-in-noida-at-quantglobal1796101307 | QuantGlobal | Risk Operations Analyst | Noida | 230000-560000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/business-analyst-job-in-gurgaon-at-1digitalstack1795582491 | 1DigitalStack | Business Analyst | Gurgaon | 400000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-vitrina-ai1795692537 | Vitrina AI | Business Analyst | Work from home | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-performance-analyst-job-at-clip901794483612 | Clip90 (London, United Kingdom) | Football Performance Analyst (Match Tagging And Video Clipping) | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-junior-machine-learning-executive-job-at-quickhyre1796195631 | QuickHyre | Junior Machine Learning Executive | Work from home | 3500000-4500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-ai-research-associate-experimentation-with-ai-browser-job-at-marpu-foundation1796183804 | Marpu Foundation | AI Research Associate (Experimentation With AI Browser) | Work from home | 900000-1450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-artificial-intelligence-ai-associate-job-at-echotalk1795500117 | Echotalk | Artificial Intelligence (AI) Associate | Work from home | 600000-1200000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-artificial-intelligence-ai-executive-job-at-s7works1795272658 | S7works | Junior Artificial Intelligence (AI) Executive | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-artificial-intelligence-ai-executive-job-at-simpli-intern1794813575 | Simpli Intern | Artificial Intelligence (AI) Executive | Work from home | 230000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-artificial-intelligence-ai-specialist-job-at-red-crystal1794482670 | Red Crystal | Artificial Intelligence (AI) Specialist | Work from home | 200000-480000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-artificial-intelligence-ai-executive-job-at-appsarmy1794391469 | AppsArmy | Artificial Intelligence (AI) Executive | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-artificial-intelligence-ai-executive-job-at-quickhyre1795334427 | QuickHyre | Artificial Intelligence (AI) Executive | Work from home | 1400000-2200000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-ml-engineer-job-at-skipto-ai-international-private-limited1792042293 | Skipto Ai International Private Limited | AI/ML Engineer | Work from home | 225000-1100000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-machine-learning-job-at-nexvia-technologies1795631466 | Nexvia Technologies | AI / Machine Learning | Work from home | 350000-450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-ai-engineer-nodejs-job-at-habyt1782174609 | Habyt | AI Engineer (NodeJS) | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-engineer-job-at-habyt1781656228 | Habyt | AI Engineer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-ai-ml-engineer-healthcare-medical-imaging-ct-x-ray-dicom-pacs-job-at-alchi-design-studio1782347425 | Alchi Design Studio | AI/ML Engineer - Healthcare Medical Imaging (CT, X-Ray, DICOM/PACS) | Work from home | 720000-1440000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-gurgaon-at-g-vector-realtech-private-limited1796106673 | G-Vector Realtech Private Limited | Full Stack Developer | Gurgaon | 200000-250000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-echotalk1795587257 | Echotalk | Full Stack Developer | Work from home | 600000-1200000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-digital-heroes1796310898 | Digital Heroes | Full Stack Developer | Work from home | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-software-developer-job-in-greater-noida-at-pulse360-viacirrus-media1796209522 | Pulse360 Viacirrus Media | Junior Software Developer | Greater Noida | 200000-230000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-noida-at-indian-institute-of-robotics1795004235 | Indian Institute Of Robotics | Full Stack Developer | Noida | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-associate-software-developer-job-at-lexlabs-ai1795760400 | Lexlabs AI | Associate Software Developer | Work from home | 220000-720000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-associate-software-developer-job-at-oytra1795616898 | Oytra | Associate Software Developer | Work from home | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-chef-bae1794466891 | Chef Bae | Full Stack Developer | Work from home | 300000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-delhi-at-kinddesignlab1793861934 | Kinddesignlab | Full Stack Developer | Delhi | 720000-960000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-octasence1795066314 | Octasence | Full Stack Developer | Work from home | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-development-technology-trainer-job-at-the-offensive-labs1794827689 | The Offensive Labs | Full Stack Development & Technology Trainer | Work from home | 400000-560000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-full-stack-developer-job-at-simpli-intern1794472168 | Simpli Intern | Full Stack Developer | Work from home | 210000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-software-engineer-job-at-rc-software-labs-llc1795492883 | RC Software Labs LLC | Software Engineer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-web-developer-job-at-simpli-intern1794913800 | Simpli Intern | Web Developer | Work from home | 250000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-fullstack-developer-job-at-suntekai1795285866 | Suntekai | Fullstack Developer | Work from home | 204000-264000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-noida-at-mellow-vault1791657067 | Mellow Vault | Software Developer | Noida | 300000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-software-developer-job-at-credex1796289604 | Credex | Software Developer | Work from home | 700000-2000000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-software-developer-job-in-delhi-at-krutrim-insights1795767491 | Krutrim Insights | AI Engineer | Delhi | 300000-540000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-junior-software-developer-job-at-quickhyre1796195624 | QuickHyre | Junior Software Developer | Work from home | 2800000-3300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/software-engineer-job-in-delhi-at-morningstar1796196664 | Morningstar | Software Engineer | Delhi | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-associate-backend-developer-work-from-home-part-time-job-at-desnor-destination1796457815 | Desnor Destination | Associate Backend Developer (Work From Home) Part Time | Work from home | 300000-450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-qa-engineer-job-in-multiple-locations-at-app-analytics1795600565 | App Analytics | QA Engineer | Delhi | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/software-developer-flutter-backend-integration-job-in-multiple-locations-at-fitfare1795152643 | FitFare | Software Developer - Flutter & Backend Integration | Delhi | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-unity-developer-job-at-quadb-tech1795427697 | QuadB Tech | Unity Developer | Work from home | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-php-developer-job-at-inaiyathalam1795073905 | Inaiyathalam | PHP Developer | Work from home | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-backend-developer-job-at-decodes1795431358 | DECODES | Backend Developer | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-mobile-app-developer-job-at-digital-heroes1794652963 | Digital Heroes | Mobile App Developer | Work from home | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-gurgaon-at-vutto1793966171 | Vutto | Software Developer | Gurgaon | 360000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-software-developer-job-at-now-it-systems1794324323 | Now IT Systems | Software Developer | Work from home | 320000-340000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-game-developer-job-at-ojas-neurotechnologies1794833473 | Ojas Neurotechnologies | Game Developer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-php-developer-job-at-samnvya-ims-pvt-ltd1794927113 | Samnvya IMS Pvt Ltd | PHP Developer | Work from home | 300000-450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-software-developer-job-at-sartoria-systems-private-limited1794408138 | Sartoria Systems Private Limited | Software Developer | Work from home | 240000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-unity-game-developer-job-at-kidloland-kids-toddler-games-private-limited1794558471 | KIDLOLAND KIDS & TODDLER GAMES PRIVATE LIMITED | Unity Game Developer | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-junior-it-security-technical-support-associate-job-at-bizworld1794292396 | BizWorld | Junior IT Security & Technical Support Associate | Work from home | 210000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-software-developer-job-at-vedaz1794508141 | Vedaz | Software Developer | Work from home | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-microsoft-dynamics-365-developer-job-at-ovelpo-technologies-private-limited1795086665 | Ovelpo Technologies Private Limited | Microsoft Dynamics 365 Developer | Work from home | 710000-1025000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-software-engineer-i-python-engineering-calculations-job-at-mahavidya-services-private-limited1794661194 | Mahavidya Services Private Limited | Software Engineer I - Python (Engineering Calculations) | Work from home | 216000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-junior-software-developer-job-at-chemaero-technologies1795265026 | Chemaero Technologies | Junior Software Developer | Work from home | 230000-260000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-java-developer-job-at-iesoft-technologies-private-limited1794976460 | IESoft Technologies Private Limited | Java Developer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-python-developer-job-at-simpli-intern1794812630 | Simpli Intern | Python Developer | Work from home | 360000-510000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-web-analytics-developer-job-at-datavinci-private-limited1794976098 | DataVinci Private Limited | Junior Web Analytics Developer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-trainercollege-model-job-in-multiple-locations-at-savinexa-talent-solution1796215012 | SaviNexa Talent Solution | AI Trainer_College Model | Gurgaon | 500000-550000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-artificial-intelligence-ai-associate-job-at-pronative-ai1795941818 | Pronative AI | Artificial Intelligence (AI) Associate | Work from home | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-ai-web-developers-job-at-aarstech1796387692 | AarsTech | AI Web Developers | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-engineering-associate-ai-applied-design-job-at-marpu-foundation1796183895 | Marpu Foundation | Engineering Associate (AI-Applied Design) | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-artificial-intelligence-ai-associate-job-at-culture-mind-llc1795495603 | Culture Mind LLC (Atlanta, United States) | Artificial Intelligence (AI) Associate | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-ai-video-editor-telugu-job-at-lifeguruapp1794552373 | LifeGuru.app | AI Video Editor - Telugu | Work from home | 230000-270000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-creative-strategist-video-creator-job-at-labhakarini-infotech-private-limited1795844211 | Labhakarini Infotech Private Limited | AI Creative Strategist & Video Creator | Work from home | 216000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-video-generator-generative-ai-job-at-your-content-studio1794030395 | Your Content Studio | AI Video Generator (Generative AI) | Work from home | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-content-reviewer-editor--ai-educational-content-job-at-skipto-ai-international-private-limited1792042774 | Skipto Ai International Private Limited | Content Reviewer & Editor ( AI Educational Content) | Work from home | 200200-650000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-quality-assurance-rater-english-speakers-job-at-telus-international-ai-inc1794456872 | TELUS International AI Inc. (Las Vegas, United States) | Quality Assurance Rater - English Speakers | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-quality-assurance-rater-hindi-speakers-job-at-telus-international-ai-inc1794456954 | TELUS International AI Inc. (Las Vegas, United States) | Quality Assurance Rater - Hindi Speakers | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-framer-webflow-developer-job-at-maayasthra1796448215 | Maayasthra | Framer/Webflow Developer | Work from home | 500000-900000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-ui-developer-job-at-voicedots-infotech1795337842 | Voicedots Infotech | UI Developer | Work from home | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-website-developer-job-at-mindaquest-business-solution1794821065 | Mindaquest Business Solution | Website Developer | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-dashboard-developer-job-at-pls-pte-ltd1780965009 | PLS Pte Ltd | Dashboard Developer | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-seo-automation-developer-job-at-aashvira-tech-solutions-llp1794387880 | AASHVIRA TECH SOLUTIONS LLP | SEO Automation Developer | Work from home | 202000-380000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-backend-developer-job-at-voke-ai-powered-mock-interview-platform1796025634 | Voke - AI Powered Mock Interview Platform | Junior Backend Developer | Work from home | 300000-370000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-backend-engineer-nodejs-job-at-habyt1782174614 | Habyt | Backend Engineer (Nodejs) | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-mobile-app-developer-job-at-badhyata-group1795937992 | BADHYATA GROUP | Mobile App Developer | Work from home | 210000-450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-software-tester-job-in-noida-at-vortexwebae1794565273 | Vortexweb.ae | Associate Software Tester | Noida | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-quality-analyst-engineer-job-at-rocaro1795265939 | Rocaro | Quality Analyst Engineer | Work from home | 300000-300002 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-mobile-app-data-collection-associate-fresher-wfh-part-time-job-at-antmind1794823767 | Antmind | Mobile App Data Collection Associate - Fresher (WFH & Part Time) | Work from home | 254000-255001 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-cma-academic-quality-analyst-job-at-verve-advisory-private-limited1795680163 | Verve Advisory Private Limited | CMA Academic Quality Analyst | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-quality-control-analyst-food-job-in-noida-at-hirekul1796110954 | HireKul | Quality Control Analyst - Food | Noida | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-quality-assurance-email-process-job-at-allynet1796026780 | Allynet | Quality Assurance (Email Process) | Work from home | 300000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-cs-academic-quality-analyst-job-at-verve-advisory-private-limited1795680233 | Verve Advisory Private Limited | CS Academic Quality Analyst | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ca-academic-quality-analyst-job-at-verve-advisory-private-limited1795673493 | Verve Advisory Private Limited | CA Academic Quality Analyst | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-quality-assurance-executive-job-at-skipto-ai-international-private-limited1792041769 | Skipto Ai International Private Limited | Quality Assurance Executive | Work from home | 210000-650000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-content-e-commerce-management-trainee-job-in-noida-at-cuckoo1796283518 | Cuckoo | Content & E-commerce Management Trainee | Noida | 205000-250000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-big-data-trainee-job-at-omadus-infotech1796477104 | Omadus Infotech | Big Data Trainee | Work from home | 216000-348000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-data-analyst-bengali-speaker-job-at-peroptyx1796410017 | Peroptyx (Castlebar, Ireland) | Data Analyst (Bengali Speaker) | Work from home | 360000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-data-analyst-kannada-speaker-job-at-peroptyx1796410064 | Peroptyx (Castlebar, Ireland) | Data Analyst (Kannada Speaker) | Work from home | 360000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-data-analyst-marathi-speaker-job-at-peroptyx1796410043 | Peroptyx (Castlebar, Ireland) | Data Analyst (Marathi Speaker) | Work from home | 360000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-data-analyst-punjabi-speaker-job-at-peroptyx1796409998 | Peroptyx (Castlebar, Ireland) | Data Analyst (Punjabi Speaker) | Work from home | 360000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-entry-analyst-financial-scrubbing-job-in-delhi-at-birkin-capital1793967975 | Birkin Capital | Data Entry Analyst & Financial Scrubbing | Delhi | 270000-300000 INR | yrs: unread
+
+- [ ] https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde | ADCI - Haryana | Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE | Gurugram, Haryana, IND | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde | ADCI - Haryana | Software Development Engineer, Last Mile Platform Services, SDE | Gurugram, Haryana, IND | posted: 2026-11-18 | yrs: unread
+- [ ] https://jobs.lever.co/paytm/4e9fab80-dd1f-42c1-a163-8737291e6004 | Paytm | Financial Analyst - AM - Lending | Noida, Uttar Pradesh | posted: 2026-11-20 | yrs: pref 4+
+- [ ] https://www.google.com/about/careers/applications/jobs/results/122014095221105350-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud | Google | AI Outcome Customer Engineer, GTM AI Tech, Google Cloud | Gurugram, Haryana, India | posted: 2026-12-03 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer | Google | Data Engineer | Pune, Maharashtra, India; Gurugram, Haryana, India | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/125395708730581702-data-engineer | Google | Data Engineer | Gurugram, Haryana, India; Pune, Maharashtra, India | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/93716158804304582-cloud-web-application-engineer | Google | Cloud Web Application Engineer | Bengaluru, Karnataka, India; Gurugram, Haryana, India | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145881 | IBM | Data Engineer-Data Platforms-SnowFlake | GURGAON, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145704 | IBM | Application Developer-Google Cloud FullStack | GURGAON, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=141086 | IBM | Data Scientist-Artificial Intelligence | GURGAON, IN · Hybrid | posted: 2026-11-12 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145518 | IBM | Quality Engineer-Automation | GURGAON, IN · Hybrid | posted: 2026-11-24 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146584 | IBM | Application Developer-RDBMS | GURGAON, IN · Hybrid | posted: 2026-11-27 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145892 | IBM | Technical Consultant-AI Integration | GURGAON, IN · Hybrid | posted: 2026-11-20 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=140955 | IBM | Infrastructure Specialist-Cloud Platforms | GURGAON, IN · Hybrid | posted: 2026-11-09 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143733 | IBM | Package Consultant-Oracle Finance Cloud | GURGAON, IN · Hybrid | posted: 2026-12-02 | yrs: unread
+
+## Processed
