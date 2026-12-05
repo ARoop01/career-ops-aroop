@@ -53,6 +53,7 @@ with open(os.path.join(ROOT, 'data/scan-history.tsv'), newline='') as f:
         first_seen.setdefault(r['url'], r['first_seen'])
         portal.setdefault(r['url'], r['portal'])
 SMALL_BOARDS = ('internshala',)   # aggregator boards: mostly small local companies
+LEVEL_RE = re.compile(r'\b(II|III|IV)\b|\b(?:engineer|developer|analyst|scientist|sde)[- ]?[23]\b|\b(senior|sr\.?|lead|staff|principal|manager|architect|experienced)\b', re.I)   # fresher rule: level-II+/senior titles
 
 import json
 ai = {}
@@ -67,6 +68,13 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     if len(p) < 4: continue
     url, company, role, loc = p[:4]
     sal = next((x for x in p[4:] if 'INR' in x), '')
+    # Fresher rule: 0-2 years max. Drop level-II+/senior titles, JDs labelled above band by the
+    # scanner, and jobs the AI pass found asking more than 2 years.
+    if LEVEL_RE.search(role) or 'above band' in line:
+        continue
+    my = ai.get(url, {}).get('min_years')
+    if isinstance(my, (int, float)) and my > 2:
+        continue
     small = portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url
     wfh = bool(re.search(r'work from home|remote', loc, re.I))
     if small and not wfh:

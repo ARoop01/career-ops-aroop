@@ -727,8 +727,9 @@ max_posting_age_days: 30
 
 experience_filter:
   enabled: true
-  stretch_years: 1
-  action: label
+  years: 0
+  stretch_years: 2     # fresher: keep JDs asking 0-2 years, drop anything above
+  action: drop
 
 # -- Title filter --
 # The scanner uses these keywords to decide if a title is relevant.
@@ -919,6 +920,18 @@ title_filter:
     - "Database"
     - "SQL"
   negative:
+    # level-II+ titles usually need 2-3+ years (fresher rule: 0-2 years max)
+    - "word:II"
+    - "word:III"
+    - "word:IV"
+    - "SDE 2"
+    - "SDE-2"
+    - "SDE-II"
+    - "Engineer 2"
+    - "Engineer 3"
+    - "Developer 2"
+    - "Analyst 2"
+    - "Experienced"
     # [CUSTOMIZE] Add keywords for roles you want to exclude
     # Whole-word: a bare "Intern" is a substring, so it also rejected every
     # "Internal" and "International" title and made the "Internal Tools"

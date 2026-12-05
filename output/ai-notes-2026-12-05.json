@@ -62,28 +62,208 @@
  "https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde": {
   "fit": 1.5,
   "note": "Requires 3+ years of non-internship software development experience. Not a fresher role; skip.",
-  "how_to_apply": "amazon.jobs Apply now (account)"
+  "how_to_apply": "amazon.jobs Apply now (account)",
+  "min_years": 3
  },
  "https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde": {
   "fit": 1.5,
   "note": "Requires 3+ years of non-internship software development experience. Not a fresher role; skip.",
-  "how_to_apply": "amazon.jobs Apply now (account)"
+  "how_to_apply": "amazon.jobs Apply now (account)",
+  "min_years": 3
  },
  "https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-nexaora1795698961": {
   "fit": 1.5,
   "note": "RED FLAG: the company describes itself as an ed-tech that runs paid-style 'curated programs' to get freshers jobs. Likely a training/placement program, not a real analyst job. Verify before applying; never pay a fee.",
-  "how_to_apply": "Internshala 1-click (logged in)"
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "min_years": 0
  },
  "https://internshala.com/job/detail/fresher-remote-data-analyst-job-at-skipto-ai-international-private-limited1792042502": {
   "fit": 3.0,
   "note": "Deadline is TODAY (5 Dec). Power BI/Excel/SQL dashboards fit you well, but it also asks for Articulate Storyline (e-learning) and data entry; pay range starts at 2.0 LPA.",
   "how_to_apply": "Internshala 1-click (logged in)",
-  "pitch": "At the National Informatics Centre I turned 10,000+ public social-media comments into dashboards tracking 15+ metrics for decision-makers, and automated the data collection with a scraping pipeline that cut manual effort by 85%. I work daily with Python, SQL, Excel and Power BI, and I'm completing ExcelR's Data Scientist program (NASSCOM & IIT Jammu). I enjoy cleaning messy data, finding the trend that matters and presenting it simply, which is exactly what your conversion and retention dashboards need. I learn new tools quickly and would pick up Articulate Storyline fast."
+  "pitch": "At the National Informatics Centre I turned 10,000+ public social-media comments into dashboards tracking 15+ metrics for decision-makers, and automated the data collection with a scraping pipeline that cut manual effort by 85%. I work daily with Python, SQL, Excel and Power BI, and I'm completing ExcelR's Data Scientist program (NASSCOM & IIT Jammu). I enjoy cleaning messy data, finding the trend that matters and presenting it simply, which is exactly what your conversion and retention dashboards need. I learn new tools quickly and would pick up Articulate Storyline fast.",
+  "min_years": 0
  },
  "https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-vitrina-ai1795692537": {
   "fit": 3.8,
   "note": "Real product company (AI for the film/TV supply chain). Good fit: dashboards, analysis, user feedback. Shortlisting is by an assignment, not by CV.",
   "how_to_apply": "Assignment: sign up free at app.vitrina.ai, use their AI (VIQI) on a real industry question, submit 3 key findings",
-  "pitch": "I like turning raw data and user feedback into clear decisions. At the National Informatics Centre I analysed 10,000+ public comments with an NLP pipeline and built dashboards for 15+ metrics that leadership used to read public sentiment. I have also built full products end to end (a telehealth platform and an offline-first finance app), so I understand how requirements become features. For this role I will test VIQI on a real streaming-market question and share three specific, evidence-backed findings."
+  "pitch": "I like turning raw data and user feedback into clear decisions. At the National Informatics Centre I analysed 10,000+ public comments with an NLP pipeline and built dashboards for 15+ metrics that leadership used to read public sentiment. I have also built full products end to end (a telehealth platform and an offline-first finance app), so I understand how requirements become features. For this role I will test VIQI on a real streaming-market question and share three specific, evidence-backed findings.",
+  "min_years": 0
+ },
+ "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics": {
+  "min_years": 1,
+  "note": "Amazon basic qualifications ask for 1+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10617457/business-analyst-ii-account-integrity": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10616218/risk-analyst-ii-account-integrity": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data": {
+  "min_years": 1,
+  "note": "Amazon basic qualifications ask for 1+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10609176/data-engineer-ii-gfs-global-finance-solution": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics": {
+  "min_years": 2,
+  "note": "Amazon basic qualifications ask for 2+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10609447/data-engineer-finops-fp-a": {
+  "min_years": 1,
+  "note": "Amazon basic qualifications ask for 1+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10608894/sde-ii-aws-iot-fleet-management": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration": {
+  "min_years": 1,
+  "note": "Amazon basic qualifications ask for 1+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics": {
+  "min_years": 4,
+  "note": "Amazon basic qualifications ask for 4+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy": {
+  "min_years": 2,
+  "note": "Amazon basic qualifications ask for 2+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10612369/business-analyst-i-cmt": {
+  "min_years": 2,
+  "note": "Amazon basic qualifications ask for 2+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10615110/data-engineer-ii-conversational-shopping-data-engineering": {
+  "min_years": 4,
+  "note": "Amazon basic qualifications ask for 4+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10603086/software-dev-engineer-ii-alexa-ai": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10602122/business-analyst-global-solutions-risk-compliance-gsrc": {
+  "min_years": 0,
+  "note": "Amazon basic qualifications state no minimum years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics": {
+  "min_years": 2,
+  "note": "Amazon basic qualifications ask for 2+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation": {
+  "min_years": 4,
+  "note": "Amazon basic qualifications ask for 4+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering": {
+  "min_years": 4,
+  "note": "Amazon basic qualifications ask for 4+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10598888/data-engineer": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10598889/data-engineer-spt": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10598890/data-engineer": {
+  "min_years": 5,
+  "note": "Amazon basic qualifications ask for 5+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies": {
+  "min_years": 1,
+  "note": "Amazon basic qualifications ask for 1+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics": {
+  "min_years": 4,
+  "note": "Amazon basic qualifications ask for 4+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10605445/business-intelligence-engineer-whs-data": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
+ },
+ "https://www.amazon.jobs/en/jobs/10612742/sde-ii-seller-fulfillment-technology-international-fba-team": {
+  "min_years": 3,
+  "note": "Amazon basic qualifications ask for 3+ years.",
+  "how_to_apply": "amazon.jobs Apply now (account)"
  }
 }
