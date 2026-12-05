@@ -81,7 +81,7 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
 rows.sort(key=lambda r: (-r['score'], r['company']))
 
 HEAD = ['Priority', 'Score', 'AI fit (1-5)', 'AI note', 'Suggested contact', 'Role', 'Company', 'Company type', 'Category', 'Location', 'Salary (LPA)', 'First seen', 'Apply link',
-        'How to apply', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',
+        'How to apply', 'Ready-to-paste answer (why hire me)', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',
         'Find recruiter/HR (LinkedIn)', 'Find team members (LinkedIn)', 'Outreach draft (you send it)', 'My status', 'Notes']
 fill = {'High': 'C6EFCE', 'Medium': 'FFEB9C', 'Low': 'F2F2F2'}
 
@@ -94,24 +94,24 @@ def sheet(ws, data):
         a = r['ai']
         how = a.get('how_to_apply') or ('Internshala: 1-click apply when logged in' if r['ctype'] != 'Established' else 'Company careers site (account needed)')
         ws.append([r['prio'], r['score'], a.get('fit', ''), a.get('note', ''), a.get('contact', ''), r['role'], r['company'], r['ctype'], r['cat'], r['loc'], r['sal'], r['seen'], 'Apply',
-                   how, a.get('hr_email', ''), 'Draft email' if a.get('hr_email') else '', 'Open CV' if a.get('cv_path') else '',
+                   how, a.get('pitch', ''), a.get('hr_email', ''), 'Draft email' if a.get('hr_email') else '', 'Open CV' if a.get('cv_path') else '',
                    'Search', 'Search', note(r['role'], r['company']), 'To review', ''])
         i = ws.max_row
         if a.get('contact_url'): ws.cell(i, 5).hyperlink = a['contact_url']
         ws.cell(i, 13).hyperlink = r['url']
-        links = [13, 18, 19]
+        links = [13, 19, 20]
         if a.get('hr_email'):
-            ws.cell(i, 16).hyperlink = mailto(a['hr_email'], r['role'], r['company']); links.append(16)
+            ws.cell(i, 17).hyperlink = mailto(a['hr_email'], r['role'], r['company']); links.append(17)
         if a.get('cv_path'):
-            ws.cell(i, 17).hyperlink = a['cv_path']; links.append(17)
-        ws.cell(i, 18).hyperlink = li(r['company'], 'recruiter OR HR OR talent')
-        ws.cell(i, 19).hyperlink = li(r['company'], team(r['cat']))
+            ws.cell(i, 18).hyperlink = a['cv_path']; links.append(18)
+        ws.cell(i, 19).hyperlink = li(r['company'], 'recruiter OR HR OR talent')
+        ws.cell(i, 20).hyperlink = li(r['company'], team(r['cat']))
         for col in links: ws.cell(i, col).font = Font(color='0563C1', underline='single')
         ws.cell(i, 1).fill = PatternFill('solid', fgColor=fill[r['prio']])
-        for col in (4, 20): ws.cell(i, col).alignment = Alignment(wrap_text=True, vertical='top')
+        for col in (4, 15, 21): ws.cell(i, col).alignment = Alignment(wrap_text=True, vertical='top')
     dv = DataValidation(type='list', formula1='"To review,Applied,Messaged,Interview,Rejected,Skip"', allow_blank=True)
-    ws.add_data_validation(dv); dv.add(f'U2:U{max(ws.max_row, 2)}')
-    for col, wd in zip('ABCDEFGHIJKLMNOPQRSTUV', [9, 6, 8, 40, 22, 40, 26, 18, 15, 18, 12, 11, 8, 30, 26, 14, 10, 14, 14, 60, 12, 25]):
+    ws.add_data_validation(dv); dv.add(f'V2:V{max(ws.max_row, 2)}')
+    for col, wd in zip('ABCDEFGHIJKLMNOPQRSTUVW', [9, 6, 8, 40, 22, 40, 26, 18, 15, 18, 12, 11, 8, 30, 60, 26, 14, 10, 14, 14, 60, 12, 25]):
         ws.column_dimensions[col].width = wd
     ws.freeze_panes = 'G2'; ws.auto_filter.ref = ws.dimensions
 

@@ -136,4 +136,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ibm.com/careers/JobDetail?jobId=140955 | IBM | Infrastructure Specialist-Cloud Platforms | GURGAON, IN · Hybrid | posted: 2026-11-09 | yrs: unread
 - [ ] https://careers.ibm.com/careers/JobDetail?jobId=143733 | IBM | Package Consultant-Oracle Finance Cloud | GURGAON, IN · Hybrid | posted: 2026-12-02 | yrs: unread
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146562 | IBM | Application Developer-Microsoft Analytics | GURGAON, IN · Hybrid | posted: 2026-12-01 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146560 | IBM | Application Developer-DevOps | GURGAON, IN · Hybrid | posted: 2026-11-30 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557041948&domain=microsoft.com | Microsoft | Software Engineer II | India, Telangana, Hyderabad · India, Uttar Pradesh, Noida · India, Karnataka, Bangalore | posted: 2026-11-15 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557106306&domain=microsoft.com | Microsoft | Software Engineer 2 | India, Telangana, Hyderabad · India, Uttar Pradesh, Noida | posted: 2026-11-30 | yrs: unread
+
 ## Processed
