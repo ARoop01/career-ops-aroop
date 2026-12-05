@@ -68,12 +68,12 @@ Fresher, India. Target 4-8 LPA (INR). Treat roles under ~3 LPA as low but not di
 
 ## Your Location Policy
 
-Based in Bhubaneswar. Preferred: Noida, then Delhi NCR (Delhi, Gurugram, Ghaziabad, Faridabad, Greater Noida) and Bhubaneswar. Remote/work-from-home in India is fine. Open to relocating to NCR.
+Based in Bhubaneswar. Preferred: Noida, then Delhi NCR (Delhi, Gurugram, Ghaziabad, Faridabad, Greater Noida) and Bhubaneswar. Remote/work-from-home in India is fine. Open to relocating anywhere in India.
 
 **In evaluations (scoring):**
 - Noida / Bhubaneswar / remote India: 5.0
 - Rest of Delhi NCR: 4.5
-- Other Indian cities: 3.0 (willing but not preferred)
+- Other Indian cities: 4.5 (open to relocate anywhere in India)
 - Outside India: 1.0
 
 ## Gambit Playbook

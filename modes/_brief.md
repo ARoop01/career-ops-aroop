@@ -1,7 +1,7 @@
 # Aroop Pradhan — Triage Brief
 
 ## Identity
-Fresher, B.Tech Computer and Communication Engineering (Manipal University Jaipur, May 2026), 0 years full-time + 1 internship (NIC, 4 months). Based in Bhubaneswar, India (IST). Indian citizen. Prefers Noida / Delhi NCR / Bhubaneswar / remote India.
+Fresher, B.Tech Computer and Communication Engineering (Manipal University Jaipur, May 2026), 0 years full-time + 1 internship (NIC, 4 months). Based in Bhubaneswar, India (IST). Indian citizen. Prefers Noida / Delhi NCR / Bhubaneswar / remote, open to relocate anywhere in India.
 
 ## Target Archetypes
 | # | Archetype | What they buy (your proof) |
@@ -28,7 +28,7 @@ Analog titles that count as hits: MIS Analyst, Reporting Analyst, Associate Anal
 ## Location Scoring
 - Noida, Bhubaneswar, or remote within India → **5.0**
 - Delhi, Gurugram, Ghaziabad, Faridabad, Greater Noida → **4.5**
-- Other Indian city, on-site → **3.0**
+- Other Indian city, on-site → **4.5** (open to relocate anywhere in India)
 - Outside India / needs foreign work permit → **1.0**
 
 ## Hard DQ Criteria — instant FAIL (< 3.0)

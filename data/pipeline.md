@@ -141,4 +141,217 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://apply.careers.microsoft.com/careers?pid=1970393557041948&domain=microsoft.com | Microsoft | Software Engineer II | India, Telangana, Hyderabad · India, Uttar Pradesh, Noida · India, Karnataka, Bangalore | posted: 2026-11-15 | yrs: unread
 - [ ] https://apply.careers.microsoft.com/careers?pid=1970393557106306&domain=microsoft.com | Microsoft | Software Engineer 2 | India, Telangana, Hyderabad · India, Uttar Pradesh, Noida | posted: 2026-11-30 | yrs: unread
 
+- [ ] https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320 | Zeta | Technical Support Engineer I/II | Hyderabad | posted: 2026-11-19 | yrs: 3+ above band
+- [ ] https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8 | Paytm | Data Analyst- Finance | Bangalore, Karnataka | posted: 2026-12-03 | yrs: 2-4 above band
+- [ ] https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c | Meesho | Trainee - Recruitment Coordinator | Bangalore, Karnataka | posted: 2026-12-02 | yrs: pref 0-1
+- [ ] https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics | ADCI - Karnataka | Data Engineer I, ISS Central Science and Analytics | Bengaluru, Karnataka, IND | posted: 2026-12-04 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation | Amazon Dev Center India - Hyderabad | Business Analyst II, SPTO Tools, Systems and Automation | Hyderabad, Telangana, IND | posted: 2026-11-30 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics | ADCI - Karnataka | Business Intelligence Engineer, eCS Data Engineering and Analytics | Bengaluru, Karnataka, IND | posted: 2026-12-04 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10617457/business-analyst-ii-account-integrity | ADCI - Karnataka | Business Analyst II, Account Integrity | Bengaluru, Karnataka, IND | posted: 2026-12-01 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10616218/risk-analyst-ii-account-integrity | ADCI - Karnataka | Risk Analyst II, Account Integrity | Bengaluru, Karnataka, IND | posted: 2026-11-30 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data | ADCI - Karnataka | Business Analyst, WHS Data | Bengaluru, Karnataka, IND | posted: 2026-11-27 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10609176/data-engineer-ii-gfs-global-finance-solution | ADCI - Karnataka | Data Engineer II, , GFS (Global Finance Solution) | Bengaluru, Karnataka, IND | posted: 2026-11-19 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics | ASSPL - Karnataka | Data Engineer, IN Data Engineering & Analytics | Bengaluru, Karnataka, IND | posted: 2026-11-19 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra | ADCI - Karnataka | Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra) | Bengaluru, Karnataka, IND | posted: 2026-12-04 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10609447/data-engineer-finops-fp-a | ADCI - Karnataka | Data Engineer, FinOps FP&A | Bengaluru, Karnataka, IND | posted: 2026-11-25 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i | ADSIPL - Karnataka | Data Engineer I, Data Engineer I | Bengaluru, Karnataka, IND | posted: 2026-11-23 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar | Amazon Development Centre (India) Private Limited | Business Analyst I, Business assessment and reinforcement (BAR) | Hyderabad, Telangana, IND | posted: 2026-11-27 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10608894/sde-ii-aws-iot-fleet-management | AWS India - Karnataka | SDE II , AWS IoT Fleet Management | Bengaluru, Karnataka, IND | posted: 2026-11-19 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde | ADCI - Karnataka | Software Development Engineer, Last Mile Platform Services, SDE | Bengaluru, Karnataka, IND | posted: 2026-11-18 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service | ADCI HYD 13 SEZ | Data Engineer , Amazon Customer Service | Hyderabad, Telangana, IND | posted: 2026-11-17 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration | ADCI MAA 15 SEZ | Data Engineer, MIDAS, Digital Acceleration | Chennai, Tamil Nadu, IND | posted: 2026-11-11 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics | ADCI HYD 13 SEZ | Data Engineer, DSP Analytics | Hyderabad, Telangana, IND | posted: 2026-11-18 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy | ADCI HYD 13 SEZ | Business Analyst, Return Policy | Hyderabad, Telangana, IND | posted: 2026-11-16 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10612369/business-analyst-i-cmt | ADCI - Karnataka | Business Analyst I, CMT | Bengaluru, Karnataka, IND | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10615110/data-engineer-ii-conversational-shopping-data-engineering | ADCI - Karnataka | Data Engineer II, Conversational Shopping Data Engineering | Bengaluru, Karnataka, IND | posted: 2026-12-03 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10603086/software-dev-engineer-ii-alexa-ai | ADCI - Karnataka | Software Dev Engineer II, Alexa AI | Bengaluru, Karnataka, IND | posted: 2026-11-23 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10602122/business-analyst-global-solutions-risk-compliance-gsrc | ADCI - Karnataka | Business Analyst, Global Solutions & Risk Compliance (GSRC) | Bengaluru, Karnataka, IND | posted: 2026-12-02 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics | ADCI HYD 13 SEZ | Data Engineer I, DSP Analytics | Hyderabad, Telangana, IND | posted: 2026-11-10 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss | ADCI - Karnataka | Business Intelligence Engineer II, Compliance Shared Services (CoSS) | Bengaluru, Karnataka, IND | posted: 2026-11-11 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation | ADCI HYD 13 SEZ | Data Engineer, Amazon Operations Finance Standardisation and Automation | Hyderabad, Telangana, IND | posted: 2026-11-16 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics | ADCI - Karnataka | Business Analyst II, WW FBA, FBA Analytics | Bengaluru, Karnataka, IND | posted: 2026-11-17 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering | ADCI - Karnataka | Data Engineer II, Alexa AI - ML Engineering | Bengaluru, Karnataka, IND | posted: 2026-11-06 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10598888/data-engineer | Amazon Dev Center India - Hyderabad | Data Engineer | Hyderabad, Telangana, IND | posted: 2026-11-12 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10598889/data-engineer-spt | ADCI - Karnataka | Data Engineer, SPT | Hyderabad, Telangana, IND · Bengaluru, Karnataka, IND | posted: 2026-11-12 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10598890/data-engineer | ADCI - Karnataka | Data Engineer | Hyderabad, Telangana, IND · Bengaluru, Karnataka, IND | posted: 2026-11-12 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies | ADCI HYD 13 SEZ | Data Engineer I, Business Data Technologies | Hyderabad, Telangana, IND | posted: 2026-11-11 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics | ADCI - Tamil Nadu | Data Engineer, Agentic Data Platform, Partner Data And Analytics | Chennai, Tamil Nadu, IND | posted: 2026-11-17 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10605445/business-intelligence-engineer-whs-data | ADCI - Karnataka | Business Intelligence Engineer, WHS Data | Bengaluru, Karnataka, IND | posted: 2026-11-15 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer | ADCI HYD 13 SEZ | Business Intelligence Engineer | Hyderabad, Telangana, IND | posted: 2026-12-04 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10612742/sde-ii-seller-fulfillment-technology-international-fba-team | ADCI - Karnataka | SDE II, Seller Fulfillment Technology (International FBA Team) | Bengaluru, Karnataka, IND | posted: 2026-12-01 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/130241929710314182-people-analyst-scaled-analytics | Google | People Analyst, Scaled Analytics | Bengaluru, Karnataka, India | posted: 2026-11-30 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/132024621384770246-engineering-analyst-threat-investigations | YouTube | Engineering Analyst, Threat Investigations | Hyderabad, Telangana, India | posted: 2026-11-16 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/127939003679679174-security-analyst-gtech-risk-solutions | Google | Security Analyst, gTech Risk Solutions | Hyderabad, Telangana, India | posted: 2026-11-10 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/95367597351936710-engineering-analyst-trust-and-safety-monetization | YouTube | Engineering Analyst, Trust and Safety Monetization | Bengaluru, Karnataka, India | posted: 2026-11-06 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/90409595553358534-technical-solutions-engineer-infrastructure-google-cloud-english | Google | Technical Solutions Engineer, Infrastructure, Google Cloud (English) | Singapore; Bengaluru, Karnataka, India | posted: 2026-12-02 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/127964514711675590-software-engineer-iii-networking-google-cloud | Google | Software Engineer III, Networking, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-12-02 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/81978958077141702-ai-outcome-customer-engineer-google-cloud | Google | AI Outcome Customer Engineer, Google Cloud | Mumbai, Maharashtra, India; Bengaluru, Karnataka, India | posted: 2026-11-20 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/102888929048306374-ai-strategist | Google | AI Strategist | Hyderabad, Telangana, India | posted: 2026-11-27 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/113171939748389574-cloud-technical-solutions-engineer-data-analytics | Google | Cloud Technical Solutions Engineer, Data Analytics | Bengaluru, Karnataka, India; Pune, Maharashtra, India | posted: 2026-11-25 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/112342031807718086-software-engineer-iii-infrastructure-google-cloud | Google | Software Engineer III, Infrastructure, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/113095953186988742-data-engineer | Google | Data Engineer | Bengaluru, Karnataka, India | posted: 2026-11-23 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer | Google | Data Engineer | Bengaluru, Karnataka, India | posted: 2026-11-18 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/139822508172812998-software-engineer-iii-datacenter-networking-google-cloud | Google | Software Engineer III, Datacenter Networking, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-11-11 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/96871941859615430-ai-outcome-customer-engineer-google-cloud | Google | AI Outcome Customer Engineer, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-11-10 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/79817773483467462-platform-customer-engineer-google-cloud | Google | Platform Customer Engineer, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-11-26 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/107622429685097158-design-verification-engineer-tpu-silicon-google-cloud | Google | Design Verification Engineer, TPU, Silicon, Google Cloud | Bengaluru, Karnataka, India | posted: 2026-11-25 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/77458101271175878-software-engineer-spanner-data-protection-infra-spanner | Google | Software Engineer, Spanner Data Protection, Infra Spanner | Bengaluru, Karnataka, India | posted: 2026-11-24 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/74525751004537542-security-customer-engineer-google-cloud | Google | Security Customer Engineer, Google Cloud | Mumbai, Maharashtra, India | posted: 2026-11-13 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143159 | IBM | Data Engineer-Enterprise Content Management | Kochi, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142575 | IBM | Application Developer-Cloud Integration | PUNE, IN · Hybrid | posted: 2026-11-19 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142707 | IBM | Application Developer-Contact Center | Bangalore, IN · Hybrid | posted: 2026-12-04 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143969 | IBM | Infrastructure Specialist-Azure DevOps | Bangalore, IN · Hybrid | posted: 2026-11-19 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146251 | IBM | Application Developer-Experience Fullstack | MUMBAI, IN · Hybrid | posted: 2026-12-01 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146573 | IBM | Application Developer-Microsoft Cloud | Bangalore, IN · Hybrid | posted: 2026-12-02 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=137289 | IBM | Application Developer-IBM Integration | Bangalore, IN · Hybrid | posted: 2026-11-09 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=137846 | IBM | Application Developer- Cloud FullStack | Hyderabad, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142571 | IBM | Application Database Administrator-RDBMS | Mysore, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142915 | IBM | Application Developer-Microsoft Dynamics 365 Customer Engagement | Bangalore, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142849 | IBM | Data Engineer-Data Platforms-Google | Bangalore, IN · Hybrid | posted: 2026-12-01 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147086 | IBM | Application Developer-Azure Cloud FullStack | Bangalore, IN · Hybrid | posted: 2026-12-01 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=138117 | IBM | Data Engineer-Data Platforms-Databricks | Bangalore, IN · Hybrid | posted: 2026-11-27 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142129 | IBM | Application Developer-IT Automation | Bangalore, IN · Hybrid | posted: 2026-11-12 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142597 | IBM | Application Developer-Oracle JDE | Bangalore, IN · Hybrid | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142657 | IBM | Package Specialist-Oracle HCM Cloud | Kolkata, IN · Hybrid | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142759 | IBM | Application Developer-EAI | Hyderabad, IN · Hybrid | posted: 2026-12-03 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=141797 | IBM | Application Developer-Experience Front End | Bangalore, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=144491 | IBM | Data Engineer-Data Integration | Hyderabad, IN · Hybrid | posted: 2026-11-20 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145561 | IBM | Package Consultant-Oracle HCM Cloud | Bangalore, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147220 | IBM | Data Engineer | Bangalore, IN | posted: 2026-12-02 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139560 | IBM | Applied AI Specialist-Cloud FullStack | Bangalore, IN · Hybrid | posted: 2026-11-08 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142815 | IBM | Application Developer-Microsoft .NET Stack | Bangalore, IN · Hybrid | posted: 2026-11-19 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142429 | IBM | Application Developer-Java & Web Technologies | Bangalore, IN · Hybrid | posted: 2026-11-25 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=141885 | IBM | Application Developer-Industry Packages | Bangalore, IN · Hybrid | posted: 2026-11-20 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142969 | IBM | Application Developer-Open Source | Bangalore, IN · Hybrid | posted: 2026-11-16 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=144300 | IBM | Data Engineer-Data Platforms | Hyderabad, IN · Hybrid | posted: 2026-11-26 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=144791 | IBM | Data Engineer-Master Data Management | Bangalore, IN · Hybrid | posted: 2026-11-25 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147315 | IBM | Advisory Software Developer | Hyderabad, IN · Hybrid | posted: 2026-11-30 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139351 | IBM | Application Developer-Process Management (BPM) | PUNE, IN · Hybrid | posted: 2026-11-14 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139185 | IBM | Package Consultant-Cloud Commerce | Bangalore, IN · Hybrid | posted: 2026-12-04 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143300 | IBM | Data Engineer-Data Platforms-Azure | Hyderabad, IN · Hybrid | posted: 2026-11-20 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145383 | IBM | Application Consultant-DevOps | Bangalore, IN · Hybrid | posted: 2026-11-19 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145327 | IBM | Software Developer Backend - AuthMind | PUNE, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139309 | IBM | Application Developer-AWS Cloud FullStack | PUNE, IN · Hybrid | posted: 2026-11-21 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139465 | IBM | Data Engineer-Data Platforms-AWS | Bangalore, IN · Hybrid | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143215 | IBM | Data Scientist-Advanced Analytics | Kolkata, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143084 | IBM | Application Developer-SuccessFactors | PUNE, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=144869 | IBM | AIX Backend Developer | Hyderabad, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=135952 | IBM | Cloud & AI Engineer | Bangalore, IN · Hybrid | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146155 | IBM | Application Developer-Commerce Transformation | Bangalore, IN · Hybrid | posted: 2026-11-24 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=148156 | IBM | Compiler Developer (Frontend) | Bangalore, IN · Hybrid | posted: 2026-12-04 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=140950 | IBM | Cloud Backend Developer | Bangalore, IN · Hybrid | posted: 2026-12-02 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142651 | IBM | Package Specialist-Oracle SCM Cloud | PUNE, IN · Hybrid | posted: 2026-11-17 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142756 | IBM | Application Developer-PeopleSoft | Bangalore, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=144157 | IBM | Package Consultant-Oracle HCM Talent Management Cloud | Kolkata, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146158 | IBM | Application Developer-Real Estate & Facilities | Hyderabad, IN · Hybrid | posted: 2026-11-30 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=141505 | IBM | IBM Cloud Data Services App Engineer Full-Stack | Bangalore, IN · Hybrid | posted: 2026-12-03 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557106741&domain=microsoft.com | Microsoft | Data Analyst II | India, Telangana, Hyderabad | posted: 2026-12-04 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557045191&domain=microsoft.com | Microsoft | Applied Scientist II - Machine Learning | India, Telangana, Hyderabad | posted: 2026-12-02 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557084048&domain=microsoft.com | Microsoft | Software Engineer II | India, Karnataka, Bangalore | posted: 2026-11-30 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557114738&domain=microsoft.com | Microsoft | Software Engineer II - AI/ML Infrastructure CoreAI | India, Karnataka, Bangalore | posted: 2026-12-04 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557109482&domain=microsoft.com | Microsoft | Software Engineer II | India, Telangana, Hyderabad | posted: 2026-12-04 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557079376&domain=microsoft.com | Microsoft | Software Engineer- II | India, Telangana, Hyderabad | posted: 2026-12-04 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557078654&domain=microsoft.com | Microsoft | Software Engineer II | India, Karnataka, Bangalore | posted: 2026-11-28 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557022190&domain=microsoft.com | Microsoft | Software Engineer Apprenticeship | India, Multiple Locations, Multiple Locations | posted: 2026-11-23 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557108813&domain=microsoft.com | Microsoft | Software Engineering | India, Multiple Locations, Multiple Locations · India, Telangana, Hyderabad · India, Karnataka, Bangalore | posted: 2026-12-01 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557023197&domain=microsoft.com | Microsoft | Cloud Network Engineer II | India, Telangana, Hyderabad | posted: 2026-11-12 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557050148&domain=microsoft.com | Microsoft | Technical Support Engineering Azure App Services OSS | India, Karnataka, Bangalore | posted: 2026-12-04 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-mis-analyst-job-in-multiple-locations-at-honhr1796016636 | Honhr | Mis Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/bi-analyst-job-in-multiple-locations-at-honhr1796452773 | Honhr | BI Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/data-analyst-job-in-multiple-locations-at-honhr1794895660 | Honhr | Data Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/data-science-machine-learning-and-ai-trainer-job-in-hyderabad-at-adbizit1792409691 | Adbizit | Data Science, Machine Learning And Ai Trainer | Navi Mumbai | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-engineer-job-in-ahmedabad-at-techmicra1795071671 | Techmicra | Data Engineer | Ahmedabad | 252000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-business-analyst-job-in-multiple-locations-at-honhr1796016942 | Honhr | Business Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-multiple-locations-at-honhr1796017043 | Honhr | Full Stack Developer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/sql-specialist-developer-job-in-chennai-at-rickshesh-manchanda1796470885 | Rickshesh Manchanda | SQL Specialist Developer | Chennai | 550000-1100000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-analytics-associate-job-in-hyderabad-at-palk-street1796189154 | Palk Street | Data Analytics Associate | Hyderabad | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-net-developer-job-in-nagpur-at-ejense-technology1796108473 | Ejense Technology | .NET Developer | Nagpur | 200000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/software-engineer-java-job-in-bangalore-at-aatmunn1794294817 | Aatmunn | Software Engineer - Java | Bangalore | 600000-800000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-full-stack-developer-job-in-bangalore-at-qnext-ai1794995478 | QNEXT AI | Full Stack Developer | Bangalore | 480000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-scientist-job-in-multiple-locations-at-honhr1794894074 | Honhr | Data Scientist | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/data-engineer-analytics-job-in-bangalore-at-te-connectivity1796455871 | TE Connectivity | Data Engineer - Analytics | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-business-analyst-job-in-mumbai-at-oytra1795438450 | Oytra | Associate Business Analyst | Mumbai | 240000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-entry-trainee-job-in-bangalore-at-misterhair-private-limited1795062400 | Misterhair Private Limited | Data Entry Trainee | Bangalore | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-business-analyst-job-in-hyderabad-at-sterlingwhiz-solutions-private-limited1795264769 | Sterlingwhiz Solutions Private Limited | Associate Business Analyst | Hyderabad | 600000-720000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-engineer-job-in-multiple-locations-at-honhr1796019715 | Honhr | AI Engineer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-machine-learning-engineer-job-in-multiple-locations-at-honhr1796019700 | Honhr | Machine Learning Engineer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/digital-engineering-sw-ai-job-in-bangalore-at-te-connectivity1794267082 | TE Connectivity | Digital Engineering - SW & AI | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-executive-job-in-mumbai-at-polar-lifestyle-pvt-ltd1794213682 | Polar Lifestyle Pvt Ltd | Artificial Intelligence (AI) Executive | Mumbai | 200000-340000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-specialist-job-in-hyderabad-at-slot-in-solutions-private-limited1793966141 | Slot In Solutions Private Limited | Artificial Intelligence (AI) Specialist | Hyderabad | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-python-developer-job-in-multiple-locations-at-honhr1796017009 | Honhr | Python Developer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-associate-job-in-multiple-locations-at-talentjoin1795752346 | TalentJoin | Artificial Intelligence (AI) Associate | Hyderabad | 650000-900000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-associate-job-in-ahmedabad-at-head-hunter1794577384 | Head Hunter | Artificial Intelligence (AI) Associate | Ahmedabad | 3000000-3500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-kernel-engineer-job-in-pune-at-quadric1782952209 | Quadric | AI Kernel Engineer | Pune | yrs: unread
+- [ ] https://internshala.com/job/detail/deep-learning-compiler-engineer-job-in-pune-at-quadric1782952224 | Quadric | Deep Learning Compiler Engineer | Pune | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-video-editor-job-in-kolkata-at-solusi-next-step-talents-private-limited1794312303 | SOLUSI NEXT STEP TALENTS PRIVATE LIMITED | AI Video Editor | Kolkata | yrs: unread
+- [ ] https://internshala.com/job/detail/seo-geo-specialist--ai-search-optimization-job-in-pune-at-talentxo1796285063 | TalentXO | SEO & GEO Specialist – AI Search Optimization | Pune | 500000-900000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-hyderabad-at-hydizo-global-solutions-pvt-ltd1794993923 | Hydizo Global Solutions PVT LTD | Full Stack Developer | Hyderabad | 350000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-data-outreach-specialist-job-in-lucknow-at-3wheelsai1795419819 | 3Wheels.AI | AI Data Outreach Specialist | Lucknow | 216000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-graduate-engineer-trainee--iot-industrial-ai-job-in-jaipur-at-iotx-technologies-llp1795512602 | IOTX TECHNOLOGIES LLP | Graduate Engineer Trainee – IoT & Industrial AI | Jaipur | 400000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/ai-filmmaker-job-in-bangalore-at-ethereal-labs-private-limited1795603255 | Ethereal Labs Private Limited | AI Filmmaker | Bangalore | 500000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/artificial-intelligence-ai-executive-job-in-bangalore-at-adonis-nxt1794553289 | Adonis Nxt | Artificial Intelligence (AI) Executive | Bangalore | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/people-operations-specialist-ai-first-job-in-bangalore-at-talview1795070006 | Talview | People Operations Specialist (AI-First) | Bangalore | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-navi-mumbai-at-mobond-software-consultancy-services1794567731 | Mobond Software Consultancy Services | Software Developer | Navi Mumbai | 400000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-robotics-and-ai-trainer-job-in-multiple-locations-at-robo-labs1791955353 | Robo Labs | Robotics And AI Trainer | Kolkata | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/wordpress-web-developer-job-in-kolkata-at-toile1793867839 | Toile | Wordpress Web Developer | Kolkata | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/front-end-developer-job-in-mumbai-at-saffiretech1793188926 | SaffireTech | Front End Developer | Mumbai | 350000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/web-developer-job-in-bangalore-at-something-new-around-you-recco1796141534 | Something New Around You! (Recco) | Web Developer | Bangalore | 500000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/front-end-developer-job-in-bangalore-at-edufu-technologies-private-limited1795674831 | Edufu Technologies Private Limited | Front End Developer | Bangalore | 220000-275000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/wordpress-shopify-developer-job-in-mumbai-at-bloom-agency1796194497 | Bloom Agency | Wordpress & Shopify Developer | Mumbai | 200000-220000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/frontend-engineer-job-in-multiple-locations-at-honhr1796458767 | Honhr | Frontend Engineer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/junior-wordpress-developer-job-in-pune-at-strata-digital-geeks1794575110 | Strata Digital Geeks | Junior WordPress Developer | Pune | 220000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/software-engineer-job-in-chennai-at-intelisine-technologies1795765399 | Intelisine Technologies | Software Engineer | Chennai | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-full-stack-developer-job-in-multiple-locations-at-atma-times1794027395 | ATMA TIMES | Full Stack Developer | Thane | 360000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-web-developer-job-in-kolkata-at-samy-ak-it-solution-private-limited1792650318 | Samy Ak It Solution Private Limited | Web Developer | Kolkata | 612000-1330000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-web-developer-job-in-mumbai-at-break-the-code1794290715 | Break The Code | Junior Web Developer | Mumbai | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-jr-wordpress-developer-job-in-indore-at-bitcot-technologies1781915415 | Bitcot Technologies | Jr. Wordpress Developer | Indore | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-multiple-locations-at-honhr1796016842 | Honhr | Software Developer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-mumbai-at-instadukan1794737624 | Instadukan | Software Developer | Mumbai | 240000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-full-stack-app-developer-flutter-firebase-job-in-hyderabad-at-trust-keyper1794386794 | Trust Keyper | Junior Full Stack App Developer (Flutter & Firebase) | Hyderabad | 300000-480000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/devops-engineer-job-in-mumbai-at-iesoft-technologies-private-limited1795419847 | IESoft Technologies Private Limited | DevOps Engineer | Mumbai | 400000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/backend-engineer-job-in-multiple-locations-at-honhr1796458798 | Honhr | Backend Engineer | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-system-engineer-automation-job-in-bangalore-at-modelicon-infotech-llp1794544956 | ModeliCon InfoTech LLP | System Engineer (Automation) | Bangalore | 360000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-robotics-trainee-job-in-navi-mumbai-at-sarga-additive-manufacturing-private-limited1793969920 | Sarga Additive Manufacturing Private Limited | Junior Robotics Trainee | Navi Mumbai | 250000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-financial-analyst-job-in-multiple-locations-at-honhr1796019502 | Honhr | Financial Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/software-developer-job-in-coimbatore-at-magnic-technologies-pvt-ltd1794664392 | Magnic Technologies Pvt Ltd | Software Developer | Coimbatore | 300000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-cloud-support-engineer-job-in-multiple-locations-at-ascloudsecure1796032485 | ASCLOUDSECURE | Cloud Support Engineer | Chennai | 350000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-bangalore-at-tssnxt-labs-private-limited1794918029 | TSSNXT LABS PRIVATE LIMITED | Software Developer | Bangalore | 300000-450000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-software-developer-job-in-coimbatore-at-qaroo-india-private-limited1793876592 | Qaroo India Private Limited | Junior Software Developer | Coimbatore | 300000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/junior-software-developer-job-in-bangalore-at-careping1795859865 | CarePing | Junior Software Developer | Bangalore | 240000-340000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-dot-net-developer-job-in-kolkata-at-atharv-consulting1796377463 | Atharv Consulting | Dot Net Developer | Kolkata | 300000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-computer-vision-associate-job-in-indore-at-nexsis-solutions1796118557 | Nexsis Solutions | Junior Computer Vision Associate | Indore | 200000-216000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/wso2-developer-job-in-chennai-at-tellestia1796028491 | Tellestia | Wso2 Developer | Chennai | 1000000-1300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-indore-at-deqode1795588436 | Deqode | Software Developer | Indore | 200000-600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-godot-game-developer-job-in-multiple-locations-at-kidloland-kids-toddler-games-private-limited1794920639 | KIDLOLAND KIDS & TODDLER GAMES PRIVATE LIMITED | Godot Game Developer | Thane | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-unreal-developer-job-in-mumbai-at-kidloland-kids-toddler-games-private-limited1794917638 | KIDLOLAND KIDS & TODDLER GAMES PRIVATE LIMITED | Unreal Developer | Mumbai | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-software-developer-job-in-multiple-locations-at-dk-wealth1793852785 | DK Wealth | Junior Software Developer | Thane | 216000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-software-developer-job-in-jaipur-at-pioneer-e-solutions-private-limited1794910860 | Pioneer E Solutions Private Limited | Associate Software Developer | Jaipur | 360000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/oracle-developer-job-in-bangalore-at-aptiv1782261024 | Aptiv | Oracle Developer | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-jr-php-developer-job-in-indore-at-bitcot-technologies1782347428 | Bitcot Technologies | JR. PHP Developer | Indore | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/php-developer-job-in-kolkata-at-codezin-technology-solutions1796369670 | Codezin Technology Solutions | PHP Developer | Kolkata | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-technical-support-associate-job-in-multiple-locations-at-ascloudsecure1796040061 | ASCLOUDSECURE | Technical Support Associate | Chennai | 350000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/php-developer-job-in-multiple-locations-at-rickshesh-manchanda1794843007 | Rickshesh Manchanda | PHP Developer | Chennai | 500000-550000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-qa-testing-engineer-job-in-bangalore-at-antino1796387810 | Antino | QA Testing Engineer | Bangalore | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-software-tester-job-in-vashi-navi-mumbai-at-call-o-buzz-services1794465637 | Call O Buzz Services | Associate Software Tester | Vashi Navi Mumbai | 216000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-test-engineer-job-in-bangalore-at-abb1796455866 | ABB | Associate Test Engineer | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-test-engineer-job-in-bangalore-at-sastha-scientific-agencies1794382604 | Sastha Scientific Agencies | Test Engineer | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/quality-assurance-job-in-bangalore-at-aptiv1782433828 | Aptiv | Quality Assurance | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/qa-competent-assessor-job-in-bangalore-at-aptiv1782433878 | Aptiv | QA-Competent Assessor | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/business-intelligence-analyst-ii-job-in-bangalore-at-te-connectivity1796455865 | TE Connectivity | BUSINESS INTELLIGENCE ANALYST II | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/business-process-analyst-v-job-in-bangalore-at-te-connectivity1795674667 | TE Connectivity | BUSINESS PROCESS ANALYST V | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/strategy-analyst-job-in-multiple-locations-at-honhr1796461365 | Honhr | Strategy Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-business-analyst-job-in-jaipur-at-future-profilez-private-limited1795081337 | Future Profilez Private Limited | Business Analyst | Jaipur | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-instructor-job-in-multiple-locations-at-guruji-air-international1795179245 | Guruji AIR International | AI Instructor | Pune | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-research-analyst-job-in-multiple-locations-at-honhr1796016731 | Honhr | Research Analyst | Chennai | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-equity-research-analyst-job-in-multiple-locations-at-nextone-partners1793812940 | NextOne Partners | Equity Research Analyst | Thane | 550000-850000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/business-analyst-job-in-secunderabad-at-deepthought-culturetech-ventures-private-limited1794545592 | DeepThought CultureTech Ventures Private Limited | Business Analyst | Secunderabad | 500000-800000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/cloud-computing-associate-job-in-multiple-locations-at-axcessio1795247632 | Axcess.io | Cloud Computing Associate | Navi Mumbai | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-devops-support-engineer-job-in-multiple-locations-at-ascloudsecure1796032459 | ASCLOUDSECURE | DevOps Support Engineer | Chennai | 350000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/quality-assurance-executive-job-in-vadodara-at-prahas-health-care1795068175 | Prahas Health Care | Quality Assurance Executive | Vadodara | 240000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/qa-qc-faculty-job-in-kochi-at-techshore-inspection-services1796379163 | Techshore Inspection Services | QA/QC Faculty | Kochi | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/quality-assurance-qa-engineer-job-in-jaipur-at-sarda-metal-powders1795264809 | Sarda Metal Powders | Quality Assurance (QA) Engineer | Jaipur | 336000-480000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-part-time-junior-it-support-field-executive-job-in-vadodara-at-i-i-enterprise1796105240 | I I ENTERPRISE | Junior IT Support & Field Executive | Vadodara | 200000-400001 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/cyber-security-trainee-job-in-multiple-locations-at-eargs1796219142 | Eargs | Cyber Security Trainee | Thane | 288000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/internet-of-things-iot-trainee-job-in-mumbai-at-ciss-limited1795432281 | CISS Limited | Internet of Things (IoT) Trainee | Mumbai | 300001-500002 INR | yrs: unread
+
 ## Processed

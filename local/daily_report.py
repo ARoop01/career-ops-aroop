@@ -23,7 +23,7 @@ def loc_score(l):
     if re.search(r'noida|bhubaneswar', l, re.I): return 1.0
     if re.search(r'work from home|remote', l, re.I): return 0.8
     if re.search(r'delhi|gurgaon|gurugram|ghaziabad|faridabad', l, re.I): return 0.7
-    return 0.0
+    return 0.6   # anywhere else in India (scan is India-only)
 
 def lpa(s):
     m = re.match(r'(\d+)-(\d+)', s or '')
