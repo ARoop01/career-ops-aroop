@@ -2,6 +2,7 @@
 
 **Location:** Bhubaneswar, India
 **Email:** arooppradhan01@gmail.com
+**Phone:** +91-9437491881
 **LinkedIn:** linkedin.com/in/aroop-pradhan
 **GitHub:** github.com/ARoop01
 
