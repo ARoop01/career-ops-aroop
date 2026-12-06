@@ -1,0 +1,5 @@
+# Established companies (MNCs or 10+ years old) that post on Internshala and other aggregators.
+# Matched as a lowercase substring of the company name. The daily AI pass adds well-known ones it sees.
+gilead sciences
+moody's
+rws

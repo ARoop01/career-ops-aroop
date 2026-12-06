@@ -354,4 +354,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/cyber-security-trainee-job-in-multiple-locations-at-eargs1796219142 | Eargs | Cyber Security Trainee | Thane | 288000-360000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/internet-of-things-iot-trainee-job-in-mumbai-at-ciss-limited1795432281 | CISS Limited | Internet of Things (IoT) Trainee | Mumbai | 300001-500002 INR | yrs: unread
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=141822 | IBM | Application Developer-Microsoft Dynamics 365 Finance & Operations | Bangalore, IN · Hybrid | posted: 2026-11-18 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143085 | IBM | Infrastructure Specialist-Cloud Application Operations | CHENNAI, IN · Hybrid | posted: 2026-12-03 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142009 | IBM | Application Developer-ServiceNow Implementation | Bangalore, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=143461 | IBM | Data Engineer-Data Modeling | Kolkata, IN · Hybrid | posted: 2026-11-25 | yrs: unread
+- [ ] https://internshala.com/job/detail/data-engineer-job-in-bangalore-at-gilead-sciences-incorporation1796499065 | Gilead Sciences Incorporation | Data Engineer | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-business-analyst-job-in-bangalore-at-moodys1796499065 | Moody's | Associate Business Analyst | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/qa-engineer-job-in-indore-at-rws1796499065 | RWS | QA Engineer | Indore | yrs: unread
+
 ## Processed

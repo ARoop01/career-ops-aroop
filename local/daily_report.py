@@ -50,9 +50,13 @@ def note(role, company):
 first_seen, portal = {}, {}
 with open(os.path.join(ROOT, 'data/scan-history.tsv'), newline='') as f:
     for r in csv.DictReader(f, delimiter='\t'):
-        first_seen.setdefault(r['url'], r['first_seen'])
+        if r['status'] == 'added':      # date the job entered the inbox, not an earlier skip
+            first_seen.setdefault(r['url'], r['first_seen'])
         portal.setdefault(r['url'], r['portal'])
 SMALL_BOARDS = ('internshala',)   # aggregator boards: mostly small local companies
+# Established companies (MNC / 10+ yrs) that also post on aggregators: one lowercase name per line.
+_est = os.path.join(ROOT, 'local/established-companies.txt')
+KNOWN_ESTABLISHED = [l.strip().lower() for l in open(_est) if l.strip() and not l.startswith('#')] if os.path.exists(_est) else []
 LEVEL_RE = re.compile(r'\b(II|III|IV)\b|\b(?:engineer|developer|analyst|scientist|sde)[- ]?[23]\b|\b(senior|sr\.?|lead|staff|principal|manager|architect|experienced)\b', re.I)   # fresher rule: level-II+/senior titles
 
 import json
@@ -75,7 +79,8 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     my = ai.get(url, {}).get('min_years')
     if isinstance(my, (int, float)) and my > 2:
         continue
-    small = portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url
+    small = (portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url) \
+        and not any(k in company.lower() for k in KNOWN_ESTABLISHED)
     wfh = bool(re.search(r'work from home|remote', loc, re.I))
     if small and not wfh:
         continue   # rule: small/local companies only when the job is work-from-home

@@ -1,0 +1,86 @@
+{
+ "https://internshala.com/job/detail/associate-business-analyst-job-in-bangalore-at-moodys1796499065": {
+  "fit": 1.5,
+  "min_years": 3,
+  "note": "Requires 3-4 years as a Business Analyst (above your 0-2 limit).",
+  "how_to_apply": "Confirm on Moody's careers site",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/data-engineer-job-in-bangalore-at-gilead-sciences-incorporation1796499065": {
+  "fit": 2.0,
+  "min_years": 4,
+  "note": "Requires 4+ years in data engineering (PySpark, Databricks, AWS).",
+  "how_to_apply": "Confirm on Gilead careers site",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=143085": {
+  "fit": 3.0,
+  "min_years": null,
+  "note": "JD unreadable from the cloud scanner: check the years on IBM's page before applying. Entry-level IBM 'Associate' roles often accept freshers; verify.",
+  "how_to_apply": "IBM careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=142009": {
+  "fit": 3.0,
+  "min_years": null,
+  "note": "JD unreadable from the cloud scanner: check the years on IBM's page before applying. Entry-level IBM 'Associate' roles often accept freshers; verify.",
+  "how_to_apply": "IBM careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=143461": {
+  "fit": 3.0,
+  "min_years": null,
+  "note": "JD unreadable from the cloud scanner: check the years on IBM's page before applying. Entry-level IBM 'Associate' roles often accept freshers; verify.",
+  "how_to_apply": "IBM careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/qa-engineer-job-in-indore-at-rws1796499065": {
+  "fit": 1.5,
+  "min_years": 4,
+  "note": "Requires 4+ years in QA.",
+  "how_to_apply": "Confirm on RWS careers site",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=141822": {
+  "fit": 2.5,
+  "min_years": null,
+  "note": "JD unreadable from the cloud scanner: check the years on IBM's page before applying. Needs MS Dynamics 365 F&O, which isn't on your CV.",
+  "how_to_apply": "IBM careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ }
+}
