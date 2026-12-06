@@ -362,4 +362,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/associate-business-analyst-job-in-bangalore-at-moodys1796499065 | Moody's | Associate Business Analyst | Bangalore | yrs: unread
 - [ ] https://internshala.com/job/detail/qa-engineer-job-in-indore-at-rws1796499065 | RWS | QA Engineer | Indore | yrs: unread
 
+- [ ] https://internshala.com/job/detail/business-analyst-job-in-bangalore-at-nobrokerhood1796538741 | NoBrokerHood | Business Analyst | Bangalore | 550000-900000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/java-full-stack-developer-job-in-bangalore-at-colt-technology-services1796542265 | Colt Technology Services | Java Full Stack Developer | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/inspection-engineer-trainee-job-in-bangalore-at-wanaka-capital1796534060 | Wanaka Capital | Inspection Engineer Trainee | Bangalore | 200000-250000 INR | yrs: unread
+
+- [ ] https://internshala.com/job/detail/data-analyst-job-in-telangana-at-entain1796542264 | Entain | Data Analyst | Telangana | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-and-robotics-trainer-job-in-haryana-at-stempedia1796139552 | STEMpedia | AI And Robotics Trainer | Haryana | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/engineer-application-development-java-full-stack-job-in-haryana-at-colt-technology-services1796542265 | Colt Technology Services | Engineer, Application Development (Java Full Stack) | Haryana | yrs: unread
+- [ ] https://internshala.com/job/detail/qa-automation-engineer-data-job-in-maharashtra-at-morningstar1796196671 | Morningstar | QA Automation Engineer (Data) | Maharashtra | yrs: unread
+- [ ] https://internshala.com/job/detail/analyst-cmbs-ratings-india-job-in-maharashtra-at-morningstar1796196677 | Morningstar | Analyst, CMBS Ratings - India | Maharashtra | yrs: unread
+- [ ] https://internshala.com/job/detail/talent-acquisition-operations-analyst-job-in-maharashtra-at-morningstar1796196680 | Morningstar | Talent Acquisition Operations Analyst | Maharashtra | yrs: unread
+
 ## Processed
