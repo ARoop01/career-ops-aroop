@@ -373,4 +373,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/analyst-cmbs-ratings-india-job-in-maharashtra-at-morningstar1796196677 | Morningstar | Analyst, CMBS Ratings - India | Maharashtra | yrs: unread
 - [ ] https://internshala.com/job/detail/talent-acquisition-operations-analyst-job-in-maharashtra-at-morningstar1796196680 | Morningstar | Talent Acquisition Operations Analyst | Maharashtra | yrs: unread
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147979 | IBM | Process Analyst Human Resource Operations - EDM | Bangalore, IN | posted: 2026-12-07 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557114116&domain=microsoft.com | Microsoft | Technical Support Engineering | India, Karnataka, Bangalore | posted: 2026-12-07 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557109127&domain=microsoft.com | Microsoft | Technical Support Engineering | India, Karnataka, Bangalore | posted: 2026-12-07 | yrs: unread
+- [ ] https://internshala.com/job/detail/data-analyst-job-in-pune-at-adex-media-hub1796643009 | Adex Media Hub | Data Analyst | Pune | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-part-time-artificial-intelligence-ai-specialist-job-at-quickhyre1796636192 | QuickHyre | Artificial Intelligence (AI) Specialist | Work from home | 3200000-3600000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-orchestrator-ai-product-builder-freelance-job-at-circuscompany1796626865 | circuscompany | AI Orchestrator (AI Product Builder)- Freelance | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-quickhyre1796636061 | QuickHyre | Full Stack Developer | Work from home | 2400000-4500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/front-end-developer-job-in-ahmedabad-at-mayur-web-technology1796657164 | Mayur Web Technology | Front End Developer | Ahmedabad | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/javascript-developer-job-in-ahmedabad-at-ohs-gaming1796632781 | OHS gaming | JavaScript Developer | Ahmedabad | 300000-400000 INR | yrs: unread
+
 ## Processed

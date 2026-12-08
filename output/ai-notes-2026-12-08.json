@@ -1,0 +1,74 @@
+{
+ "https://internshala.com/job/detail/remote-full-stack-developer-job-at-quickhyre1796636061": {
+  "fit": 3.0,
+  "min_years": 2,
+  "note": "Stack matches you closely (React, Node.js, TypeScript, PostgreSQL, LLM APIs) but asks 2+ years. QuickHyre is a hiring platform: check whether the role is theirs or a client's.",
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "pitch": "I build full-stack products end to end. PulseFlow, my telehealth platform, uses React, Vite, Node.js, Express, Prisma and PostgreSQL, with separate patient and physician portals, real-time consultations over Socket.IO and JWT login on a 16-entity data model. In FitIT I wired the Anthropic Claude API through a Supabase Edge Function so users can log meals in English or Hinglish, in a TypeScript monorepo with Zod, Zustand and TanStack Query. At NIC I built a scraping pipeline that cut manual effort by 85%. I'm a 2026 graduate, not yet at 2 years of experience, but I ship working features, own them, and learn fast.",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/remote-part-time-artificial-intelligence-ai-specialist-job-at-quickhyre1796636192": {
+  "fit": 2.5,
+  "min_years": 1,
+  "note": "ML/NLP role, 1 year asked. Caution: 32-36 LPA for a remote part-time role is far above market; ask what the pay covers before investing time. Never pay any fee.",
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "pitch": "At the National Informatics Centre I built a sentiment analysis system that classified 10,000+ public comments with 78% accuracy, plus a web scraping pipeline that cut manual effort by 85%. My suicidal ideation detection project compared Random Forest, SVM, LSTM and BERT, reaching 92% accuracy and 89% F1, with text preprocessing in NLTK and spaCy. I have also integrated an LLM (the Claude API) into a production-style app. I work in Python daily and would bring NLP and machine learning skills to improving candidate matching and your chatbot. I'm a 2026 graduate with internship experience.",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/fresher-remote-ai-orchestrator-ai-product-builder-freelance-job-at-circuscompany1796626865": {
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Freelance, fully remote, no experience needed; you lead AI agents across planning, design, dev and marketing. Foreign company, contract work, not a full-time job.",
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "pitch": "I enjoy taking a product from idea to launch. I have built and shipped several apps on my own: FitIT, a cross-platform fitness app where users describe meals in English or Hinglish and the Claude API returns nutrition info; Hisaab, an offline-first finance tracker that reads UPI SMS alerts; and PulseFlow, a telehealth platform with real-time consultations. That meant planning features, designing screens, writing the code and testing it myself, and I use AI tools heavily to move faster. I'm a 2026 Computer and Communication Engineering graduate who takes ownership of what I deliver.",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557114116&domain=microsoft.com": {
+  "fit": 2.5,
+  "min_years": null,
+  "note": "Microsoft support engineering; JD unreadable from the cloud, check the years asked. Support role, not data/dev.",
+  "how_to_apply": "Microsoft careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557109127&domain=microsoft.com": {
+  "fit": 2.5,
+  "min_years": null,
+  "note": "Microsoft support engineering; JD unreadable from the cloud, check the years asked. Support role, not data/dev.",
+  "how_to_apply": "Microsoft careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=147979": {
+  "fit": 1.5,
+  "min_years": null,
+  "note": "HR operations process role, not tech.",
+  "how_to_apply": "IBM careers site: account + form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ }
+}
