@@ -383,4 +383,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/front-end-developer-job-in-ahmedabad-at-mayur-web-technology1796657164 | Mayur Web Technology | Front End Developer | Ahmedabad | 200000-300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/javascript-developer-job-in-ahmedabad-at-ohs-gaming1796632781 | OHS gaming | JavaScript Developer | Ahmedabad | 300000-400000 INR | yrs: unread
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Named-Account-Executive---Commerce-Cloud_JR353624 | Salesforce | Named Account Executive - Commerce Cloud | 2 Locations | posted: 2026-12-08 | yrs: 8-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116 | Salesforce | Software Engineering AMTS | 2 Locations | posted: 2026-12-08 | yrs: none stated
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Social-Experience-Analyst_JR367933 | Salesforce | Social Experience Analyst | India - Hyderabad | posted: 2026-12-08 | yrs: 1-3
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515 | Salesforce | Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking) | India - Hyderabad | posted: 2026-12-08 | yrs: pref 1-2
+- [ ] https://www.amazon.jobs/en/jobs/10622885/data-center-infrastructure-engineer-fire-protection-mech-fire-and-water-system-engineering | ADSIPL - Maharashtra | Data Center Infrastructure Engineer, Fire Protection, Mech, Fire and Water System Engineering | Mumbai, Maharashtra, IND | posted: 2026-12-08 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10616803/data-engineer-i | ADCI HYD 13 SEZ | Data Engineer I | Hyderabad, Telangana, IND | posted: 2026-12-08 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10619997/data-engineer-ww-ops-finance-s-a | ASSPL - Karnataka | Data Engineer, WW Ops Finance S&A | Bengaluru, Karnataka, IND | posted: 2026-12-08 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557051010&domain=microsoft.com | Microsoft | Software Engineer | India, Karnataka, Bangalore | posted: 2026-12-08 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557113347&domain=microsoft.com | Microsoft | Software Engineering | India, Multiple Locations, Multiple Locations · India, Karnataka, Bangalore · India, Telangana, Hyderabad | posted: 2026-12-08 | yrs: unread
+- [ ] https://internshala.com/job/detail/data-analytics-executive-job-in-multiple-locations-at-adex-media-hub1796727867 | Adex Media Hub | Data Analytics Executive | Pune | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-data-analytics-specialist-job-at-moltonrox-solutions-incorporation1796719394 | MoltonRox Solutions Incorporation | Data Analytics Specialist | Work from home | 200000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-tech-operations-assistant-job-in-bangalore-at-skills-beyond-education1796704042 | Skills Beyond Education | AI & TECH OPERATIONS ASSISTANT | Bangalore | 200000-216000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-bangalore-at-vimaksh-private-limited1796729460 | Vimaksh Private Limited | Full Stack Developer | Bangalore | 650000-860000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-nodejs-junior-developer-job-at-advancequiz1796733793 | AdvanceQuiz | NodeJs Junior Developer | Work from home | 300000-700000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/junior-business-analyst-job-in-ahmedabad-at-chandermauli1796717716 | Chandermauli | Junior Business Analyst | Ahmedabad | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ios-app-developer-job-in-delhi-at-iotfy-solutions-private-limited1796708921 | IoTfy Solutions Private Limited | iOS App Developer | Delhi | 300000-600000 INR | yrs: unread
+
 ## Processed
