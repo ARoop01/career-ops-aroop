@@ -60,10 +60,13 @@ KNOWN_ESTABLISHED = [l.strip().lower() for l in open(_est) if l.strip() and not 
 LEVEL_RE = re.compile(r'\b(II|III|IV)\b|\b(?:engineer|developer|analyst|scientist|sde)[- ]?[23]\b|\b(senior|sr\.?|lead|staff|principal|manager|architect|experienced)\b', re.I)   # fresher rule: level-II+/senior titles
 
 import json
+import glob
 ai = {}
-ai_path = os.path.join(ROOT, f'output/ai-notes-{today}.json')
-if os.path.exists(ai_path):
-    ai = json.load(open(ai_path))   # {url: {"fit": 4.2, "note": "...", "contact": "Name, Title", "contact_url": "..."}}
+# Every day's notes, oldest first, so a later day's note on the same job wins and older
+# findings (min_years, fit) keep applying in "All open".
+for ai_path in sorted(glob.glob(os.path.join(ROOT, 'output/ai-notes-*.json'))):
+    if os.path.basename(ai_path) <= f'ai-notes-{today}.json':
+        ai.update(json.load(open(ai_path)))   # {url: {"fit": 4.2, "note": "...", "contact": "Name, Title", "contact_url": "..."}}
 
 rows = []
 for line in open(os.path.join(ROOT, 'data/pipeline.md')):
@@ -89,9 +92,13 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     lo, hi = lpa(sal)
     score = w + loc_score(loc) + (1.0 if ctype == 'Established' else 0) + (0.5 if hi and hi >= 4 else -0.5 if hi and hi < 3 else 0)
     prio = 'High' if score >= 4.0 else 'Medium' if score >= 2.5 else 'Low'
+    fit = ai.get(url, {}).get('fit')
+    if isinstance(fit, (int, float)):   # the AI read of the JD outranks the title-based score
+        prio = 'High' if fit >= 4.0 else 'Low' if fit <= 2.0 else 'Medium'
     rows.append(dict(ctype=ctype, prio=prio, score=round(score, 1), role=role, company=company, cat=cat, loc=loc,
                      sal=f'{lo:.1f}-{hi:.1f}' if lo is not None else '', seen=first_seen.get(url, ''), url=url, ai=ai.get(url, {})))
-rows.sort(key=lambda r: (-r['score'], r['company']))
+RANK = {'High': 0, 'Medium': 1, 'Low': 2}
+rows.sort(key=lambda r: (RANK[r['prio']], -(r['ai'].get('fit') or 0), -r['score'], r['company']))
 
 HEAD = ['Priority', 'Score', 'AI fit (1-5)', 'AI note', 'Suggested contact', 'Role', 'Company', 'Company type', 'Category', 'Location', 'Salary (LPA)', 'First seen', 'Apply link',
         'How to apply', 'Ready-to-paste answer (why hire me)', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',

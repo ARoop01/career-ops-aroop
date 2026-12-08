@@ -35,7 +35,7 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
    - For fit >= 3.5 (cap 8): `contact` = ONE public, work-related person (recruiter, HR, founder, or
      data/engineering lead) found on a public page, with `contact_url`. Never invent; blank if unsure.
      Do not log in anywhere or scrape LinkedIn.
-   - For fit >= 4.0 (cap 5): tailored one-page CV with the career-ops `pdf` mode (reformulate, never
+   - For fit >= 4.0 (cap 5): tailored one-page CV (quickest: copy `output/resume/Aroop_Pradhan_Resume.tex` to `output/cv/`, switch the `\headline` line to the matching role, `pdflatex`; or the career-ops `pdf` mode) (reformulate, never
      fabricate; `cv.md` is the only source of facts). Put the repo-relative PDF path in `cv_path`.
    - Write `output/ai-notes-$TODAY.json`: `{"<job url>": {"fit": 4.2, "min_years": 0, "note": "...",
      "how_to_apply": "...", "pitch": "...", "hr_email": "", "hr_email_source": "", "contact": "Name, Title",
