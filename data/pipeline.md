@@ -407,4 +407,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/index-calculation-and-distribution-analyst-icad-analyst-job-in-jaunpur-uttar-pradesh-at-s-p-global1796761865 | S&P Global | Index Calculation And Distribution Analyst (ICAD Analyst) | Jaunpur, Uttar Pradesh | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-associate-bus-systems-analyst-job-in-haryana-at-moodys1794591067 | Moody's | Associate Bus Systems Analyst | Haryana | yrs: unread
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Business-Analyst--Product---Pricing-Operations_JR366420 | Salesforce | Technical Business Analyst, Product & Pricing Operations | India - Hyderabad | posted: 2026-12-09 | yrs: 1/3+
+- [ ] https://www.amazon.jobs/en/jobs/10624113/business-analyst-i-roc-analytics | ADCI HYD 20 SEZ | Business Analyst I, ROC Analytics | Hyderabad, Telangana, IND | posted: 2026-12-09 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics | Amazon Dev Center India - Hyderabad | Data Engineer I, Translation Services Data and Analytics | Hyderabad, Telangana, IND | posted: 2026-12-09 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027 | Google | Software Engineer, ML Infrastructure, PhD, Early Career, 2027 | Bengaluru, Karnataka, India | posted: 2026-12-09 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=139000 | IBM | Software Developer - Confluent | Bangalore, IN · Remote | posted: 2026-12-09 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146902 | IBM | Application Developer-Azure Cloud Migration | Bangalore, IN · Hybrid | posted: 2026-12-09 | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-bharat-ai-vyapari1796795940 | Bharat AI Vyapari | Full-Stack Developer | Work from home | 200000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-full-stack-developer-job-in-hyderabad-at-sphinxhireai-private-limited1796825760 | SPHINXHIRE.AI PRIVATE LIMITED | Full Stack Developer | Hyderabad | 350000-550000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-software-developer-job-at-quickleap-innovations-private-limited1796811312 | QUICKLEAP INNOVATIONS PRIVATE LIMITED | Software Developer | Work from home | 200000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-associate-software-developer-job-at-arcus-co-capital1796794880 | Arcus & Co. Capital (London, United Kingdom) | Associate Software Developer | Work from home | 500000-1000000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-programmer-job-in-noida-at-omnilink-technology-private-limited1796819408 | Omnilink Technology Private Limited | Associate Programmer | Noida | 500000-800000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-front-end-developer-job-at-datavinci-private-limited1796797347 | DataVinci Private Limited | Front End Developer | Work from home | yrs: unread
+
 ## Processed
