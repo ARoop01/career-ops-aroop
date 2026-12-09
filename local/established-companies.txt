@@ -1,8 +1,58 @@
 # Established companies (MNCs or 10+ years old) that post on Internshala and other aggregators.
 # Matched as a lowercase substring of the company name. The daily AI pass adds well-known ones it sees.
-gilead sciences
-moody's
-rws
+accenture
+american express
+barclays
+bosch
+capgemini
+cisco
+citi
+cognizant
 colt technology
+dell
+deloitte
+deutsche bank
 entain
+ericsson
+ernst & young
+exl
+ey
+fractal
+gartner
+genpact
+gilead sciences
+goldman sachs
+hcl
+honeywell
+hp
+hsbc
+infosys
+intel
+jp morgan
+jpmorgan
+kantar
+kpmg
+latentview
+moody's
+morgan stanley
 morningstar
+mu sigma
+nielsen
+nokia
+oracle
+philips
+pricewaterhouse
+pwc
+qualcomm
+rws
+s&p global
+samsung
+sap
+siemens
+tata consultancy
+tcs
+tech mahindra
+wells fargo
+wipro
+wns
+zs associates

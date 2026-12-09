@@ -400,4 +400,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/junior-business-analyst-job-in-ahmedabad-at-chandermauli1796717716 | Chandermauli | Junior Business Analyst | Ahmedabad | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-ios-app-developer-job-in-delhi-at-iotfy-solutions-private-limited1796708921 | IoTfy Solutions Private Limited | iOS App Developer | Delhi | 300000-600000 INR | yrs: unread
 
+- [ ] https://www.google.com/about/careers/applications/jobs/results/86512780315632326-ai-outcome-customer-engineer-forward-deployed-engineering | Google | AI Outcome Customer Engineer, Forward Deployed Engineering | Mumbai, Maharashtra, India | posted: 2026-12-08 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-analytics-associate-job-in-multiple-locations-at-deepthought-culturetech-ventures-private-limited1796782183 | DeepThought CultureTech Ventures Private Limited | Data Analytics Associate | Secunderabad | 500000-800000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/controls-analyst-job-in-haryana-at-moodys1796761865 | Moody's | Controls Analyst | Haryana | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-software-developer-fresher-job-at-mellow-vault1796754665 | Mellow Vault | Software Developer Fresher | Work from home | 300000-400000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/index-calculation-and-distribution-analyst-icad-analyst-job-in-jaunpur-uttar-pradesh-at-s-p-global1796761865 | S&P Global | Index Calculation And Distribution Analyst (ICAD Analyst) | Jaunpur, Uttar Pradesh | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-bus-systems-analyst-job-in-haryana-at-moodys1794591067 | Moody's | Associate Bus Systems Analyst | Haryana | yrs: unread
+
 ## Processed

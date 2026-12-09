@@ -1,0 +1,62 @@
+{
+ "https://internshala.com/job/detail/fresher-associate-bus-systems-analyst-job-in-haryana-at-moodys1794591067": {
+  "fit": 4.5,
+  "min_years": 0,
+  "note": "Best match today. Fresher role in Moody's Data & Analytics team (Haryana, likely Gurugram): Power BI, SQL, Python, Git, Agile, structured + unstructured data, BI support and SOPs. Gaps: Microsoft Fabric/Databricks, PySpark, cloud. Not yet confirmed on Moody's careers site: check it there first.",
+  "how_to_apply": "Posted on Internshala via myGwork: search the same title on Moody's own careers site and apply there.",
+  "cv_path": "output/cv/Aroop_Pradhan_Moodys_BSA.pdf",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": ""
+ },
+ "https://internshala.com/job/detail/fresher-remote-software-developer-fresher-job-at-mellow-vault1796754665": {
+  "fit": 3.5,
+  "min_years": 0,
+  "note": "Fresher software developer, 3-4 LPA. Listed as remote but the post says 'Job Location: Noida' (your top city); confirm which. Small company. Asks JavaScript, Python, SQL, React/Node, Git, REST: all on your CV.",
+  "how_to_apply": "Internshala 1-click (logged in)",
+  "pitch": "I'm a 2026 Computer and Communication Engineering graduate who loves building real software. I've shipped full-stack projects end to end: PulseFlow, a telehealth platform in React, Node.js, Express and PostgreSQL with JWT login and real-time consultations; Hisaab, an offline-first finance tracker with a Node.js backend; and FitIT, a cross-platform TypeScript app that uses an LLM API. At the National Informatics Centre I built a Python web scraping pipeline that cut manual effort by 85%. I use Git and GitHub daily, work comfortably with REST APIs and SQL, and pick up new technologies quickly.",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/controls-analyst-job-in-haryana-at-moodys1796761865": {
+  "fit": 2.0,
+  "min_years": 2,
+  "note": "Asks 2+ years in AI risk, IT audit, GRC or information security; a risk/controls role, not data or dev.",
+  "how_to_apply": "Posted on Internshala via myGwork: search the same title on Moody's own careers site and apply there.",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/index-calculation-and-distribution-analyst-icad-analyst-job-in-jaunpur-uttar-pradesh-at-s-p-global1796761865": {
+  "fit": 1.5,
+  "min_years": 3,
+  "note": "Requires 3+ years in financial services.",
+  "how_to_apply": "S&P Global careers site",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/86512780315632326-ai-outcome-customer-engineer-forward-deployed-engineering": {
+  "fit": 2.0,
+  "min_years": 3,
+  "note": "Requires 3 years troubleshooting for customers, plus conversational AI / Dialogflow experience.",
+  "how_to_apply": "Google careers site",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ }
+}

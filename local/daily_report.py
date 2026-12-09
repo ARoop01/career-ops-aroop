@@ -83,7 +83,7 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     if isinstance(my, (int, float)) and my > 2:
         continue
     small = (portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url) \
-        and not any(k in company.lower() for k in KNOWN_ESTABLISHED)
+        and not any(re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', company.lower()) for k in KNOWN_ESTABLISHED)
     wfh = bool(re.search(r'work from home|remote', loc, re.I))
     if small and not wfh:
         continue   # rule: small/local companies only when the job is work-from-home
