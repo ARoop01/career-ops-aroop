@@ -85,6 +85,20 @@ for ai_path in sorted(glob.glob(os.path.join(ROOT, 'output/ai-notes-*.json'))):
     if os.path.basename(ai_path) <= f'ai-notes-{today}.json':
         ai.update(json.load(open(ai_path)))   # {url: {"fit": 4.2, "note": "...", "contact": "Name, Title", "contact_url": "..."}}
 
+# Job descriptions saved by scan.mjs and local/fetch_jds.py: {url: {text|closed|fail, exp_months}}
+JD = {}
+_jdp = os.path.join(ROOT, 'data/jd-text.jsonl')
+if os.path.exists(_jdp):
+    for _l in open(_jdp):
+        try: _r = json.loads(_l)
+        except Exception: continue
+        _old = JD.get(_r.get('url'), {})
+        if _r.get('text') or _r.get('closed') or not (_old.get('text') or _old.get('closed')):
+            JD[_r['url']] = {**_old, **_r}
+
+_jyp = os.path.join(ROOT, 'data/jd-years.json')
+JDY = json.load(open(_jyp)) if os.path.exists(_jyp) else {}
+
 rows = []
 for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     if not line.startswith('- [ ] '): continue
@@ -98,6 +112,14 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
         continue
     ym = re.search(r'\byrs: (?:skill )?(\d+)\+?', line)   # scanner's read of the JD ("pref N+" is only preferred)
     if ym and int(ym.group(1)) > 2:
+        continue
+    jy = JDY.get(url, {}).get('min')        # scanner's years parser run on the saved JD text
+    if isinstance(jy, (int, float)) and jy > 2 and not isinstance(ai.get(url, {}).get('min_years'), (int, float)):
+        continue
+    if JD.get(url, {}).get('closed'):
+        continue   # the employer's own system says the posting is withdrawn
+    em = JD.get(url, {}).get('exp_months')   # Internshala JSON-LD monthsOfExperience
+    if isinstance(em, (int, float)) and em > 24:
         continue
     my = ai.get(url, {}).get('min_years')
     if isinstance(my, (int, float)) and my > 2:
@@ -212,18 +234,37 @@ isheet(wb.create_sheet('Internships (new)'), inew)
 isheet(wb.create_sheet('Internships (all)'), irows)
 
 # ---- Web board data (output/site/data.json; local/site/index.html renders it) ----
+TEAM = lambda cat: 'data analyst OR data scientist' if cat == 'Data / Analyst' else 'machine learning OR data scientist' if cat == 'AI / ML' \
+    else 'QA OR test engineer' if cat == 'QA / Testing' else 'software engineer'
+REMOTE_RE = re.compile(r'work from home|remote|anywhere', re.I)
+def jd_state(url):
+    j = JD.get(url, {})
+    return 'text' if j.get('text') else 'closed' if j.get('closed') else 'none'
+def cv_link(path):
+    """Copy a tailored CV into the site so the board can open it; returns a site-relative link."""
+    src = os.path.join(ROOT, path or '')
+    if not path or not os.path.isfile(src): return ''
+    os.makedirs(os.path.join(ROOT, 'output/site/cv'), exist_ok=True)
+    shutil.copy2(src, os.path.join(ROOT, 'output/site/cv', os.path.basename(src)))
+    return 'cv/' + urllib.parse.quote(os.path.basename(src))
 def jrow(r):
     a = r['ai']
     fam = pitch_family(r['role'])
     return dict(p=r['prio'], s=r['score'], f=a.get('fit', ''), n=a.get('note', ''), role=r['role'], co=r['company'], t=r['ctype'],
                 cat=r['cat'], loc=r['loc'], sal=r['sal'], seen=r['seen'], url=r['url'],
+                yrs=a['min_years'] if isinstance(a.get('min_years'), (int, float)) else JDY.get(r['url'], {}).get('min', ''),
                 how=a.get('how_to_apply') or ('Internshala: 1-click apply when logged in' if r['ctype'] != 'Established' else 'Company careers site (account needed)'),
-                fam=fam, pitch=a.get('pitch', ''), hr=a.get('hr_email', ''), contact=a.get('contact', ''), curl=a.get('contact_url', ''),
-                rec=li(r['company'], 'recruiter OR HR OR talent'))
+                fam=fam, pitch=a.get('pitch', ''), hr=a.get('hr_email', ''), hrsrc=a.get('hr_email_source', ''),
+                mail=mailto(a['hr_email'], r['role'], r['company']) if a.get('hr_email') else '',
+                contact=a.get('contact', ''), curl=a.get('contact_url', ''), cv=cv_link(a.get('cv_path')),
+                rec=li(r['company'], 'recruiter OR HR OR talent'), team=li(r['company'], TEAM(r['cat'])),
+                out=note(r['role'], r['company']), remote=bool(REMOTE_RE.search(r['loc'])), jd=jd_state(r['url']))
 def irow(r):
-    return dict(p=r['prio'], s=r['score'], where=r['place'], role=r['title'], co=r['company'], cat=r['cat'], stipend=r['stipend'],
+    return dict(p=r['prio'], s=r['score'], where=r['place'], loc=r['location'], role=r['title'], co=r['company'], cat=r['cat'], stipend=r['stipend'],
                 dur=r['duration'], posted=r['posted'], ppo=r['ppo'], pt=r['part_time'], skills=r['skills'], seen=r['first_seen'],
-                url=r['url'], fam=pitch_family(r['title']), rec=li(r['company'], 'recruiter OR HR OR founder'))
+                url=r['url'], fam=pitch_family(r['title']), rec=li(r['company'], 'recruiter OR HR OR founder'),
+                team=li(r['company'], TEAM(r['cat'])), out=note(r['title'] + ' internship', r['company']),
+                how='Internshala: 1-click apply when logged in', remote=r['place'] == 'Remote', jd=jd_state(r['url']))
 site = os.path.join(ROOT, 'output/site')
 os.makedirs(site, exist_ok=True)
 fams = {k: v for k, v in PITCHES.items() if not k.startswith('_')}
@@ -231,6 +272,17 @@ json.dump(dict(updated=datetime.datetime.now(datetime.timezone(datetime.timedelt
                today=today, pitches=fams, intern_pitches={k: v.replace('this role', 'this internship') for k, v in fams.items()},
                jobs=[jrow(r) for r in rows], interns=[irow(r) for r in irows]),
           open(os.path.join(site, 'data.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+_board = [r['url'] for r in rows] + [r['url'] for r in irows]
+def _clean(t):
+    if '<' in t and re.search(r'</?(p|li|ul|br|div|h\d|strong|em|a)\b', t, re.I):   # some feeds keep HTML
+        t = re.sub(r'(?i)<br\s*/?>|</p>|</li>|</h\d>|</div>|</ul>', '\n', t)
+        t = re.sub(r'(?i)<li[^>]*>', '\n• ', t)
+        import html as _h
+        t = _h.unescape(re.sub(r'<[^>]+>', '', t))
+        t = re.sub(r'\n\s*\n\s*\n+', '\n\n', re.sub(r'[ \t]*\n[ \t]*', '\n', t)).strip()
+    return t
+json.dump({u: _clean(JD[u]['text']) for u in _board if JD.get(u, {}).get('text')},
+          open(os.path.join(site, 'jd.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 shutil.copy2(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site/index.html'), os.path.join(site, 'index.html')) \
     if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site/index.html')) else None
 

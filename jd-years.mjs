@@ -793,7 +793,7 @@ export async function applyExperienceFilter(offers, filter, deps = {}) {
       }
       const verdict = classifyYears(req, filter);
       const label = formatYearsSegment(req, verdict).replace(/^yrs: /, '');
-      annotated[i] = { ...offer, years: { req, verdict, source, error, label } };
+      annotated[i] = { ...offer, years: { req, verdict, source, error, label }, jdText: text || listing || '' };
       deps.onProgress?.(++done, offers.length);
     }
   }

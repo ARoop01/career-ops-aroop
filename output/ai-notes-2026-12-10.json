@@ -22,5 +22,89 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676": {
+  "fit": 3.0,
+  "min_years": null,
+  "note": "Remote data scientist for CFRA's India equity-research tech team: ML pipelines on financial data. No years stated, but CFA progress and equity-research experience are strongly preferred; finance domain is your main gap.",
+  "how_to_apply": "Board link to CFRA's own application form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://jobicy.com/jobs/149993-developer-relations-engineer": {
+  "fit": 2.0,
+  "min_years": null,
+  "note": "Developer advocacy role wanting prior DevRel/community experience and Linux packaging (snaps, debs); first hires are in EMEA and Americas time zones. Poor fit for a fresher in India.",
+  "how_to_apply": "Canonical careers site form with written questions",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+  "fit": 3.0,
+  "min_years": null,
+  "note": "Associate-level remote backend role; asks for professional experience shipping production backends (no years given) and says it welcomes varying experience. Country eligibility is decided per hire, so check India is open.",
+  "how_to_apply": "GitLab careers site application",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://jobicy.com/jobs/159374-sdk-engineer-python": {
+  "fit": 2.5,
+  "min_years": null,
+  "note": "Owns Supabase's open-source Python SDK (typing, async clients, API design). Supabase is in your stack (FitIT), but this expects seasoned library-authoring experience; a stretch for a fresher.",
+  "how_to_apply": "Supabase careers site (Ashby) form",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://jobicy.com/jobs/152401-qa-tester-future-roles": {
+  "fit": 2.0,
+  "min_years": 2,
+  "note": "Freelance talent pool for future contract work, not a live opening; asks 2+ years as a software tester. India is an eligible country.",
+  "how_to_apply": "Testlio freelancer sign-up",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://careers.ibm.com/careers/JobDetail?jobId=142696": {
+  "fit": 1.0,
+  "min_years": null,
+  "note": "Voice-process order-management role in healthcare operations: non-tech BPO work. Skip.",
+  "how_to_apply": "IBM careers site (account needed)",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": {
+  "fit": 1.5,
+  "min_years": null,
+  "note": "US-remote role that mentors junior and mid-level engineers, so it is senior. Skip.",
+  "how_to_apply": "Reddit careers site application",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
  }
 }

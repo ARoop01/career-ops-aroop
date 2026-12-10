@@ -39,6 +39,7 @@
 
 import { buildWorkplacePolicy, homeCountryCodes, isCountryKeyword, namesPlaceOutsideHome } from './providers/_country.mjs';
 import {
+  appendFileSync,
   closeSync,
   existsSync,
   fchmodSync,
@@ -144,6 +145,20 @@ const PROFILE_PATH = hasProfileOverride() ? getProfilePath() : getProfilePath(DA
 // anchored one (#3510). One resolution, imported, cannot drift.
 export const SCAN_HISTORY_PATH = process.env.CAREER_OPS_SCAN_HISTORY || path.join(DATA_ROOT, 'data/scan-history.tsv');
 export const PIPELINE_PATH = process.env.CAREER_OPS_PIPELINE || path.join(DATA_ROOT, 'data/pipeline.md');
+// Local (Aroop's board): URLs in the pipeline inbox with no saved JD text yet; the
+// scan loop records their provider description, so the web board can show it.
+const LOCAL_JD_BACKFILL = (() => {
+  const want = new Set(), found = new Map();
+  try {
+    const have = new Set();
+    const jdPath = path.join(DATA_ROOT, 'data/jd-text.jsonl');
+    if (existsSync(jdPath)) for (const l of readFileSync(jdPath, 'utf-8').split('\n')) { try { have.add(JSON.parse(l).url); } catch {} }
+    if (existsSync(PIPELINE_PATH)) for (const l of readFileSync(PIPELINE_PATH, 'utf-8').split('\n')) {
+      const m = l.match(/^- \[ \] (https?:\/\/\S+)/); if (m && !have.has(m[1])) want.add(m[1]);
+    }
+  } catch {}
+  return { want, found };
+})();
 
 // The closing hint names the lane's inbox when CAREER_OPS_PIPELINE is set.
 // `/career-ops pipeline` alone reads data/pipeline.md unless the agent's own
@@ -6150,6 +6165,11 @@ async function main() {
       const { titleGate: companyTitleGate, rawFilter: companyRawTitleFilter } = resolveEntryTitleGate(company);
       const orderedJobs = preferredLanguageRank ? orderByPreferredLanguage(jobs, preferredLanguageRank) : jobs;
       for (const job of orderedJobs) {
+        // Local: backfill JD text for jobs already in the inbox (see LOCAL_JD_BACKFILL below).
+        if (LOCAL_JD_BACKFILL.want.has(job.url) && typeof job.description === 'string' && job.description.trim()) {
+          LOCAL_JD_BACKFILL.found.set(job.url, job.description.slice(0, 12000).trim());
+          LOCAL_JD_BACKFILL.want.delete(job.url);
+        }
         const listingToken = refreshListingKey(job);
         // #3438. Presence accounting only — no verdict, no rejection. It runs
         // before every filter below, including the blacklist skip, because it
@@ -6613,9 +6633,23 @@ async function main() {
 
   // 6. Write results
   let pipelined = 0;
+  // Local backfill: descriptions read this run for jobs already in the inbox.
+  if (!dryRun) try {
+    const back = [...LOCAL_JD_BACKFILL.found].map(([url, text]) => JSON.stringify({ url, text, src: 'scan', at: date }));
+    if (back.length) appendFileSync(path.join(DATA_ROOT, 'data/jd-text.jsonl'), back.join('\n') + '\n');
+  } catch (err) { console.warn(`⚠️  could not save JD backfill: ${err?.message ?? err}`); }
   if (!dryRun && verifiedOffers.length > 0) {
     pipelined = await appendToPipeline(verifiedOffers);
     await appendToScanHistory(verifiedOffers, date);
+    // Local: keep the JD text this scan already read (provider listing or ATS API)
+    // so the web board can show it. data/jd-text.jsonl, one {url, text, src} per line.
+    try {
+      const jdLines = verifiedOffers
+        .map(o => ({ url: o.url, text: String(o.jdText || o.description || '').slice(0, 12000).trim() }))
+        .filter(o => o.text)
+        .map(o => JSON.stringify({ url: o.url, text: o.text, src: 'scan', at: date }));
+      if (jdLines.length) appendFileSync(path.join(DATA_ROOT, 'data/jd-text.jsonl'), jdLines.join('\n') + '\n');
+    } catch (err) { console.warn(`⚠️  could not save JD text: ${err?.message ?? err}`); }
   }
   // Postings the experience filter dropped: recorded for visibility, no dedup
   // weight (OBSERVATIONAL_SCAN_HISTORY_STATUSES), so changing your years or

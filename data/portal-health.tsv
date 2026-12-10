@@ -833,3 +833,101 @@ timestamp	company	status
 2026-12-10T05:14:02.932Z	Internshala — Software Testing	reachable
 2026-12-10T05:14:02.932Z	Internshala — Quality Analyst	reachable
 2026-12-10T05:14:02.932Z	Internshala — Cloud Computing	reachable
+2026-12-10T07:06:27.546Z	Google	partial
+2026-12-10T07:06:27.546Z	Amazon	reachable
+2026-12-10T07:06:27.546Z	IBM India	partial
+2026-12-10T07:06:27.546Z	Microsoft	reachable
+2026-12-10T07:06:27.546Z	Adobe	rate_limited
+2026-12-10T07:06:27.546Z	Adobe (University)	rate_limited
+2026-12-10T07:06:27.546Z	Mastercard	rate_limited
+2026-12-10T07:06:27.546Z	BlackRock	rate_limited
+2026-12-10T07:06:27.546Z	Cadence	rate_limited
+2026-12-10T07:06:27.546Z	Salesforce	partial
+2026-12-10T07:06:27.546Z	Ameriprise	rate_limited
+2026-12-10T07:06:27.546Z	NVIDIA	rate_limited
+2026-12-10T07:06:27.546Z	Paytm	reachable
+2026-12-10T07:06:27.546Z	Dunnhumby	reachable
+2026-12-10T07:06:27.546Z	Tiger Analytics	empty
+2026-12-10T07:06:27.546Z	Ixigo	reachable
+2026-12-10T07:06:27.546Z	Agoda	reachable
+2026-12-10T07:06:27.546Z	Thoughtworks	reachable
+2026-12-10T07:06:27.546Z	Groww	reachable
+2026-12-10T07:06:27.546Z	Zeta	reachable
+2026-12-10T07:06:27.546Z	InMobi	reachable
+2026-12-10T07:06:27.546Z	Swiggy	reachable
+2026-12-10T07:06:27.546Z	Meesho	reachable
+2026-12-10T07:06:27.546Z	We Work Remotely	reachable
+2026-12-10T07:06:27.546Z	Remotive	reachable
+2026-12-10T07:06:27.546Z	RemoteOK	reachable
+2026-12-10T07:06:27.546Z	Himalayas	partial
+2026-12-10T07:06:27.546Z	Jobicy	reachable
+2026-12-10T07:06:27.546Z	Working Nomads	reachable
+2026-12-10T07:06:27.546Z	Internshala — Data Science	reachable
+2026-12-10T07:06:27.546Z	Internshala — Data Analytics	reachable
+2026-12-10T07:06:27.546Z	Internshala — Power BI	reachable
+2026-12-10T07:06:27.546Z	Internshala — SQL	reachable
+2026-12-10T07:06:27.546Z	Internshala — Machine Learning	reachable
+2026-12-10T07:06:27.546Z	Internshala — Artificial Intelligence	reachable
+2026-12-10T07:06:27.546Z	Internshala — Python	reachable
+2026-12-10T07:06:27.546Z	Internshala — Computer Science	reachable
+2026-12-10T07:06:27.546Z	Internshala — Software Development	reachable
+2026-12-10T07:06:27.546Z	Internshala — Web Development	reachable
+2026-12-10T07:06:27.546Z	Internshala — Full Stack	reachable
+2026-12-10T07:06:27.546Z	Internshala — Front End	reachable
+2026-12-10T07:06:27.546Z	Internshala — Back End	reachable
+2026-12-10T07:06:27.546Z	Internshala — Node.js	reachable
+2026-12-10T07:06:27.546Z	Internshala — React	reachable
+2026-12-10T07:06:27.546Z	Internshala — Java	reachable
+2026-12-10T07:06:27.546Z	Internshala — Android	reachable
+2026-12-10T07:06:27.546Z	Internshala — Software Testing	reachable
+2026-12-10T07:06:27.546Z	Internshala — Quality Analyst	reachable
+2026-12-10T07:06:27.546Z	Internshala — Cloud Computing	reachable
+2026-12-10T07:16:06.742Z	Google	partial
+2026-12-10T07:16:06.742Z	Amazon	reachable
+2026-12-10T07:16:06.742Z	IBM India	partial
+2026-12-10T07:16:06.742Z	Microsoft	reachable
+2026-12-10T07:16:06.742Z	Adobe	rate_limited
+2026-12-10T07:16:06.742Z	Adobe (University)	rate_limited
+2026-12-10T07:16:06.742Z	Mastercard	rate_limited
+2026-12-10T07:16:06.742Z	BlackRock	rate_limited
+2026-12-10T07:16:06.742Z	Cadence	rate_limited
+2026-12-10T07:16:06.742Z	Salesforce	partial
+2026-12-10T07:16:06.742Z	Ameriprise	rate_limited
+2026-12-10T07:16:06.742Z	NVIDIA	rate_limited
+2026-12-10T07:16:06.742Z	Paytm	reachable
+2026-12-10T07:16:06.742Z	Dunnhumby	reachable
+2026-12-10T07:16:06.742Z	Tiger Analytics	empty
+2026-12-10T07:16:06.742Z	Ixigo	reachable
+2026-12-10T07:16:06.742Z	Agoda	reachable
+2026-12-10T07:16:06.742Z	Thoughtworks	reachable
+2026-12-10T07:16:06.742Z	Groww	reachable
+2026-12-10T07:16:06.742Z	Zeta	reachable
+2026-12-10T07:16:06.742Z	InMobi	reachable
+2026-12-10T07:16:06.742Z	Swiggy	reachable
+2026-12-10T07:16:06.742Z	Meesho	reachable
+2026-12-10T07:16:06.742Z	We Work Remotely	reachable
+2026-12-10T07:16:06.742Z	Remotive	reachable
+2026-12-10T07:16:06.742Z	RemoteOK	reachable
+2026-12-10T07:16:06.742Z	Himalayas	partial
+2026-12-10T07:16:06.742Z	Jobicy	reachable
+2026-12-10T07:16:06.742Z	Working Nomads	reachable
+2026-12-10T07:16:06.742Z	Internshala — Data Science	reachable
+2026-12-10T07:16:06.742Z	Internshala — Data Analytics	reachable
+2026-12-10T07:16:06.742Z	Internshala — Power BI	reachable
+2026-12-10T07:16:06.742Z	Internshala — SQL	reachable
+2026-12-10T07:16:06.742Z	Internshala — Machine Learning	reachable
+2026-12-10T07:16:06.742Z	Internshala — Artificial Intelligence	reachable
+2026-12-10T07:16:06.742Z	Internshala — Python	reachable
+2026-12-10T07:16:06.742Z	Internshala — Computer Science	reachable
+2026-12-10T07:16:06.742Z	Internshala — Software Development	reachable
+2026-12-10T07:16:06.742Z	Internshala — Web Development	reachable
+2026-12-10T07:16:06.742Z	Internshala — Full Stack	reachable
+2026-12-10T07:16:06.742Z	Internshala — Front End	reachable
+2026-12-10T07:16:06.742Z	Internshala — Back End	reachable
+2026-12-10T07:16:06.742Z	Internshala — Node.js	reachable
+2026-12-10T07:16:06.742Z	Internshala — React	reachable
+2026-12-10T07:16:06.742Z	Internshala — Java	reachable
+2026-12-10T07:16:06.742Z	Internshala — Android	reachable
+2026-12-10T07:16:06.742Z	Internshala — Software Testing	reachable
+2026-12-10T07:16:06.742Z	Internshala — Quality Analyst	reachable
+2026-12-10T07:16:06.742Z	Internshala — Cloud Computing	reachable

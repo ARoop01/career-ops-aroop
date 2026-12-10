@@ -485,4 +485,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobicy.com/jobs/158731-ai-trainers-network-hungarian | Welo Global | AI Trainers Network - Hungarian | Anywhere | posted: 2026-12-04 | yrs: none stated
 - [ ] https://jobicy.com/jobs/166694-fp-a-automation-analyst-remote-brazil | Loadsmart | FP&A Automation Analyst (Remote - Brazil) | Brazil | posted: 2026-12-03 | yrs: none stated
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=142696 | IBM | Process Analyst Order Management - Health Care (Voice) | GURGAON, IN | posted: 2026-11-17 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-stem-engineer-job-in-multiple-locations-at-stemx1796883347 | STEMx | AI STEM Engineer | Hyderabad | 250000-252000 INR | yrs: unread
+
 ## Processed
