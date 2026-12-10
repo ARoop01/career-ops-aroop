@@ -49,7 +49,7 @@ Pune; in-office ones only at companies in `local/established-companies.txt`.
      "min_years": 0, "note": "...", "how_to_apply": "...", "pitch": "", "hr_email": "",
      "hr_email_source": "", "contact": "", "contact_url": "", "cv_path": ""}}`.
      Then rebuild: `python3 local/daily_report.py $TODAY`.
-4. Save and deploy: `git add -A data scan.mjs jd-years.mjs && git add -u local && git add -f data/jd-text.jsonl
+4. Save and deploy: `git add -A data scan.mjs jd-years.mjs && git add -u local output && git add -f data/jd-text.jsonl
    data/jd-years.json output/site output/ai-notes-*.json output/cv`, commit `board refresh $TODAY HH:MM`,
    `git push origin main` (retry network errors up to 4 times with backoff). Vercel redeploys on push.
 5. Report to the user in a short message: new jobs and new internships this run, the top 3 (with AI
