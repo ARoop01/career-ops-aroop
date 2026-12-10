@@ -488,4 +488,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ibm.com/careers/JobDetail?jobId=142696 | IBM | Process Analyst Order Management - Health Care (Voice) | GURGAON, IN | posted: 2026-11-17 | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-ai-stem-engineer-job-in-multiple-locations-at-stemx1796883347 | STEMx | AI STEM Engineer | Hyderabad | 250000-252000 INR | yrs: unread
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174 | Salesforce | Software Engineering LMTS - Backend Distributed Systems | 2 Locations | posted: 2026-12-10 | yrs: 10+
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147461 | IBM | Application Developer-System i | Bangalore, IN · Hybrid | posted: 2026-12-10 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393556978214&domain=microsoft.com | Microsoft | Software Engineer | India, Telangana, Hyderabad | posted: 2026-12-10 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557038947&domain=microsoft.com | Microsoft | Technical Support Engineering D & D | India, Karnataka, Bangalore | posted: 2026-12-10 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557047550&domain=microsoft.com | Microsoft | Technical Support Engineering Perf | India, Karnataka, Bangalore | posted: 2026-12-10 | yrs: unread
+- [ ] https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs | Solvative | Junior Boomi Developer | Asia Only | posted: 2026-12-10 | yrs: 1-2
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-artificial-intelligence-ai-associate-job-at-thaiyari-global-private-limited1796891752 | Thaiyari Global Private Limited | Artificial Intelligence (AI) Associate | Work from home | 210000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/front-end-developer-job-in-pune-at-house-of-nikki1796890961 | HOUSE OF NIKKI | Front End Developer | Pune | 204000-252000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/trade-transaction-reporting-analyst-regulatory-reporting-job-in-haryana-at-s-p-global1796891466 | S&P Global | Trade & Transaction Reporting Analyst (Regulatory Reporting) | Haryana | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-operations-analyst-etf-index-benchmarking-solutions-job-in-noida-at-s-p-global1796891466 | S&P Global | Operations Analyst, ETF & Index Benchmarking Solutions | Noida | yrs: unread
+- [ ] https://internshala.com/job/detail/backend-developer-job-in-pune-at-house-of-nikki1796890827 | HOUSE OF NIKKI | Backend Developer | Pune | 250000-300000 INR | yrs: unread
+
 ## Processed

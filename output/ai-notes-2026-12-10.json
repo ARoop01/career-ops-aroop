@@ -106,5 +106,77 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393556978214&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "output/cv/Aroop_Pradhan_Microsoft_SWE.pdf",
+  "fit": 4.0,
+  "min_years": 0,
+  "note": "Early-career Windows device-fundamentals engineer in Hyderabad: needs a CS degree and coding in C/C++/C#/Java/JS/Python; internships and projects count. Good fit; systems/OS depth is the gap.",
+  "how_to_apply": "Microsoft careers site (account + form)"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557038947&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 1,
+  "note": "Windows Server support engineer: requires 1+ years of tech support or IT experience; prefers Windows admin depth (Kerberos, BitLocker, clustering).",
+  "how_to_apply": "Microsoft careers site (account + form)"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557047550&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 1,
+  "note": "Windows performance support engineer: same bar as the D&D role, 1+ years of tech support or IT experience required.",
+  "how_to_apply": "Microsoft careers site (account + form)"
+ },
+ "https://internshala.com/job/detail/fresher-remote-part-time-artificial-intelligence-ai-associate-job-at-thaiyari-global-private-limited1796891752": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": 0,
+  "note": "Remote fresher AI associate (Python prototypes, data prep, experiments) at a small career-tech startup; 2.1-4.6 LPA. Skills match well; listing says part-time, so confirm hours.",
+  "how_to_apply": "Internshala 1-click (logged in)"
+ },
+ "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 1,
+  "note": "Requires 1-2 years of hands-on Boomi plus Salesforce integration; no overlap with your stack.",
+  "how_to_apply": "Board link to Solvative's form"
+ },
+ "https://internshala.com/job/detail/fresher-operations-analyst-etf-index-benchmarking-solutions-job-in-noida-at-s-p-global1796891466": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 0,
+  "note": "Noida index/ETF data operations (Excel, SQL, VBA), 0-2 years, but asks for an MBA Finance or postgraduate degree and 24/7 shifts.",
+  "how_to_apply": "Internshala, then S&P Global careers site"
  }
 }
