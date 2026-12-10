@@ -2,7 +2,7 @@
 """Daily job report for career-ops: reads data/pipeline.md + data/scan-history.tsv,
 writes output/jobs-YYYY-MM-DD.xlsx with sheets "New today" and "All open".
 Contacts are LinkedIn search links (nothing is scraped) plus a draft note you send yourself."""
-import csv, datetime, os, re, sys, urllib.parse
+import csv, datetime, json, os, re, sys, urllib.parse
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.datavalidation import DataValidation
@@ -18,6 +18,20 @@ def category(t):
     if re.search(r'\bqa\b|test|quality', t): return 'QA / Testing', 1.5
     if re.search(r'develop|engineer|stack|programmer|software|backend|frontend|web|\bapp\b|java|python|react|node|devops|cloud', t): return 'Software / Dev', 2.0
     return 'Other', 0.5
+
+PITCHES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pitches.json')))
+def pitch_family(t):
+    t = t.lower()
+    if re.search(r'data engineer|\betl\b|data pipeline|big data|databricks|data platform', t): return 'Data Engineer'
+    if re.search(r'data scien|machine learning|\bml\b|\bai\b|artificial|\bnlp\b|\bllm\b|gen ?ai|deep learning|computer vision', t): return 'Data Scientist / AI / ML'
+    if re.search(r'analy|power ?bi|\bsql\b|\bmis\b|\bbi\b|reporting|insight', t): return 'Data Analyst / Business Analyst'
+    if re.search(r'\bqa\b|test|quality', t): return 'QA / Software Testing'
+    if re.search(r'android|\bios\b|mobile|flutter|react native|kotlin|app develop', t): return 'Mobile App Developer'
+    if re.search(r'develop|engineer|stack|programmer|software|backend|back end|frontend|front end|web|java|python|react|node|\bsde\b|coding', t): return 'Software Engineer / Developer'
+    return 'General tech'
+def family_pitch(title, intern=False):
+    txt = PITCHES[pitch_family(title)]
+    return txt.replace('this role', 'this internship') if intern else txt
 
 def loc_score(l):
     if re.search(r'noida|bhubaneswar', l, re.I): return 1.0
@@ -111,7 +125,7 @@ RANK = {'High': 0, 'Medium': 1, 'Low': 2}
 rows.sort(key=lambda r: (RANK[r['prio']], -(r['ai'].get('fit') or 0), -r['score'], r['company']))
 
 HEAD = ['Priority', 'Score', 'AI fit (1-5)', 'AI note', 'Suggested contact', 'Role', 'Company', 'Company type', 'Category', 'Location', 'Salary (LPA)', 'First seen', 'Apply link',
-        'How to apply', 'Ready-to-paste answer (why hire me)', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',
+        'How to apply', 'Why hire me (ready to paste; job-specific where AI wrote one, else your answer for this role type)', 'HR / careers email (public)', 'Email draft (opens your mail app)', 'Tailored CV',
         'Find recruiter/HR (LinkedIn)', 'Find team members (LinkedIn)', 'Outreach draft (you send it)', 'My status', 'Notes']
 fill = {'High': 'C6EFCE', 'Medium': 'FFEB9C', 'Low': 'F2F2F2'}
 
@@ -124,7 +138,7 @@ def sheet(ws, data):
         a = r['ai']
         how = a.get('how_to_apply') or ('Internshala: 1-click apply when logged in' if r['ctype'] != 'Established' else 'Company careers site (account needed)')
         ws.append([r['prio'], r['score'], a.get('fit', ''), a.get('note', ''), a.get('contact', ''), r['role'], r['company'], r['ctype'], r['cat'], r['loc'], r['sal'], r['seen'], 'Apply',
-                   how, a.get('pitch', ''), a.get('hr_email', ''), 'Draft email' if a.get('hr_email') else '', 'Open CV' if a.get('cv_path') else '',
+                   how, a.get('pitch') or family_pitch(r['role']), a.get('hr_email', ''), 'Draft email' if a.get('hr_email') else '', 'Open CV' if a.get('cv_path') else '',
                    'Search', 'Search', note(r['role'], r['company']), 'To review', ''])
         i = ws.max_row
         if a.get('contact_url'): ws.cell(i, 5).hyperlink = a['contact_url']
@@ -172,21 +186,23 @@ def internship_rows():
     return out
 
 IHEAD = ['Priority', 'Score', 'Where', 'Role', 'Company', 'Category', 'Stipend', 'Duration', 'Posted (on Internshala)', 'Job offer after (PPO)',
-         'Part time', 'Skills', 'First seen', 'Apply link', 'Find recruiter/HR (LinkedIn)', 'My status', 'Notes']
+         'Part time', 'Skills', 'First seen', 'Apply link', 'Find recruiter/HR (LinkedIn)', 'My status', 'Notes', 'Answer type', 'Why hire me (ready to paste)']
 def isheet(ws, data):
     ws.append(IHEAD)
     for c in ws[1]:
         c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='548235')
     for r in data:
         ws.append([r['prio'], r['score'], r['place'], r['title'], r['company'], r['cat'], r['stipend'], r['duration'], r['posted'], r['ppo'],
-                   r['part_time'], r['skills'], r['first_seen'], 'Apply', 'Search', 'To review', ''])
+                   r['part_time'], r['skills'], r['first_seen'], 'Apply', 'Search', 'To review', '',
+                   pitch_family(r['title']), family_pitch(r['title'], intern=True)])
         i = ws.max_row
         ws.cell(i, 14).hyperlink = r['url']; ws.cell(i, 15).hyperlink = li(r['company'], 'recruiter OR HR OR founder')
         for col in (14, 15): ws.cell(i, col).font = Font(color='0563C1', underline='single')
         ws.cell(i, 1).fill = PatternFill('solid', fgColor=fill[r['prio']])
+        ws.cell(i, 19).alignment = Alignment(wrap_text=True, vertical='top')
     dv = DataValidation(type='list', formula1='"To review,Applied,Messaged,Interview,Rejected,Skip"', allow_blank=True)
     ws.add_data_validation(dv); dv.add(f'P2:P{max(ws.max_row, 2)}')
-    for col, wdt in zip('ABCDEFGHIJKLMNOPQ', (9, 7, 12, 34, 26, 15, 24, 11, 14, 26, 9, 40, 11, 8, 12, 12, 30)):
+    for col, wdt in zip('ABCDEFGHIJKLMNOPQRS', (9, 7, 12, 34, 26, 15, 24, 11, 14, 26, 9, 40, 11, 8, 12, 12, 30, 22, 70)):
         ws.column_dimensions[col].width = wdt
     ws.freeze_panes = 'A2'; ws.auto_filter.ref = ws.dimensions
 

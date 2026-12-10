@@ -28,7 +28,8 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
      Jobs above 2 are dropped from the sheet automatically, so read this carefully.
    - `how_to_apply`: one short phrase from what the page shows, e.g. "Internshala 1-click (logged in)",
      "Workday account + form", "Email resume to <address>", "Assessment first".
-   - `pitch` (Internshala and other one-click portals only): the answer to "Why should you be hired for
+   - `pitch` (optional; the sheet already fills a role-family answer from `local/pitches.json`, so write one only for
+     fit >= 3.5 one-click jobs where a job-specific answer clearly beats it): the answer to "Why should you be hired for
      this role?", 80-120 words, first person, tailored to this job, using ONLY facts from `cv.md`
      (reformulate, never invent). The user pastes it when applying.
    - `hr_email`: ONLY an address the employer itself publishes for applications or hiring (in the job
