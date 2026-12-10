@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "echo no install needed",
+  "buildCommand": "echo static board, no build",
+  "outputDirectory": "output/site",
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+      { "key": "Cache-Control", "value": "no-cache" }
+    ] }
+  ]
+}

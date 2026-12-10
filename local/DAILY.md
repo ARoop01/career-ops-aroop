@@ -44,7 +44,7 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
    - Write `output/ai-notes-$TODAY.json`: `{"<job url>": {"fit": 4.2, "min_years": 0, "note": "...",
      "how_to_apply": "...", "pitch": "...", "hr_email": "", "hr_email_source": "", "contact": "Name, Title",
      "contact_url": "https://...", "cv_path": "output/....pdf"}}`. Rerun step 3.
-5. Save: `git add -f data/pipeline.md data/scan-history.tsv data/internships.tsv output/jobs-$TODAY.xlsx
+5. Save: `git add -f data/pipeline.md data/scan-history.tsv data/internships.tsv output/site output/jobs-$TODAY.xlsx
    output/ai-notes-$TODAY.json output/*.pdf`, commit `daily scan $TODAY`, push (retry network errors).
 6. Deliver: send `output/jobs-$TODAY.xlsx` (and the tailored PDFs) to the user with SendUserFile
    (status proactive) plus a short summary: new jobs (established vs WFH), how many High, top 3 with

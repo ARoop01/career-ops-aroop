@@ -2,7 +2,7 @@
 """Daily job report for career-ops: reads data/pipeline.md + data/scan-history.tsv,
 writes output/jobs-YYYY-MM-DD.xlsx with sheets "New today" and "All open".
 Contacts are LinkedIn search links (nothing is scraped) plus a draft note you send yourself."""
-import csv, datetime, json, os, re, sys, urllib.parse
+import csv, datetime, json, os, re, shutil, sys, urllib.parse
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.datavalidation import DataValidation
@@ -210,6 +210,29 @@ irows = internship_rows()
 inew = [r for r in irows if r['first_seen'] == today]
 isheet(wb.create_sheet('Internships (new)'), inew)
 isheet(wb.create_sheet('Internships (all)'), irows)
+
+# ---- Web board data (output/site/data.json; local/site/index.html renders it) ----
+def jrow(r):
+    a = r['ai']
+    fam = pitch_family(r['role'])
+    return dict(p=r['prio'], s=r['score'], f=a.get('fit', ''), n=a.get('note', ''), role=r['role'], co=r['company'], t=r['ctype'],
+                cat=r['cat'], loc=r['loc'], sal=r['sal'], seen=r['seen'], url=r['url'],
+                how=a.get('how_to_apply') or ('Internshala: 1-click apply when logged in' if r['ctype'] != 'Established' else 'Company careers site (account needed)'),
+                fam=fam, pitch=a.get('pitch', ''), hr=a.get('hr_email', ''), contact=a.get('contact', ''), curl=a.get('contact_url', ''),
+                rec=li(r['company'], 'recruiter OR HR OR talent'))
+def irow(r):
+    return dict(p=r['prio'], s=r['score'], where=r['place'], role=r['title'], co=r['company'], cat=r['cat'], stipend=r['stipend'],
+                dur=r['duration'], posted=r['posted'], ppo=r['ppo'], pt=r['part_time'], skills=r['skills'], seen=r['first_seen'],
+                url=r['url'], fam=pitch_family(r['title']), rec=li(r['company'], 'recruiter OR HR OR founder'))
+site = os.path.join(ROOT, 'output/site')
+os.makedirs(site, exist_ok=True)
+fams = {k: v for k, v in PITCHES.items() if not k.startswith('_')}
+json.dump(dict(updated=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime('%Y-%m-%d %H:%M IST'),
+               today=today, pitches=fams, intern_pitches={k: v.replace('this role', 'this internship') for k, v in fams.items()},
+               jobs=[jrow(r) for r in rows], interns=[irow(r) for r in irows]),
+          open(os.path.join(site, 'data.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+shutil.copy2(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site/index.html'), os.path.join(site, 'index.html')) \
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site/index.html')) else None
 
 os.makedirs(os.path.join(ROOT, 'output'), exist_ok=True)
 out = os.path.join(ROOT, f'output/jobs-{today}.xlsx')
