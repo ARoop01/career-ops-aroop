@@ -19,17 +19,21 @@ cp output/site/data.json "$LOG/prev-data.json" 2>/dev/null || echo '{"jobs":[],"
 node scan.mjs --quiet > "$LOG/scan.log" 2>&1 || echo "!! scan exited non-zero (see $LOG/scan.log)"
 # Workday answers 429 to bursts: wait 2 minutes, then retry each failed board once on its own.
 FAILED=$(sed -n '/board(s) NOT read this run/,/^$/p' "$LOG/scan.log" | grep -o '✗ [^:]*' | sed 's/✗ //' | sort -u)
+# Boards the scanner lists as unreachable for 3+ runs are not retried (they only cost minutes); still reported.
+CHRONIC=$(grep -A1 'unreachable for 3+ runs' "$LOG/scan.log" | tail -1 | tr ',' '\n' | sed 's/^ *//;s/ *$//')
+cp /dev/null "$LOG/still-failed.txt"
+while IFS= read -r name; do
+  [ -n "$name" ] && printf '%s\n' "$CHRONIC" | grep -qxF "$name" && echo "$name" >> "$LOG/still-failed.txt"
+done <<< "$FAILED"
+FAILED=$(printf '%s\n' "$FAILED" | grep -vxF -f "$LOG/still-failed.txt" || true)
 if [ -n "$FAILED" ]; then
   sleep 120
-  : > "$LOG/still-failed.txt"
   while IFS= read -r name; do
     [ -z "$name" ] && continue
     node scan.mjs --quiet --company "$name" > "$LOG/scan-retry.log" 2>&1
     grep -Eq 'Boards failed:[[:space:]]+0|Companies scanned:[[:space:]]+0' "$LOG/scan-retry.log" && ! grep -q 'NOT read this run' "$LOG/scan-retry.log" \
       || echo "$name" >> "$LOG/still-failed.txt"
   done <<< "$FAILED"
-else
-  rm -f "$LOG/still-failed.txt"
 fi
 
 python3 local/internships.py "$TODAY" > "$LOG/internships.log" 2>&1 || echo "!! internship scan failed"
