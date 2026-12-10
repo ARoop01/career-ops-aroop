@@ -500,4 +500,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-operations-analyst-etf-index-benchmarking-solutions-job-in-noida-at-s-p-global1796891466 | S&P Global | Operations Analyst, ETF & Index Benchmarking Solutions | Noida | yrs: unread
 - [ ] https://internshala.com/job/detail/backend-developer-job-in-pune-at-house-of-nikki1796890827 | HOUSE OF NIKKI | Backend Developer | Pune | 250000-300000 INR | yrs: unread
 
+- [ ] https://www.google.com/about/careers/applications/jobs/results/140214646203130566-network-automation-engineer-network-delivery-implementation | Google | Network Automation Engineer, Network Delivery Implementation | Bengaluru, Karnataka, India | posted: 2026-12-10 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=135126 | IBM | Application Developer-Hybrid Cloud Manage | Bangalore, IN · Hybrid | posted: 2026-12-10 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-analytics-executive-job-in-multiple-locations-at-solentiai1796906031 | Solenti.AI | Data Analytics Executive | Thane | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-ml-engineer-job-in-jaipur-at-durapid-technology-private-limited1796906415 | Durapid Technology Private Limited | AI/ML Engineer | Jaipur | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-web-developer-job-at-thaiyari-global-private-limited1796908858 | Thaiyari Global Private Limited | Web Developer | Work from home | 210000-460000 INR | yrs: unread
+
 ## Processed

@@ -178,5 +178,29 @@
   "min_years": 0,
   "note": "Noida index/ETF data operations (Excel, SQL, VBA), 0-2 years, but asks for an MBA Finance or postgraduate degree and 24/7 shifts.",
   "how_to_apply": "Internshala, then S&P Global careers site"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/140214646203130566-network-automation-engineer-network-delivery-implementation": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 3,
+  "note": "Requires 3 years with optical network technologies (DWDM, transceivers) plus routing protocols. Above your band.",
+  "how_to_apply": "Google careers site"
+ },
+ "https://internshala.com/job/detail/fresher-remote-part-time-web-developer-job-at-thaiyari-global-private-limited1796908858": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Remote fresher web developer (HTML, CSS, JavaScript, MySQL) at a small career-tech startup; 2.1-4.6 LPA. Simple stack, below your full-stack level; listing says part-time and 'CS engineering students', so check eligibility.",
+  "how_to_apply": "Internshala 1-click (logged in)"
  }
 }
