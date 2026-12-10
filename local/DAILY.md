@@ -15,7 +15,9 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
    `CAREER_OPS_TRUST_PROXY_EGRESS=1`. Set `TODAY=$(TZ=Asia/Kolkata date +%F)`.
 2. Scan: `node scan.mjs --quiet`. Workday boards sometimes answer 429; if so wait 2 minutes and run
    `node scan.mjs --quiet --company <name>` once for each failed one. Note boards that stayed unread.
-3. Report: `python3 local/daily_report.py $TODAY` (writes `output/jobs-$TODAY.xlsx`).
+3. Internships: `python3 local/internships.py $TODAY` (Internshala internships, paid tech only; remote first,
+   then Bhubaneswar, Noida, Gurugram, Bengaluru, Hyderabad, Pune). Then report:
+   `python3 local/daily_report.py $TODAY` (writes `output/jobs-$TODAY.xlsx`).
 4. AI pass on the best NEW jobs (sheet "New today", highest Score first; all Established ones, then
    small WFH ones, cap 20 total):
    - Read `modes/_brief.md` and `cv.md` once. Open each job page and give `fit` 1-5 against the brief,
@@ -40,8 +42,8 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
    - Write `output/ai-notes-$TODAY.json`: `{"<job url>": {"fit": 4.2, "min_years": 0, "note": "...",
      "how_to_apply": "...", "pitch": "...", "hr_email": "", "hr_email_source": "", "contact": "Name, Title",
      "contact_url": "https://...", "cv_path": "output/....pdf"}}`. Rerun step 3.
-5. Save: `git add -f data/pipeline.md data/scan-history.tsv output/jobs-$TODAY.xlsx
+5. Save: `git add -f data/pipeline.md data/scan-history.tsv data/internships.tsv output/jobs-$TODAY.xlsx
    output/ai-notes-$TODAY.json output/*.pdf`, commit `daily scan $TODAY`, push (retry network errors).
 6. Deliver: send `output/jobs-$TODAY.xlsx` (and the tailored PDFs) to the user with SendUserFile
    (status proactive) plus a short summary: new jobs (established vs WFH), how many High, top 3 with
-   AI fit, unread boards. If fewer than 20 new relevant jobs, say so plainly.
+   AI fit, unread boards, new internships (remote vs city) with the top 3. If fewer than 20 new relevant jobs, say so plainly.

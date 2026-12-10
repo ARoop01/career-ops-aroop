@@ -53,7 +53,10 @@ with open(os.path.join(ROOT, 'data/scan-history.tsv'), newline='') as f:
         if r['status'] == 'added':      # date the job entered the inbox, not an earlier skip
             first_seen.setdefault(r['url'], r['first_seen'])
         portal.setdefault(r['url'], r['portal'])
-SMALL_BOARDS = ('internshala',)   # aggregator boards: mostly small local companies
+SMALL_BOARDS = ('internshala',)
+REMOTE_BOARDS = ('weworkremotely', 'remotive', 'remoteok', 'himalayas', 'jobicy', 'workingnomads')   # global remote boards
+FOREIGN = re.compile(r'\b(united states|usa|u\.s\.|us only|canada|mexico|brazil|latam|latin america|united kingdom|uk|europe only|germany|france|spain|portugal|italy|netherlands|poland|japan|singapore|philippines|australia|new zealand|florida|texas|california|new york)\b', re.I)
+LANG_ROLE = re.compile(r'video edit|social media|speakers?\b|trainers? network|\brater\b|japanese|korean|mandarin|spanish|german|french|portuguese|arabic', re.I)   # aggregator boards: mostly small local companies
 # Established companies (MNC / 10+ yrs) that also post on aggregators: one lowercase name per line.
 _est = os.path.join(ROOT, 'local/established-companies.txt')
 KNOWN_ESTABLISHED = [l.strip().lower() for l in open(_est) if l.strip() and not l.startswith('#')] if os.path.exists(_est) else []
@@ -79,15 +82,22 @@ for line in open(os.path.join(ROOT, 'data/pipeline.md')):
     # scanner, and jobs the AI pass found asking more than 2 years.
     if LEVEL_RE.search(role) or 'above band' in line:
         continue
+    ym = re.search(r'\byrs: (?:skill )?(\d+)\+?', line)   # scanner's read of the JD ("pref N+" is only preferred)
+    if ym and int(ym.group(1)) > 2:
+        continue
     my = ai.get(url, {}).get('min_years')
     if isinstance(my, (int, float)) and my > 2:
         continue
+    remote_board = portal.get(url, '').startswith(REMOTE_BOARDS)
+    if remote_board and (FOREIGN.search(loc) or LANG_ROLE.search(role)):
+        continue   # remote boards: India / worldwide only, no language-specific roles
     small = (portal.get(url, '').startswith(SMALL_BOARDS) or 'internshala.com' in url) \
         and not any(re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', company.lower()) for k in KNOWN_ESTABLISHED)
     wfh = bool(re.search(r'work from home|remote', loc, re.I))
     if small and not wfh:
         continue   # rule: small/local companies only when the job is work-from-home
-    ctype = 'Small company (WFH)' if small else 'Established'
+    ctype = 'Remote board (check company)' if remote_board and not any(re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', company.lower()) for k in KNOWN_ESTABLISHED) \
+        else 'Small company (WFH)' if small else 'Established'
     cat, w = category(role)
     lo, hi = lpa(sal)
     score = w + loc_score(loc) + (1.0 if ctype == 'Established' else 0) + (0.5 if hi and hi >= 4 else -0.5 if hi and hi < 3 else 0)
@@ -139,8 +149,53 @@ wb = Workbook()
 new = [r for r in rows if r['seen'] == today]
 ws = wb.active; ws.title = 'New today'; sheet(ws, new)
 sheet(wb.create_sheet('All open'), rows)
+
+# ---- Internships (data/internships.tsv, written by local/internships.py) ----
+import csv
+PLACE_SCORE = {'Remote': 1.5, 'Bhubaneswar': 1.2, 'Noida': 1.1, 'Gurugram': 1.0, 'Bengaluru': 0.9, 'Hyderabad': 0.8, 'Pune': 0.7}
+INT_NEG = re.compile(r'\b(growth|key accounts?|video|photo|anim|sales|marketing|hr|recruit|content|design|lead generation|community|operations)\b', re.I)
+def internship_rows():
+    path = os.path.join(ROOT, 'data/internships.tsv')
+    if not os.path.exists(path): return []
+    cutoff = (datetime.datetime.strptime(today, '%Y-%m-%d') - datetime.timedelta(days=14)).strftime('%Y-%m-%d')
+    out = []
+    for r in csv.DictReader(open(path, newline=''), delimiter='\t'):
+        if r['last_seen'] < cutoff or r['last_seen'] > today or INT_NEG.search(r['title']): continue
+        cat, w = category(r['title'] + ' ' + r['skills'][:60])
+        m = int(r['stipend_month']) if r['stipend_month'].isdigit() else 0
+        score = w + PLACE_SCORE.get(r['place'], 0.5) + (1.0 if m >= 20000 else 0.5 if m >= 10000 else -0.5 if m < 5000 else 0) + (0.5 if r['ppo'] else 0)
+        r.update(cat=cat, score=round(score, 1), prio='High' if score >= 5.0 else 'Medium' if score >= 3.5 else 'Low', m=m)
+        out.append(r)
+    out.sort(key=lambda r: (int(r['place_rank'] or 9), -r['score'], -r['m']))   # remote first, then cities in order
+    return out
+
+IHEAD = ['Priority', 'Score', 'Where', 'Role', 'Company', 'Category', 'Stipend', 'Duration', 'Posted (on Internshala)', 'Job offer after (PPO)',
+         'Part time', 'Skills', 'First seen', 'Apply link', 'Find recruiter/HR (LinkedIn)', 'My status', 'Notes']
+def isheet(ws, data):
+    ws.append(IHEAD)
+    for c in ws[1]:
+        c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='548235')
+    for r in data:
+        ws.append([r['prio'], r['score'], r['place'], r['title'], r['company'], r['cat'], r['stipend'], r['duration'], r['posted'], r['ppo'],
+                   r['part_time'], r['skills'], r['first_seen'], 'Apply', 'Search', 'To review', ''])
+        i = ws.max_row
+        ws.cell(i, 14).hyperlink = r['url']; ws.cell(i, 15).hyperlink = li(r['company'], 'recruiter OR HR OR founder')
+        for col in (14, 15): ws.cell(i, col).font = Font(color='0563C1', underline='single')
+        ws.cell(i, 1).fill = PatternFill('solid', fgColor=fill[r['prio']])
+    dv = DataValidation(type='list', formula1='"To review,Applied,Messaged,Interview,Rejected,Skip"', allow_blank=True)
+    ws.add_data_validation(dv); dv.add(f'P2:P{max(ws.max_row, 2)}')
+    for col, wdt in zip('ABCDEFGHIJKLMNOPQ', (9, 7, 12, 34, 26, 15, 24, 11, 14, 26, 9, 40, 11, 8, 12, 12, 30)):
+        ws.column_dimensions[col].width = wdt
+    ws.freeze_panes = 'A2'; ws.auto_filter.ref = ws.dimensions
+
+irows = internship_rows()
+inew = [r for r in irows if r['first_seen'] == today]
+isheet(wb.create_sheet('Internships (new)'), inew)
+isheet(wb.create_sheet('Internships (all)'), irows)
+
 os.makedirs(os.path.join(ROOT, 'output'), exist_ok=True)
 out = os.path.join(ROOT, f'output/jobs-{today}.xlsx')
 wb.save(out)
 print(f'{out}: {len(new)} new today, {len(rows)} open, '
-      f'{sum(r["prio"] == "High" for r in new)} high-priority new')
+      f'{sum(r["prio"] == "High" for r in new)} high-priority new; internships: {len(inew)} new, {len(irows)} open '
+      f'({sum(r["place"] == "Remote" for r in inew)} new remote)')

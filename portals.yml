@@ -288,6 +288,7 @@
 # an allow entry of "Remote", this checks where remote applicants may work.
 
 location_filter:
+  remote_title_fallback: false   # a "Remote" title alone does not admit a foreign location
   allow:
     - "Noida"
     - "Greater Noida"
@@ -300,6 +301,13 @@ location_filter:
     - "Faridabad"
     - "Bhubaneswar"
     - "Work from home"
+    - "Remote"
+    - "Worldwide"
+    - "Anywhere"
+    - "Anywhere in the World"
+    - "Global"
+    - "APAC"
+    - "Asia"
     # widened to all of India (2026-12-05)
     - "India"
     - "IND"
@@ -1025,6 +1033,13 @@ title_filter:
     - "Fire Protection"
     - "Mechanical"
     - "PhD"
+    - "Speakers"
+    - "Trainers Network"
+    - "AI Trainer"
+    - "Rater"
+    - "Video Editor"
+    - "Japanese"
+    - "Brazil"
     - "Tele Caller"
     - "Business Development"
     - "Marketing"
@@ -4403,6 +4418,24 @@ tracked_companies:
 # Same title/location filtering and dedup apply.
 
 job_boards:
+  - name: We Work Remotely
+    provider: weworkremotely
+    enabled: true
+  - name: Remotive
+    provider: remotive
+    enabled: true
+  - name: RemoteOK
+    provider: remoteok
+    enabled: true
+  - name: Himalayas
+    provider: himalayas
+    enabled: true
+  - name: Jobicy
+    provider: jobicy
+    enabled: true
+  - name: Working Nomads
+    provider: workingnomads
+    enabled: true
 
   # ── Telegram channels (public) ─────────────────────────────────────
   # Public web preview at https://t.me/s/<channel>: no API key, no login.

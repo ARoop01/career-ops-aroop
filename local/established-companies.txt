@@ -3,7 +3,10 @@
 accenture
 american express
 barclays
+beyondtrust
+binance
 bosch
+canonical
 capgemini
 cisco
 citi
@@ -21,6 +24,7 @@ fractal
 gartner
 genpact
 gilead sciences
+gitlab
 goldman sachs
 hcl
 honeywell
@@ -44,14 +48,17 @@ philips
 pricewaterhouse
 pwc
 qualcomm
+reddit
 rws
 s&p global
 samsung
 sap
 siemens
+supabase
 tata consultancy
 tcs
 tech mahindra
+telus
 wells fargo
 wipro
 wns

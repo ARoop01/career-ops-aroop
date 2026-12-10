@@ -423,4 +423,66 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/analytics-modeling-analyst-job-in-jaunpur-uttar-pradesh-at-moodys1796848268 | Moody's | Analytics & Modeling Analyst | Jaunpur, Uttar Pradesh | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-remote-pricing-analyst-job-at-rws1795285867 | RWS | Pricing Analyst | Work from home | yrs: unread
 
+- [ ] https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165 | Fluence International, Inc. | Full-Stack Developer | Worldwide | posted: 2026-11-29 | yrs: 3+
+
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS---Production-Support---AI-Automation_JR365887 | Salesforce | Software Engineering MTS – Production Support & AI Automation | India - Hyderabad | posted: 2026-12-10 | yrs: skill 3+
+- [ ] https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs | Lunavia | AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote) | Anywhere in the World | posted: 2026-12-07 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | Elvoro | AI Creative Engineer (Social Media) | Anywhere in the World | posted: 2026-11-18 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs | Knack | Cloud Engineer | Anywhere in the World | posted: 2026-11-10 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs | BeyondTrust | Technical Support Engineer | Anywhere in the World | posted: 2026-12-09 | yrs: 5+
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | GitLab | Associate Backend Engineer | Anywhere in the World | posted: 2026-12-09 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs | Reddit | Front End Software Engineer, Consumer Engineering | Anywhere in the World | posted: 2026-12-04 | yrs: none stated
+- [ ] https://www.workingnomads.com/job/go/2084697/ | Peroptyx | Data Analyst (No Experience Required) - Japanese and English | Japan - Remote | posted: 2026-12-09 | yrs: none stated
+- [ ] https://www.workingnomads.com/job/go/2033949/ | TELUS Digital | Quality Assurance Rater - Spanish speakers in Spain | Global | posted: 2026-11-19 | yrs: none stated
+- [ ] https://www.workingnomads.com/job/go/2033922/ | TELUS Digital | Quality Assurance Rater - German speakers in Germany | Global | posted: 2026-11-19 | yrs: none stated
+- [ ] https://www.workingnomads.com/job/go/2033903/ | TELUS Digital | Quality Assurance Rater - French speakers in France | Global | posted: 2026-11-19 | yrs: none stated
+- [ ] https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680 | BHG Financial | Software Engineer | Remote, Florida | posted: 2026-12-06 | yrs: none stated
+- [ ] https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679 | CFRA Research | Quality Assurance Engineer (Enterprise Solutions) | Asia | posted: 2026-12-06 | yrs: 5+
+- [ ] https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676 | CFRA Research | Data Scientist, Equity Research | Asia | posted: 2026-12-06 | yrs: pref 3+
+- [ ] https://himalayas.app/companies/nextgen-invent-corporation/jobs/gen-ai-data-scientist?utm_source=api | Nextgen Invent Corporation | Gen AI - Data Scientist | India | posted: 2026-12-10 | yrs: unread
+- [ ] https://himalayas.app/companies/coverforce/jobs/software-engineer-frontend?utm_source=api | CoverForce | Software Engineer - Frontend | India | posted: 2026-12-10 | yrs: unread
+- [ ] https://himalayas.app/companies/quantum-strides-llc/jobs/aws-devops-engineer?utm_source=api | Quantum Strides LLC | AWS DevOps Engineer | India | posted: 2026-12-10 | yrs: unread
+- [ ] https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer?utm_source=api | Quantum Strides LLC | AI Engineer | India | posted: 2026-12-10 | yrs: unread
+- [ ] https://himalayas.app/companies/onedigital/jobs/business-analyst-remote?utm_source=api | OneDigital | Business Analyst - Remote | United States | posted: 2026-12-10 | yrs: unread
+- [ ] https://himalayas.app/companies/codincity-digital-technologies/jobs/threat-analyst?utm_source=api | Codincity Digital Technologies | Threat analyst | India | posted: 2026-12-10 | yrs: unread
+- [ ] https://jobicy.com/jobs/148512-technical-support-specialist-remote-entry-level-no-degree-required-15-18 | NoGigiddy | Technical Support Specialist (Remote) - Entry Level, No Degree Required, 15 - 18 | USA | posted: 2026-12-09 | yrs: 0+
+- [ ] https://jobicy.com/jobs/168025-junior-open-source-intelligence-analyst-singapore-remote | Concentric | Junior Open Source Intelligence Analyst (Singapore, Remote) | Singapore | posted: 2026-12-08 | yrs: 2-4
+- [ ] https://jobicy.com/jobs/159374-sdk-engineer-python | Supabase | SDK Engineer - Python | Anywhere | posted: 2026-12-07 | yrs: none stated
+- [ ] https://jobicy.com/jobs/152401-qa-tester-future-roles | Testlio | QA Tester (Future Roles) | Anywhere | posted: 2026-12-06 | yrs: 2+
+- [ ] https://jobicy.com/jobs/158800-ai-trainers-network-swahili | Welo Global | AI Trainers Network - Swahili | Anywhere | posted: 2026-12-05 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158798-ai-trainers-network-somali | Welo Global | AI Trainers Network - Somali | Anywhere | posted: 2026-12-05 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158794-ai-trainers-network-romanian | Welo Global | AI Trainers Network - Romanian | Anywhere | posted: 2026-12-05 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158734-ai-trainers-network-irish | Welo Global | AI Trainers Network - Irish | Anywhere | posted: 2026-12-05 | yrs: none stated
+- [ ] https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer | Softgic | 1775 RPG/AS400 & JD Edwards EnterpriseOne Developer | Anywhere | posted: 2026-12-05 | yrs: 3+
+- [ ] https://jobicy.com/jobs/150065-data-java-engineer-ai-llm-chatbot-customer-service | Binance | Data/ Java Engineer (AI/LLM Chatbot, Customer Service) | APAC | posted: 2026-12-05 | yrs: 8+
+- [ ] https://jobicy.com/jobs/149993-developer-relations-engineer | Canonical | Developer Relations Engineer | APAC, EMEA | posted: 2026-12-05 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese | Welo Global | AI Trainers Network - Vietnamese | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158807-ai-trainers-network-uzbek | Welo Global | AI Trainers Network - Uzbek | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian | Welo Global | AI Trainers Network - Ukrainian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158805-ai-trainers-network-twi | Welo Global | AI Trainers Network - Twi | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158804-ai-trainers-network-turkish | Welo Global | AI Trainers Network - Turkish | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158803-ai-trainers-network-thai | Welo Global | AI Trainers Network - Thai | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158802-ai-trainers-network-tagalog | Welo Global | AI Trainers Network - Tagalog | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158801-ai-trainers-network-swedish | Welo Global | AI Trainers Network - Swedish | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158809-ai-trainers-network-welsh | Welo Global | AI Trainers Network - Welsh | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158788-ai-trainers-network-maori | Welo Global | AI Trainers Network - Maori | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158787-ai-trainers-network-malay | Welo Global | AI Trainers Network - Malay | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian | Welo Global | AI Trainers Network - Lithuanian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158797-ai-trainers-network-slovenian | Welo Global | AI Trainers Network - Slovenian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158796-ai-trainers-network-slovak | Welo Global | AI Trainers Network - Slovak | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158795-ai-trainers-network-serbian | Welo Global | AI Trainers Network - Serbian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158793-ai-trainers-network-portuguese | Welo Global | AI Trainers Network - Portuguese | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158792-ai-trainers-network-polish | Welo Global | AI Trainers Network - Polish | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158791-ai-trainers-network-persian | Welo Global | AI Trainers Network - Persian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158790-ai-trainers-network-norwegian | Welo Global | AI Trainers Network - Norwegian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158789-ai-trainers-network-mongolian | Welo Global | AI Trainers Network - Mongolian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158799-ai-trainers-network-southeast-asia-talent-hub-ex-singapore-residents | Welo Global | AI Trainers Network - Southeast Asia Talent Hub (Ex-Singapore Residents) | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158743-ai-trainers-network-latvian | Welo Global | AI Trainers Network - Latvian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158741-ai-trainers-network-lao | Welo Global | AI Trainers Network - Lao | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158739-ai-trainers-network-kyrgyz | Welo Global | AI Trainers Network - Kyrgyz | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158737-ai-trainers-network-italian | Welo Global | AI Trainers Network - Italian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158726-ai-trainers-network-hebrew | Welo Global | AI Trainers Network - Hebrew | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/158731-ai-trainers-network-hungarian | Welo Global | AI Trainers Network - Hungarian | Anywhere | posted: 2026-12-04 | yrs: none stated
+- [ ] https://jobicy.com/jobs/166694-fp-a-automation-analyst-remote-brazil | Loadsmart | FP&A Automation Analyst (Remote - Brazil) | Brazil | posted: 2026-12-03 | yrs: none stated
+
 ## Processed
