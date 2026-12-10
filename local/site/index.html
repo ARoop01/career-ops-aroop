@@ -5,90 +5,117 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Daily job board</title>
-<meta name="claude:search" content="A daily board of fresher tech jobs and paid internships in India, refreshed by an automated scan. Each row has a one-tap Apply link, a copyable why-hire-me answer for that kind of role, and a status picker. Tabs, search and filters on a white page with a green header band, like a job feed or applications tracker.">
+<meta name="claude:search" content="A daily board of fresher tech jobs and paid internships in India, refreshed by an automated scan. Each posting is drawn as a ticket with a tear-off stub that holds a one-tap Apply link, a copyable why-hire-me answer and a status picker; marking one applied stamps it. Indigo and marigold, like a train ticket or boarding pass.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <style>
-/* VOICE work: a daily feed you act on, fast
-   IDEA a job feed / applications tracker; each row is a ticket with one big action
-   PICTURE the list itself, under a green band holding today's figures
-   COLOUR white, ink #0b0b10, signal green #00a862 band, mist #eafaf2; night #07130d
-   TYPE Space Grotesk 700 + Inter
-   LAYOUT band with title and figures across; tabs + filters row; rows full width, Apply on the right (stacks under on phones) */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e8f3ec);--mute:light-dark(#4d5560,#9fb2a7);--line:light-dark(#e3e7ea,#1d3127);--mist:light-dark(#eafaf2,#0f2219);--green:#00a862;--band:light-dark(#00a862,#0b3a25);--chip:light-dark(#f2f4f5,#14271d)}
+/* VOICE everyday tool for one job seeker: brisk, warm, a little playful
+   IDEA a railway ticket: each posting is a ticket, the stub on the right is where you act
+   PICTURE the stack of tickets; marigold stubs mark the best matches, "Applied" gets a rubber stamp
+   COLOUR indigo #24246b, ticket paper #ffffff, ground #e9e8f5, marigold #f4a70b, sky #a9d2ff, ink #1b1a3f
+   TYPE Archivo: expanded 850 for the headline and stub action, normal width for reading
+   LAYOUT indigo band with a sentence of today's counts; counter tabs; filters; one column of tickets, stub right (below on phones) */
+:root{color-scheme:light dark;
+  --ground:light-dark(#e9e8f5,#121232);--paper:light-dark(#ffffff,#1c1c45);--ink:light-dark(#1b1a3f,#ecebff);
+  --soft:light-dark(#5b5a86,#a9a8d6);--rule:light-dark(#d6d5ea,#34346a);--indigo:#24246b;
+  --marigold:#f4a70b;--sky:light-dark(#a9d2ff,#3f5f8f);--plain:light-dark(#e3e2f0,#2b2b5a);--stamp:#c2185b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px)}
-.top{background:var(--band);color:#fff}
-.top h1{font:700 clamp(30px,4.6vw,46px)/1.05 "Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
-.top p{margin:0;opacity:.9}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px 24px;margin-top:20px;max-width:1240px}
-.fig b{display:block;font:700 clamp(28px,4vw,38px)/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
-.fig span{font-size:14px;opacity:.92}
-.wrap{max-width:1240px;margin:0 auto}
-.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tabs small{font-weight:500;opacity:.75;margin-left:4px}
-.filters{display:flex;flex-wrap:wrap;gap:8px}
-.filters input,.filters select{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
-.filters input{flex:1 1 220px}
-.filters select{flex:1 1 150px}
-.filters input:focus,.filters select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-.count{font-size:14px;color:var(--mute);margin:14px 0 4px}
-.list{padding:0 max(5vw,16px) 40px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.row h3{font:600 18px/1.3 Inter,sans-serif;margin:0 0 3px}
-.meta{color:var(--mute);font-size:15px}
-.meta .nw{white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
-.chip{font-size:13px;padding:3px 9px;border-radius:999px;background:var(--chip);white-space:nowrap}
-.chip.High{background:var(--green);color:#fff}
-.chip.Medium{background:light-dark(#fff3c4,#3a3110)}
-.chip.new{background:var(--mist);color:light-dark(#00703f,#7fe0ae);font-weight:600}
-.note{margin:8px 0 0;font-size:15px}
-.how{margin:4px 0 0;font-size:14px;color:var(--mute)}
-.acts{display:flex;flex-direction:column;gap:8px;align-items:stretch;align-self:start;min-width:190px}
-.apply{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--green);color:#fff;font:700 16px Inter,sans-serif;text-decoration:none}
-.apply:hover{filter:brightness(1.07)}
-.sec{display:flex;gap:8px}
-.sec button,.sec a,.acts select{flex:1;font:500 14px Inter,sans-serif;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
-.acts select{width:100%;flex:none}
-details.pitch{margin-top:8px;font-size:15px}
-details.pitch summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px}
-details.pitch p{margin:6px 0 0;padding:10px 12px;background:var(--mist);border-radius:10px}
-.done{opacity:.55}
-.more{display:block;margin:20px auto 0;font:600 15px Inter,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
-.empty{padding:40px 0;color:var(--mute)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
+body{background:var(--ground);color:var(--ink);font:400 16px/1.55 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
+a{color:inherit}
+.in{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
+
+.head{background:var(--indigo);color:#fff;padding:clamp(26px,4vw,48px) 0 0}
+.head h1{margin:0;font-weight:850;font-stretch:125%;font-size:clamp(30px,5vw,50px);line-height:1.04;letter-spacing:-.015em;text-wrap:balance;max-width:20ch}
+.head p{margin:10px 0 0;color:#cfcff5;font-size:15px;max-width:62ch}
+.counters{display:flex;flex-wrap:wrap;gap:0;margin-top:26px}
+.counters button{appearance:none;border:0;cursor:pointer;font:600 15px Archivo,sans-serif;color:#dcdcfb;background:transparent;
+  min-height:52px;padding:10px 18px 12px;border-radius:12px 12px 0 0;display:flex;align-items:baseline;gap:8px}
+.counters button b{font-weight:850;font-stretch:115%;font-size:20px;font-variant-numeric:tabular-nums}
+.counters button[aria-pressed=true]{background:var(--ground);color:var(--ink)}
+.counters button:not([aria-pressed=true]):hover{color:#fff;background:rgba(255,255,255,.08)}
+
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;padding-top:18px}
+.tools input,.tools select{font:16px Archivo,sans-serif;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);border-radius:10px;min-height:46px;padding:0 12px;width:100%}
+:is(input,select,button,a):focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.tally{margin:16px 0 10px;color:var(--soft);font-size:14px}
+
+.stack{display:grid;gap:14px;padding-bottom:48px}
+.tk{--notch:11px;position:relative;display:grid;grid-template-columns:minmax(0,1fr) 230px;background:var(--paper);border-radius:14px;
+  -webkit-mask:radial-gradient(circle var(--notch) at calc(100% - 230px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--notch) at calc(100% - 230px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;
+  mask:radial-gradient(circle var(--notch) at calc(100% - 230px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--notch) at calc(100% - 230px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.body{padding:18px 22px 18px}
+.role{margin:0;font-weight:700;font-size:19px;line-height:1.25}
+.co{margin:2px 0 0;font-size:16px;color:var(--soft)}
+.fields{display:flex;flex-wrap:wrap;gap:6px 26px;margin:12px 0 0;padding:0;list-style:none}
+.fields li{display:flex;flex-direction:column}
+.fields small{font-size:13px;color:var(--soft)}
+.fields span{font-weight:600;font-size:15px;white-space:nowrap}
+.fields span.wrapok{white-space:normal}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.tag{font-size:13px;line-height:1;padding:6px 9px;border-radius:6px;border:1px solid var(--rule);color:var(--soft);white-space:nowrap}
+.tag.new{border-color:var(--marigold);color:light-dark(#8a5a00,#ffd27a);font-weight:600}
+.note{margin:12px 0 0;font-size:15px;max-width:72ch}
+.how{margin:6px 0 0;font-size:14px;color:var(--soft);max-width:72ch}
+details{margin:10px 0 0;font-size:15px}
+summary{cursor:pointer;color:var(--soft);font-size:14px;min-height:30px;display:flex;align-items:center}
+details p{margin:6px 0 0;padding:12px 14px;border-left:3px solid var(--marigold);background:light-dark(#fbf7ee,#24244f);border-radius:0 8px 8px 0;max-width:72ch}
+
+.stub{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px 18px 16px;border-left:2px dashed var(--rule);background:var(--plain)}
+.tk[data-p=High] .stub{background:var(--marigold);color:#2a1d00;border-left-color:#ffffffaa}
+.tk[data-p=Medium] .stub{background:var(--sky);color:light-dark(#0f2547,#eef5ff)}
+.match{font-size:13px}
+.match b{display:block;font-weight:850;font-stretch:120%;font-size:18px;line-height:1.1}
+.apply{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:10px;background:var(--indigo);color:#fff;
+  text-decoration:none;font-weight:850;font-stretch:120%;font-size:17px;letter-spacing:.01em;margin-top:4px}
+.apply:hover{background:#30308a}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pair button,.pair a,.stub select{font:600 14px Archivo,sans-serif;min-height:44px;border-radius:9px;border:1.5px solid currentColor;background:transparent;color:inherit;
+  display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;padding:0 6px;white-space:nowrap}
+.stub select{width:100%;padding:0 10px;background:color-mix(in srgb,var(--paper) 55%,transparent);color:var(--ink);border-color:transparent}
+.stamp{position:absolute;right:14px;top:50%;translate:0 -50%;rotate:-14deg;border:3px solid var(--stamp);color:var(--stamp);border-radius:8px;
+  padding:4px 10px;font-weight:900;font-stretch:125%;font-size:20px;pointer-events:none;opacity:.85;mix-blend-mode:multiply;display:none}
+.tk.shut .stamp{display:block}
+.tk.shut .body{opacity:.62}
+.tk.fresh .stamp{animation:thump .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes thump{from{scale:1.8;opacity:0}to{scale:1;opacity:.85}}
+@media(prefers-reduced-motion:reduce){.tk.fresh .stamp{animation:none}}
+
+.more{display:block;margin:6px auto 0;font:700 15px Archivo,sans-serif;min-height:46px;padding:0 22px;border-radius:10px;border:1.5px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.empty{padding:36px 22px;background:var(--paper);border-radius:14px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:18px;translate:-50% 0;background:var(--indigo);color:#fff;padding:11px 16px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:calc(100% - 32px)}
 .toast.on{opacity:1}
-@media(prefers-reduced-motion:reduce){.toast{transition:none}}
-@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}.acts{min-width:0}.bar{position:static}}
+
+@media(max-width:720px){
+  .tools{grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}
+  .tk{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}
+  .stub{border-left:0;border-top:2px dashed var(--rule)}
+  .tk[data-p=High] .stub{border-top-color:#ffffffaa}
+  .counters button{padding:8px 12px 10px;font-size:14px}
+}
 </style>
 </head>
 <body>
-<header class="top band">
-  <div class="wrap">
-    <h1>Today's jobs and internships</h1>
-    <p id="upd">Loading the latest scan…</p>
-    <div class="figs" id="figs"></div>
+<header class="head">
+  <div class="in">
+    <h1 id="headline">Loading today's scan</h1>
+    <p id="sub">Every posting opens on the employer's or job site's own page. Nothing is applied for you.</p>
+    <div class="counters" role="group" aria-label="Lists" id="tabs"></div>
   </div>
 </header>
-<div class="bar">
-  <div class="wrap">
-    <div class="tabs" role="group" aria-label="Lists" id="tabs"></div>
-    <div class="filters">
-      <input id="q" type="search" placeholder="Search role, company, skill or city" aria-label="Search">
-      <select id="fp" aria-label="Priority"><option value="">Any priority</option><option>High</option><option>Medium</option><option>Low</option></select>
-      <select id="fc" aria-label="Role type"><option value="">Any role type</option></select>
-      <select id="fs" aria-label="My status"><option value="">Any status</option><option value="todo">Not applied yet</option><option>Applied</option><option>Messaged</option><option>Interview</option><option>Rejected</option><option>Skip</option></select>
-    </div>
+<main class="in">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search a role, company, skill or city" aria-label="Search">
+    <select id="fp" aria-label="Match"><option value="">Any match</option><option value="High">Top matches</option><option value="Medium">Good matches</option><option value="Low">Long shots</option></select>
+    <select id="fc" aria-label="Role type"><option value="">Any role type</option></select>
+    <select id="fs" aria-label="My status"><option value="">Any status</option><option value="todo">Not applied yet</option><option>Applied</option><option>Messaged</option><option>Interview</option><option>Rejected</option><option>Skip</option></select>
   </div>
-</div>
-<main class="list"><div class="wrap"><p class="count" id="count"></p><div id="rows"></div><button class="more" id="more" hidden>Show more</button></div></main>
+  <p class="tally" id="tally"></p>
+  <div class="stack" id="rows"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</main>
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
@@ -96,71 +123,74 @@ const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
 const STATUSES = ['To review','Applied','Messaged','Interview','Rejected','Skip'];
-const PAGE = 60;
-let D = null, tab = 'jn', shown = PAGE, status = {};
+const SHUT = {Applied: 'Applied', Messaged: 'Messaged', Interview: 'Interview', Rejected: 'Closed', Skip: 'Skipped'};
+const MATCH = {High: 'Top match', Medium: 'Good match', Low: 'Long shot'};
+const PAGE = 50;
+let D = null, tab = 'jn', shown = PAGE, status = {}, current = [];
 try { status = JSON.parse(localStorage.getItem('jobStatus') || '{}'); } catch (e) { status = {}; }
-try { const t = localStorage.getItem('jobTab'); if (t) tab = t; } catch (e) {}
+try { tab = localStorage.getItem('jobTab') || tab; } catch (e) {}
 if (['jn','ja','in','ia'].includes(location.hash.slice(1))) tab = location.hash.slice(1);
 
 const lists = () => ({
   jn: {label: 'New jobs', rows: D.jobs.filter(r => r.seen === D.today), kind: 'job'},
-  ja: {label: 'All open jobs', rows: D.jobs, kind: 'job'},
+  ja: {label: 'All jobs', rows: D.jobs, kind: 'job'},
   in: {label: 'New internships', rows: D.interns.filter(r => r.seen === D.today), kind: 'int'},
   ia: {label: 'All internships', rows: D.interns, kind: 'int'}
 });
+const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 1900); };
+const save = () => { try { localStorage.setItem('jobStatus', JSON.stringify(status)); } catch (e) {} };
+const pitchFor = (r, kind) => r.pitch || (kind === 'int' ? D.intern_pitches : D.pitches)[r.fam] || '';
+const field = (label, val, wrap) => val ? `<li><small>${label}</small><span${wrap ? ' class="wrapok"' : ''}>${esc(val)}</span></li>` : '';
+const day = s => { if (!s) return ''; const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-IN', {day: 'numeric', month: 'short'}); };
 
-function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 1800); }
-function saveStatus() { try { localStorage.setItem('jobStatus', JSON.stringify(status)); } catch (e) {} }
-
-function pitchFor(r, kind) { return r.pitch || (kind === 'int' ? D.intern_pitches : D.pitches)[r.fam] || ''; }
-
-function rowHtml(r, kind, i) {
+function ticket(r, kind, i) {
   const st = status[r.url] || 'To review';
-  const isNew = r.seen === D.today;
-  const meta = kind === 'job'
-    ? [r.co, r.loc, r.sal ? `<span class="nw">₹${esc(r.sal)} LPA</span>` : ''].map((x, j) => j < 2 ? esc(x) : x).filter(Boolean).join(' · ')
-    : [esc(r.co), esc(r.where), r.stipend ? `<span class="nw">${esc(r.stipend)}</span>` : '', esc(r.dur)].filter(Boolean).join(' · ');
-  const chips = [
-    `<span class="chip ${esc(r.p)}">${esc(r.p)}</span>`,
-    isNew ? '<span class="chip new">New today</span>' : '',
-    kind === 'job' && r.f !== '' ? `<span class="chip">AI fit ${esc(r.f)}/5</span>` : '',
-    `<span class="chip">${esc(r.cat)}</span>`,
-    kind === 'job' ? `<span class="chip">${esc(r.t)}</span>` : '',
-    kind === 'int' && r.ppo ? `<span class="chip">${esc(r.ppo)}</span>` : '',
-    kind === 'int' && r.pt ? '<span class="chip">Part time</span>' : '',
-    kind === 'int' && r.posted ? `<span class="chip">Posted ${esc(r.posted)}</span>` : ''
+  const fields = kind === 'job'
+    ? field('Where', r.loc, true) + field('Pay', r.sal ? `₹${r.sal} LPA` : '') + field('Company type', r.t) + field('First seen', day(r.seen))
+    : field('Where', r.where) + field('Stipend', r.stipend) + field('Duration', r.dur) + field('Posted', r.posted);
+  const tags = [
+    r.seen === D.today ? '<span class="tag new">New today</span>' : '',
+    `<span class="tag">${esc(r.fam)}</span>`,
+    kind === 'int' && r.ppo ? `<span class="tag">${esc(r.ppo)}</span>` : '',
+    kind === 'int' && r.pt ? '<span class="tag">Part time</span>' : ''
   ].join('');
-  const note = kind === 'job' && r.n ? `<p class="note">${esc(r.n)}</p>` : (kind === 'int' && r.skills ? `<p class="note">${esc(r.skills)}</p>` : '');
-  const how = kind === 'job' && r.how ? `<p class="how">How to apply: ${esc(r.how)}${r.hr ? ' · HR email: ' + esc(r.hr) : ''}${r.contact ? ' · Contact: ' + esc(r.contact) : ''}</p>` : '';
+  const note = kind === 'job' ? (r.n ? `<p class="note">${esc(r.n)}</p>` : '') : (r.skills ? `<p class="note">Skills asked: ${esc(r.skills)}</p>` : '');
+  const how = kind === 'job' && r.how ? `<p class="how">How to apply: ${esc(r.how)}${r.hr ? `. Public HR email: ${esc(r.hr)}` : ''}${r.contact ? `. Person to contact: ${esc(r.contact)}` : ''}</p>` : '';
   const pitch = pitchFor(r, kind);
-  return `<article class="row${['Applied','Skip','Rejected'].includes(st) ? ' done' : ''}" data-i="${i}">
-    <div><h3>${esc(r.role)}</h3><div class="meta">${meta}</div><div class="chips">${chips}</div>${note}${how}
-      ${pitch ? `<details class="pitch"><summary>Why hire me (${r.pitch ? 'written for this job' : esc(r.fam)})</summary><p>${esc(pitch)}</p></details>` : ''}</div>
-    <div class="acts">
+  const fit = kind === 'job' && r.f !== '' ? `AI fit ${esc(r.f)} of 5` : (kind === 'int' ? esc(r.cat) : 'Not scored yet');
+  return `<article class="tk${SHUT[st] ? ' shut' : ''}" data-p="${esc(r.p)}" data-i="${i}">
+    <div class="body">
+      <h2 class="role">${esc(r.role)}</h2><p class="co">${esc(r.co)}</p>
+      <ul class="fields">${fields}</ul><div class="tags">${tags}</div>${note}${how}
+      ${pitch ? `<details><summary>Why hire me, ${r.pitch ? 'written for this job' : 'for ' + esc(r.fam) + ' roles'}</summary><p>${esc(pitch)}</p></details>` : ''}
+    </div>
+    <div class="stub">
+      <div class="match"><b>${MATCH[r.p] || esc(r.p)}</b>${fit}</div>
       <a class="apply" href="${safeUrl(r.url)}" target="_blank" rel="noopener">Apply</a>
-      <div class="sec"><button type="button" data-copy="${i}">Copy answer</button><a href="${safeUrl(r.rec)}" target="_blank" rel="noopener">Find HR</a></div>
-      <select data-st="${i}" aria-label="My status">${STATUSES.map(s => `<option${s === st ? ' selected' : ''}>${s}</option>`).join('')}</select>
+      <div class="pair"><button type="button" data-copy="${i}">Copy answer</button><a href="${safeUrl(r.rec)}" target="_blank" rel="noopener">Find HR</a></div>
+      <select data-st="${i}" aria-label="My status for this posting">${STATUSES.map(s => `<option${s === st ? ' selected' : ''}>${s}</option>`).join('')}</select>
+      <span class="stamp">${SHUT[st] || ''}</span>
     </div></article>`;
 }
 
-let current = [];
 function render() {
   const L = lists();
-  $('tabs').innerHTML = Object.entries(L).map(([k, v]) => `<button type="button" data-tab="${k}" aria-pressed="${k === tab}">${v.label}<small>${v.rows.length}</small></button>`).join('');
+  $('tabs').innerHTML = Object.entries(L).map(([k, v]) => `<button type="button" data-tab="${k}" aria-pressed="${k === tab}"><b>${v.rows.length}</b>${v.label}</button>`).join('');
   const {rows, kind} = L[tab];
   const q = $('q').value.trim().toLowerCase(), fp = $('fp').value, fc = $('fc').value, fs = $('fs').value;
   current = rows.filter(r => {
+    const st = status[r.url] || 'To review';
     if (fp && r.p !== fp) return false;
     if (fc && r.fam !== fc) return false;
-    const st = status[r.url] || 'To review';
-    if (fs === 'todo' ? st !== 'To review' : fs && st !== fs) return false;
-    if (!q) return true;
-    return [r.role, r.co, r.loc, r.where, r.skills, r.cat, r.n].join(' ').toLowerCase().includes(q);
+    if (fs === 'todo' ? st !== 'To review' : (fs && st !== fs)) return false;
+    return !q || [r.role, r.co, r.loc, r.where, r.skills, r.fam, r.n].join(' ').toLowerCase().includes(q);
   });
-  $('count').textContent = `${current.length} ${kind === 'job' ? 'jobs' : 'internships'}, best matches first`;
-  $('rows').innerHTML = current.length ? current.slice(0, shown).map((r, i) => rowHtml(r, kind, i)).join('') : '<p class="empty">Nothing matches these filters.</p>';
+  const noun = kind === 'job' ? (current.length === 1 ? 'job' : 'jobs') : (current.length === 1 ? 'internship' : 'internships');
+  $('tally').textContent = `${current.length} ${noun}, best matches first${kind === 'int' ? ', remote before city' : ''}`;
+  $('rows').innerHTML = current.length ? current.slice(0, shown).map((r, i) => ticket(r, kind, i)).join('')
+    : '<p class="empty">Nothing matches these filters. Clear the search or pick "Any" in the filters to see everything.</p>';
   $('more').hidden = current.length <= shown;
-  $('more').textContent = `Show more (${current.length - shown} left)`;
+  $('more').textContent = `Show ${Math.min(PAGE, current.length - shown)} more`;
 }
 
 document.addEventListener('click', e => {
@@ -168,29 +198,34 @@ document.addEventListener('click', e => {
   if (t) { tab = t.dataset.tab; shown = PAGE; try { localStorage.setItem('jobTab', tab); } catch (x) {} history.replaceState(null, '', '#' + tab); render(); return; }
   const c = e.target.closest('[data-copy]');
   if (c) {
-    const r = current[+c.dataset.copy]; const txt = pitchFor(r, lists()[tab].kind);
-    navigator.clipboard.writeText(txt).then(() => toast('Answer copied: paste it in the application'), () => toast('Copy blocked: open "Why hire me" and select the text'));
+    const r = current[+c.dataset.copy];
+    navigator.clipboard.writeText(pitchFor(r, lists()[tab].kind)).then(() => toast('Answer copied. Paste it into the application.'),
+      () => toast('Copying is blocked here. Open "Why hire me" and select the text.'));
   }
 });
 document.addEventListener('change', e => {
   const s = e.target.closest('[data-st]');
-  if (s) { const r = current[+s.dataset.st]; status[r.url] = s.value; saveStatus(); s.closest('.row').classList.toggle('done', ['Applied','Skip','Rejected'].includes(s.value)); toast('Saved on this device'); }
+  if (!s) return;
+  const r = current[+s.dataset.st], tk = s.closest('.tk');
+  status[r.url] = s.value; save();
+  tk.classList.toggle('shut', !!SHUT[s.value]);
+  tk.querySelector('.stamp').textContent = SHUT[s.value] || '';
+  tk.classList.remove('fresh'); void tk.offsetWidth; if (SHUT[s.value]) tk.classList.add('fresh');
+  toast(`Marked ${s.value.toLowerCase()} on this device`);
 });
 ['q','fp','fc','fs'].forEach(id => $(id).addEventListener(id === 'q' ? 'input' : 'change', () => { shown = PAGE; render(); }));
 $('more').addEventListener('click', () => { shown += PAGE; render(); });
 window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['jn','ja','in','ia'].includes(h)) { tab = h; shown = PAGE; render(); } });
 
-fetch('data.json').then(r => r.json()).then(d => {
+fetch('data.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   D = d;
-  $('upd').textContent = `Updated ${d.updated}. Tap Apply to open the posting; nothing is ever submitted for you.`;
-  const L = lists();
+  const L = lists(), nj = L.jn.rows.length, ni = L.in.rows.length;
   const remote = L.in.rows.filter(r => r.where === 'Remote').length;
-  const high = d.jobs.filter(r => r.p === 'High').length;
-  $('figs').innerHTML = [[L.jn.rows.length, 'new jobs today'], [L.ja.rows.length, 'open jobs'], [high, 'high-priority jobs'], [L.in.rows.length, 'new internships'], [remote, 'new remote internships']]
-    .map(([n, l]) => `<div class="fig"><b>${n}</b><span>${l}</span></div>`).join('');
-  $('fc').innerHTML += Object.keys(d.pitches).map(k => `<option>${esc(k)}</option>`).join('');
+  $('headline').textContent = `${nj} new ${nj === 1 ? 'job' : 'jobs'} and ${ni} new ${ni === 1 ? 'internship' : 'internships'} today`;
+  $('sub').textContent = `Scanned ${d.updated}. ${remote} of the new internships are remote. Every posting opens on the employer's or job site's own page; nothing is applied for you.`;
+  $('fc').insertAdjacentHTML('beforeend', Object.keys(d.pitches).map(k => `<option>${esc(k)}</option>`).join(''));
   render();
-}).catch(() => { $('upd').textContent = 'Could not load today\'s data. Try reloading the page.'; });
+}).catch(() => { $('headline').textContent = "Today's scan didn't load"; $('sub').textContent = 'Reload the page. If it still fails, the latest scan may not have finished publishing yet.'; });
 }
 </script>
 </body>
