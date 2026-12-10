@@ -420,4 +420,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/associate-programmer-job-in-noida-at-omnilink-technology-private-limited1796819408 | Omnilink Technology Private Limited | Associate Programmer | Noida | 500000-800000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-remote-front-end-developer-job-at-datavinci-private-limited1796797347 | DataVinci Private Limited | Front End Developer | Work from home | yrs: unread
 
+- [ ] https://internshala.com/job/detail/analytics-modeling-analyst-job-in-jaunpur-uttar-pradesh-at-moodys1796848268 | Moody's | Analytics & Modeling Analyst | Jaunpur, Uttar Pradesh | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-pricing-analyst-job-at-rws1795285867 | RWS | Pricing Analyst | Work from home | yrs: unread
+
 ## Processed
