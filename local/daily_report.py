@@ -161,6 +161,8 @@ def internship_rows():
     out = []
     for r in csv.DictReader(open(path, newline=''), delimiter='\t'):
         if r['last_seen'] < cutoff or r['last_seen'] > today or INT_NEG.search(r['title']): continue
+        if r['place'] != 'Remote' and not any(re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', r['company'].lower()) for k in KNOWN_ESTABLISHED):
+            continue   # rule: in-office internships only at established companies; remote from anyone
         cat, w = category(r['title'] + ' ' + r['skills'][:60])
         m = int(r['stipend_month']) if r['stipend_month'].isdigit() else 0
         score = w + PLACE_SCORE.get(r['place'], 0.5) + (1.0 if m >= 20000 else 0.5 if m >= 10000 else -0.5 if m < 5000 else 0) + (0.5 if r['ppo'] else 0)

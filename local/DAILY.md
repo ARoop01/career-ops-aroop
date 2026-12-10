@@ -16,7 +16,8 @@ is a scam, a reseller, or charges a fee, set fit 1 and say so in the note.
 2. Scan: `node scan.mjs --quiet`. Workday boards sometimes answer 429; if so wait 2 minutes and run
    `node scan.mjs --quiet --company <name>` once for each failed one. Note boards that stayed unread.
 3. Internships: `python3 local/internships.py $TODAY` (Internshala internships, paid tech only; remote first,
-   then Bhubaneswar, Noida, Gurugram, Bengaluru, Hyderabad, Pune). Then report:
+   then Bhubaneswar, Noida, Gurugram, Bengaluru, Hyderabad, Pune; in-office ones only at established companies
+   listed in local/established-companies.txt). Then report:
    `python3 local/daily_report.py $TODAY` (writes `output/jobs-$TODAY.xlsx`).
 4. AI pass on the best NEW jobs (sheet "New today", highest Score first; all Established ones, then
    small WFH ones, cap 20 total):
