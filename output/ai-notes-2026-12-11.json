@@ -58,5 +58,29 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://www.amazon.jobs/en/jobs/10626612/business-analyst-support-row-aop": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "fit": 4.0,
+  "min_years": 0,
+  "note": "Amazon (ASSPL) Bengaluru, entry-level BI support: refresh WBRs, build simple reports and dashboards, dive deeps and ad-hoc data support for Ops. Basic quals are SQL/Python/R, Excel, joins and aggregates, no years stated. Direct match for your SQL, Python, Power BI work and the NIC data internship; the role is reporting-heavy, not modelling.",
+  "how_to_apply": "Apply on amazon.jobs (job 10626612)",
+  "cv_path": "output/cv/Aroop_Pradhan_Amazon_BA.pdf"
+ },
+ "https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "fit": 1.0,
+  "min_years": "",
+  "note": "micro1 freelance AI-training contract, paid per accepted task. Needs a personally built audio/video/graphics/3D media tool (FFmpeg, OpenCV, Blender plugins etc.); nothing in your CV covers that. Not a job.",
+  "how_to_apply": "Skip",
+  "cv_path": ""
  }
 }

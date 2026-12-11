@@ -1,0 +1,143 @@
+%-------------------------------------------------------------------------------
+% Aroop Pradhan — ATS-friendly resume (single column, no tables, icons or images)
+% Compiles on Overleaf with pdfLaTeX (default) or XeLaTeX.
+%
+% TAILORING: pick the headline that matches the job you apply to.
+%   Data Analyst (default) · Data Scientist · ML/AI Engineer · Software Engineer
+% Keep the job's exact title words in the headline; ATS systems match on it.
+%-------------------------------------------------------------------------------
+\newcommand{\headline}{Data Analyst \textbar{} Python, SQL, Power BI \& Machine Learning}
+% \newcommand{\headline}{Data Scientist \textbar{} Machine Learning, NLP \& Statistical Analysis}
+% \newcommand{\headline}{AI/ML Engineer \textbar{} NLP, Deep Learning \& LLM Applications}
+% \newcommand{\headline}{Software Engineer \textbar{} Full-Stack (React, Node.js) \& Android}
+
+\documentclass[10pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1          % makes the PDF text machine-readable for ATS parsers
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\fi
+\usepackage[a4paper,top=0.3in,bottom=0.3in,left=0.45in,right=0.45in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{0.95}
+\raggedright
+
+% Section headings: plain words, a rule underneath (ATS reads the words)
+\titleformat{\section}{\large\bfseries\scshape}{}{0pt}{}[\vspace{-6pt}\rule{\textwidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=0pt,topsep=1pt,parsep=0pt,label=\textbullet}
+
+% \entry{Title}{Dates}{Organisation}{Location}
+\newcommand{\entry}[4]{%
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill \textit{#4}\par}
+% \project{Name}{Date}{link}
+\newcommand{\project}[3]{%
+  \textbf{#1} \textbar{} {\small \href{https://#3}{#3}}\hfill #2\par}
+
+\begin{document}
+
+%--------------------------------- HEADER -------------------------------------
+\begin{center}
+  {\LARGE\bfseries AROOP PRADHAN}\\[1pt]
+  {\large \headline}\\[1pt]
+  \small Bhubaneswar, Odisha, India (open to relocate anywhere in India)
+  \textbar{} +91-9437491881
+  \textbar{} \href{mailto:arooppradhan01@gmail.com}{arooppradhan01@gmail.com}\\
+  \href{https://linkedin.com/in/aroop-pradhan}{linkedin.com/in/aroop-pradhan}
+  \textbar{} \href{https://github.com/ARoop01}{github.com/ARoop01}
+\end{center}
+
+%--------------------------------- SUMMARY ------------------------------------
+\section{Professional Summary}
+2026 Computer and Communication Engineering graduate who turns raw, unstructured data into decision-ready
+insight, from an \textbf{NLP sentiment pipeline} at the \textbf{National Informatics Centre} to end-to-end \textbf{ML} and \textbf{full-stack} products.
+
+%-------------------------------- EDUCATION -----------------------------------
+\section{Education}
+\entry{Bachelor of Technology, Computer and Communication Engineering}{Sep 2022 -- May 2026}
+      {Manipal University Jaipur \textbar{} CGPA: 7.50/10}{Jaipur, India}
+\textbf{Class XII: 85\%} (2021) \textbar{} \textbf{Class X: 89.8\%} (2019) \textbar{} D.A.V. Public School, Unit-VIII, Bhubaneswar
+
+%-------------------------------- EXPERIENCE ----------------------------------
+\section{Experience}
+\entry{Software Engineering Intern}{May 2025 -- Aug 2025}
+      {National Informatics Centre (NIC), Government of India}{Bhubaneswar, India}
+\begin{itemize}
+  \item Engineered a \textbf{sentiment-classification system} that categorized \textbf{10,000+} public comments
+        from government Twitter, Instagram and Facebook accounts with \textbf{78\% accuracy}.
+  \item Automated comment collection through a \textbf{web-scraping pipeline}, cutting manual effort by
+        \textbf{85\%} and accelerating public-feedback tracking.
+  \item Designed \textbf{dashboards} covering \textbf{15+} engagement and sentiment metrics, turning raw text
+        into trends that officials used for decisions.
+\end{itemize}
+
+%--------------------------------- PROJECTS -----------------------------------
+\section{Projects}
+\project{Suicidal Ideation Detection System}{Feb 2025 -- Jul 2025}{github.com/ARoop01/SuicideDetection}
+\begin{itemize}
+  \item Benchmarked \textbf{Random Forest, SVM, LSTM and BERT} classifiers on social-media and forum text,
+        reaching \textbf{92\% accuracy} and \textbf{89\% F1}.
+  \item Built a \textbf{text-preprocessing pipeline} that normalized noisy posts into a reliable training corpus.
+  \item Served the \textbf{bidirectional LSTM} model through a web app for \textbf{live screening}, paired
+        with a \textbf{Gemini-powered} support chatbot.
+\end{itemize}
+\vspace{1pt}
+\project{PulseFlow -- Telehealth Platform}{Jun 2026}{github.com/ARoop01/-pulseflow-v1}
+\begin{itemize}
+  \item Developed separate \textbf{patient and physician portals} with live consultation requests, in-session
+        chat and \textbf{JWT authentication}.
+  \item Modeled a \textbf{16-entity} \textbf{relational schema} covering appointments, health records,
+        vitals and prescriptions.
+\end{itemize}
+\vspace{1pt}
+\project{Hisaab -- Offline-First Finance Tracker}{Jul 2026}{github.com/ARoop01/baniya}
+\begin{itemize}
+  \item Parsed \textbf{UPI bank SMS alerts} with \textbf{regular expressions} inside a \textbf{native Android app},
+        recording expenses with \textbf{zero manual entry}.
+  \item Synchronized \textbf{offline records} to a serverless cloud database using a \textbf{background sync worker}.
+\end{itemize}
+\vspace{1pt}
+\project{FitIT -- AI Fitness Companion}{Mar 2026 -- Apr 2026}{github.com/ARoop01/FitIT}
+\begin{itemize}
+  \item Integrated an \textbf{LLM} through a \textbf{serverless edge function} so users log meals in \textbf{English or Hinglish} and get
+        nutrition estimates, alongside GPS step tracking and workout logging on iOS, Android and web.
+\end{itemize}
+
+%----------------------------- TECHNICAL SKILLS -------------------------------
+\section{Technical Skills}
+\textbf{Languages:}~\textbf{Python}, \textbf{SQL}, Java, JavaScript, TypeScript, Kotlin, HTML/CSS\\
+\textbf{Data Analysis \& BI:}~pandas, NumPy, Matplotlib, Seaborn, \textbf{Power BI}, \textbf{Tableau}, \textbf{Microsoft Excel},
+  \textbf{EDA}, \textbf{Statistical Analysis}, \textbf{A/B Testing}, Data Modeling, Data Storytelling\\
+\textbf{Machine Learning \& AI:}~\textbf{Scikit-learn}, \textbf{TensorFlow}, Keras, \textbf{NLP} (NLTK, spaCy), Deep Learning
+  (LSTM, BERT), Generative AI, LLM APIs, Prompt Engineering\\
+\textbf{Web \& Mobile:}~React, React Native (Expo), Node.js, Express, Flask, REST APIs, Socket.IO,
+  Jetpack Compose, Chart.js\\
+\textbf{Databases \& Cloud:}~PostgreSQL, SQL Server, SQLite, Prisma ORM, Supabase, NeonDB, Vercel, Render\\
+\textbf{Tools \& Practices:}~Git, GitHub, Docker, Jupyter, Agile
+
+%----------------------------- CERTIFICATIONS ---------------------------------
+\section{Certifications}
+\textbf{Data Scientist Program}, ExcelR, NASSCOM \& IIT Jammu certified (in progress, ends Feb 2027) \textbar{}
+\textbf{Statistics for Data Science with Python}, IBM \textbar{} \textbf{Foundations of Data Science}, Google
+\textbar{} \textbf{CCNA: Introduction to Networks}, Cisco
+
+%------------------------ LEADERSHIP & SOFT SKILLS ---------------------------
+\section{Leadership \& Soft Skills}
+\textbf{Captain, School Football Team}~-- led the team in senior inter-school tournaments at zonal and district
+levels; \textbf{Assistant Sports Secretary}. Bachelor's-equivalent qualification in Violin; Helen O'Grady
+International Drama School alumnus.\\
+\textbf{Soft skills:}~Leadership, Team Collaboration, Ownership, Communication, Problem Solving, Adaptability
+
+\end{document}

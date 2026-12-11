@@ -513,4 +513,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-ai-full-stack-mobile-engineer-job-at-humanity-founders1796939116 | Humanity Founders | AI Full Stack Mobile Engineer | Work from home | 250000-350000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-software-engineer-job-in-bangalore-at-colt-technology-services1796934672 | Colt Technology Services | Software Engineer | Bangalore | yrs: unread
 
+- [ ] https://www.amazon.jobs/en/jobs/10626612/business-analyst-support-row-aop | ASSPL - Telangana | Business Analyst Support, ROW AOP | Bengaluru, Karnataka, IND | posted: 2026-12-10 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=145234 | IBM | Software Developer | Hyderabad, IN · Hybrid | posted: 2026-11-23 | yrs: unread
+- [ ] https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api | micro1 | Media Programmer (Audio, Video, Graphics & 3D) | Remote (worldwide) | posted: 2026-12-11 | yrs: none stated
+
 ## Processed
