@@ -1,0 +1,62 @@
+{
+ "https://jobs.ashbyhq.com/thoughtworks/d15f06f2-0f05-4f31-8971-55f59f3da6b7": {
+  "fit": 0.5,
+  "min_years": 0,
+  "note": "Not open to you: the posting requires a Singapore Citizen (client security clearance). Otherwise a good graduate programme (<1 yr experience, Thoughtworks University). Skip.",
+  "how_to_apply": "Skip: Singapore citizenship required",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/fresher-software-engineer-job-in-bangalore-at-colt-technology-services1796934672": {
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Colt (telecom MNC) junior engineer, SMARTS service assurance team, Gurgaon/Bangalore. Wants Linux/Unix, scripting and networking basics; asks 2-4 years but says fresh graduates with strong Linux, networking and scripting can be considered. Your CCNA and Python help; ops/monitoring rather than data work. Internshala listing via myGwork: confirm on Colt's careers site (Job Id 37121).",
+  "how_to_apply": "Search Job Id 37121 on Colt's careers site and apply there; Internshala as fallback",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://internshala.com/job/detail/fresher-remote-ai-full-stack-mobile-engineer-job-at-humanity-founders1796939116": {
+  "fit": 3.5,
+  "min_years": 0,
+  "note": "Remote fresher role, ₹2.5-3.5 LPA. Stack (React Native, Node.js, PostgreSQL, Socket.IO, Redis, iOS) matches your FitIT, expense-tracker and PulseFlow projects closely; Redis and native iOS are gaps. Small company, low pay; not your data target.",
+  "how_to_apply": "Apply on Internshala",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://himalayas.app/companies/bigbinary/jobs/react-native-engineer?utm_source=api": {
+  "fit": 3.0,
+  "min_years": 1,
+  "note": "BigBinary (remote agency since 2011, India). React Native engineer; asks 1+ year building and deploying apps. Your two React Native (Expo) projects are relevant but you have no production deployment experience; a stretch.",
+  "how_to_apply": "Apply via BigBinary's careers page (linked from the Himalayas listing)",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://himalayas.app/companies/sync-so/jobs/cloud-security-engineer?utm_source=api": {
+  "fit": 1.0,
+  "min_years": "",
+  "note": "Small AI startup; cloud security role needing hands-on production AWS security, Kubernetes and incident work. Experienced-hire profile; not a fit for a fresher.",
+  "how_to_apply": "Skip",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ }
+}

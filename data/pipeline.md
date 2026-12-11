@@ -506,4 +506,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-ai-ml-engineer-job-in-jaipur-at-durapid-technology-private-limited1796906415 | Durapid Technology Private Limited | AI/ML Engineer | Jaipur | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-remote-part-time-web-developer-job-at-thaiyari-global-private-limited1796908858 | Thaiyari Global Private Limited | Web Developer | Work from home | 210000-460000 INR | yrs: unread
 
+- [ ] https://jobs.ashbyhq.com/thoughtworks/d15f06f2-0f05-4f31-8971-55f59f3da6b7 | Thoughtworks | Graduate Developer (Associate) | Singapore · Remote | posted: 2026-12-11 | yrs: none stated
+- [ ] https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829 | CertifyOS | Technical Support Engineer Contract | Bengaluru | posted: 2026-12-10 | yrs: 3+
+- [ ] https://himalayas.app/companies/bigbinary/jobs/react-native-engineer?utm_source=api | BigBinary | React Native Engineer | India | posted: 2026-12-11 | yrs: skill 1+
+- [ ] https://himalayas.app/companies/sync-so/jobs/cloud-security-engineer?utm_source=api | sync. | Cloud Security Engineer | India | posted: 2026-12-11 | yrs: none stated
+- [ ] https://internshala.com/job/detail/fresher-remote-ai-full-stack-mobile-engineer-job-at-humanity-founders1796939116 | Humanity Founders | AI Full Stack Mobile Engineer | Work from home | 250000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-engineer-job-in-bangalore-at-colt-technology-services1796934672 | Colt Technology Services | Software Engineer | Bangalore | yrs: unread
+
 ## Processed
