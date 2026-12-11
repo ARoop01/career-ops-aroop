@@ -535,4 +535,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-data-quality-analyst-job-in-bangalore-at-jll1796978013 | JLL | Data Quality Analyst | Bangalore | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-financial-data-analyst-job-in-bangalore-at-moodys1796977903 | Moody's | Financial Data Analyst | Bangalore | yrs: unread
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=147149 | IBM | Hardware Developer | Bangalore, IN · Hybrid | posted: 2026-12-03 | yrs: unread
+- [ ] https://himalayas.app/companies/wai-global/jobs/product-support-catalog-analyst?utm_source=api | WAI Global | Product Support & Catalog Analyst | India | posted: 2026-12-11 | yrs: pref 2+
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-mumbai-at-saffiretech1796999642 | SaffireTech | Software Developer | Mumbai | yrs: unread
+
 ## Processed

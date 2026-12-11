@@ -166,5 +166,17 @@
   "min_years": 1,
   "note": "Small company, remote IT admin trainee (VDI images, RBAC/MFA, VPN, patching, user support), ₹2-2.4 LPA, asks 1 year of experience. Not your direction.",
   "how_to_apply": "Apply on Internshala"
+ },
+ "https://himalayas.app/companies/wai-global/jobs/product-support-catalog-analyst?utm_source=api": {
+  "fit": 1.0,
+  "min_years": 2,
+  "note": "Automotive aftermarket catalog analyst (ACES/PIES, PIM, MDM) for the North America region; asks 2+ years in product cataloguing and domain knowledge you don't have. Not a fit.",
+  "how_to_apply": "Skip",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
  }
 }
