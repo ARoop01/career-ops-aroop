@@ -82,5 +82,89 @@
   "note": "micro1 freelance AI-training contract, paid per accepted task. Needs a personally built audio/video/graphics/3D media tool (FFmpeg, OpenCV, Blender plugins etc.); nothing in your CV covers that. Not a job.",
   "how_to_apply": "Skip",
   "cv_path": ""
+ },
+ "https://internshala.com/job/detail/fresher-financial-data-analyst-job-in-bangalore-at-moodys1796977903": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": 0,
+  "note": "Moody's Bangalore, fresher-friendly (up to 1 year is a plus): intake, scrubbing and validating financial data for research and ratings. Your SQL, Python and data-cleaning work fit; the gap is finance and financial statements, which they list first. Internshala listing via myGwork: confirm on Moody's careers site.",
+  "how_to_apply": "Search 'Financial Data Analyst' Bangalore on Moody's careers site and apply there; Internshala as fallback"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 1,
+  "note": "Google Hyderabad SWE, security/privacy. Asks 1 year of software development, 1 year of DSA and 1 year building privacy or security software (e.g. IAM); you have no security-software experience. Long shot.",
+  "how_to_apply": "Apply on Google Careers"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393556913319&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 1,
+  "note": "Microsoft Fabric platform team, Bangalore: reliability and toil-reduction engineering. B.Tech plus 1+ year in software, network engineering or sysadmin, and 2+ years of scripting (Python/PowerShell). Your Python and CCNA are relevant but you lack the work experience; stretch.",
+  "how_to_apply": "Apply on Microsoft Careers"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "Salesforce Hyderabad, MTS on the Big Data infrastructure team (Spark, Trino, Airflow, Kafka, Kubernetes, Terraform, on-call). Asks hands-on big-data and cloud infrastructure experience you don't have; MTS is usually above entry level. Long shot.",
+  "how_to_apply": "Apply on Salesforce's Workday careers site (JR350272)"
+ },
+ "https://jobicy.com/jobs/161075-technical-support-engineer-8": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": "",
+  "note": "Clipboard (YC company founded 2016, 1,000+ remote staff), Remote APAC. Escalation-layer support engineer: Zendesk, Datadog, SQL, reproduce bugs, RCA. No years stated. Your SQL and full-stack projects help; this is support/ops, not data analysis, and it serves US customers so shifts may be off-hours.",
+  "how_to_apply": "Apply via the Jobicy listing link to Clipboard's careers page"
+ },
+ "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 2,
+  "note": "Not open to you: US-only remote (EST preferred), and asks 2-4 years in FP&A or accounting.",
+  "how_to_apply": "Skip"
+ },
+ "https://internshala.com/job/detail/remote-it-trainee-job-at-plumetics-global-llc1796988878": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 1,
+  "note": "Small company, remote IT admin trainee (VDI images, RBAC/MFA, VPN, patching, user support), ₹2-2.4 LPA, asks 1 year of experience. Not your direction.",
+  "how_to_apply": "Apply on Internshala"
  }
 }

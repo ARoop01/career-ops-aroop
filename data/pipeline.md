@@ -517,4 +517,22 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://careers.ibm.com/careers/JobDetail?jobId=145234 | IBM | Software Developer | Hyderabad, IN · Hybrid | posted: 2026-11-23 | yrs: unread
 - [ ] https://himalayas.app/companies/micro1/jobs/media-programmer-audio-video-graphics-3d?utm_source=api | micro1 | Media Programmer (Audio, Video, Graphics & 3D) | Remote (worldwide) | posted: 2026-12-11 | yrs: none stated
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272 | Salesforce | Software Engineering, MTS (Backend) | India - Hyderabad | posted: 2026-12-11 | yrs: none stated
+- [ ] https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy | Google | Software Engineer, Security/Privacy | Hyderabad, Telangana, India | posted: 2026-12-11 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393556913319&domain=microsoft.com | Microsoft | Software Engineer | India, Karnataka, Bangalore | posted: 2026-12-11 | yrs: unread
+- [ ] https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847 | Transfr | Financial Analyst |  | 80000-100000 USD | posted: 2026-12-10 | yrs: pref 2-4
+- [ ] https://internshala.com/job/detail/odoo-developer-job-in-multiple-locations-at-prudent-tech-it-solutions1796989573 | Prudent Tech IT Solutions | Odoo Developer | Thane | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/part-time-applied-ai-engineer-job-in-mumbai-at-sanjana-tomar1796971859 | Sanjana Tomar | Applied AI Engineer | Mumbai | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-executive-job-in-hyderabad-at-sreemedhas-software-technologies1796973860 | SreeMedhas Software Technologies | Artificial Intelligence (AI) Executive | Hyderabad | 250000-275000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/data-engineer-1-job-in-bangalore-at-jll1796977958 | JLL | Data Engineer 1 | Bangalore | yrs: unread
+- [ ] https://jobicy.com/jobs/161075-technical-support-engineer-8 | Clipboard | Technical Support Engineer | APAC | posted: 2026-12-11 | yrs: none stated
+- [ ] https://internshala.com/job/detail/ai-filmmaking-specialists-job-in-bangalore-at-aydya1796976824 | Aydya | AI Filmmaking Specialists | Bangalore | 300000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-it-trainee-job-at-plumetics-global-llc1796988878 | Plumetics Global LLC | IT Trainee | Work from home | 200000-240000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-manual-qa-tester-job-in-mumbai-at-pentaforce-digital-solutions-pvt-ltd1796975383 | Pentaforce Digital Solutions Pvt. Ltd | Manual QA Tester | Mumbai | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-research-analyst-primary-research-job-in-gurgaon-at-kenovate-solutions1796988023 | Kenovate Solutions | Research Analyst- Primary Research | Gurgaon | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/analyst-sustainable-operations-utility-bills-job-in-haryana-at-jll1796977962 | JLL | Analyst, Sustainable Operations (Utility Bills) | Haryana | yrs: unread
+- [ ] https://internshala.com/job/detail/analyst-sustainable-operations-job-in-haryana-at-jll1796977932 | JLL | Analyst - Sustainable Operations | Haryana | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-data-quality-analyst-job-in-bangalore-at-jll1796978013 | JLL | Data Quality Analyst | Bangalore | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-financial-data-analyst-job-in-bangalore-at-moodys1796977903 | Moody's | Financial Data Analyst | Bangalore | yrs: unread
+
 ## Processed
