@@ -544,4 +544,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobicy.com/jobs/168499-people-systems-payroll-analyst | Carrot | People Systems & Payroll Analyst | Anywhere | posted: 2026-12-11 | yrs: 3-5
 - [ ] https://internshala.com/job/detail/fresher-engineer-application-developmentpython-job-in-bangalore-at-colt-technology-services1797021070 | Colt Technology Services | Engineer, Application Development(Python) | Bangalore | yrs: unread
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580 | Salesforce | Software Engineering AMTS | 2 Locations | posted: 2026-12-12 | yrs: none stated
+
 ## Processed
