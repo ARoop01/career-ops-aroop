@@ -1,0 +1,38 @@
+{
+ "https://internshala.com/job/detail/fresher-engineer-application-developmentpython-job-in-bangalore-at-colt-technology-services1797021070": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Colt (telecom MNC), Gurgaon/Bangalore hybrid, RPA/automation engineer (Job ID 37104). Python with Pandas/NumPy, Flask/FastAPI APIs and SQL match your projects; gaps are Selenium, Oracle stored procedures, VB macros and RPA. Internshala tags it fresher, but Colt's text calls it an experienced role that oversees juniors, so expect a stretch. Confirm on Colt's careers site.",
+  "how_to_apply": "Search Job ID 37104 on Colt's careers site and apply there; Internshala as fallback"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557109196&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 3,
+  "note": "Actually a Senior Support Engineering Manager role: 3+ years plus people management. Not for a fresher.",
+  "how_to_apply": "Skip"
+ },
+ "https://jobicy.com/jobs/168504-software-engineer-19": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 2,
+  "note": "Carrot (US fertility-benefits company), remote. Asks 2+ years of software engineering and leading initiatives end-to-end as DRI. Stretch beyond your experience.",
+  "how_to_apply": "Apply via the Jobicy listing link to Carrot's careers page"
+ }
+}

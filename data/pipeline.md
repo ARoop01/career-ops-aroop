@@ -539,4 +539,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/wai-global/jobs/product-support-catalog-analyst?utm_source=api | WAI Global | Product Support & Catalog Analyst | India | posted: 2026-12-11 | yrs: pref 2+
 - [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-mumbai-at-saffiretech1796999642 | SaffireTech | Software Developer | Mumbai | yrs: unread
 
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557109196&domain=microsoft.com | Microsoft | Technical Support Engineering | India, Maharashtra, Pune | posted: 2026-12-11 | yrs: unread
+- [ ] https://jobicy.com/jobs/168504-software-engineer-19 | Carrot | Software Engineer | Anywhere | posted: 2026-12-11 | yrs: 2+
+- [ ] https://jobicy.com/jobs/168499-people-systems-payroll-analyst | Carrot | People Systems & Payroll Analyst | Anywhere | posted: 2026-12-11 | yrs: 3-5
+- [ ] https://internshala.com/job/detail/fresher-engineer-application-developmentpython-job-in-bangalore-at-colt-technology-services1797021070 | Colt Technology Services | Engineer, Application Development(Python) | Bangalore | yrs: unread
+
 ## Processed
