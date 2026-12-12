@@ -46,5 +46,29 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557113247&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 1,
+  "note": "Microsoft CSS, Hyderabad: Technical Support Engineer owning and troubleshooting customer issues (Commerce/Office 365 experience preferred). Asks a degree plus 1+ year of technical support or IT experience, or equivalent. Your CCNA and project work help, but it's a support role with a year's experience asked; stretch, and not your data target.",
+  "how_to_apply": "Apply on Microsoft Careers"
+ },
+ "https://himalayas.app/companies/customertimes/jobs/jr-235315-data-engineer-junior-middle?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 2,
+  "note": "Customertimes (NY-based consulting, 1000+ staff), remote India. Data engineer for client data deliveries on Snowflake/Redshift/Databricks; typically 2 years' experience plus pharma data knowledge; shift is 4:00 AM-1:00 PM EST (about 2:30 PM-11:30 PM IST). Your SQL and Python fit the direction, but the years and domain are gaps.",
+  "how_to_apply": "Apply via the Himalayas listing link to Customertimes' careers page"
  }
 }
