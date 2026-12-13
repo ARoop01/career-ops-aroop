@@ -34,5 +34,41 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://internshala.com/job/detail/full-stack-ai-engineer-job-in-bangalore-at-gilead-sciences-incorporation1797150666": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 2,
+  "note": "Gilead (US biopharma MNC), Bengaluru, 2-11 PM IST shift. Full-stack AI engineer building cloud apps with LLMs/GenAI, leading and mentoring; asks 2+ years in full-stack or AI engineering (0+ only with a Master's). Your React/Node and Claude API projects match the stack, but the experience bar and lead duties make it a long shot. Confirm on Gilead's careers site.",
+  "how_to_apply": "Search 'Full Stack AI Engineer' Bengaluru on Gilead's careers site; Internshala as fallback"
+ },
+ "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": "",
+  "note": "Canonical (Ubuntu), remote anywhere in APAC time zones; the team hires senior, junior and entry-level. Wants professional development experience in Go, Python, C or C++, Linux system fundamentals (cgroups, namespaces), and an exceptional academic record; twice-yearly travel. Your Python helps; Go, containers and Linux internals are gaps.",
+  "how_to_apply": "Apply on Canonical's careers page (linked from the Jobicy listing)"
+ },
+ "https://jobicy.com/jobs/161693-finops-data-engineer": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": "",
+  "note": "Supabase, fully remote. Hands-on FinOps data engineer: AWS/GCP billing, dbt/BigQuery, forecasting, Terraform; wants prior FinOps/cloud-cost data experience. Data direction fits you, but this is an experienced-hire role. Long shot.",
+  "how_to_apply": "Apply on Supabase's careers page (linked from the Jobicy listing)"
  }
 }

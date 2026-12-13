@@ -561,4 +561,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-ai-engineer-job-in-delhi-at-stirring-minds1797139752 | Stirring Minds | AI Engineer | Delhi | 240000-300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/remote-framer-developer-job-at-maayasthra1797139694 | Maayasthra | Framer Developer | Work from home | 500000-900000 INR | yrs: unread
 
+- [ ] https://internshala.com/job/detail/full-stack-ai-engineer-job-in-bangalore-at-gilead-sciences-incorporation1797150666 | Gilead Sciences Incorporation | Full Stack AI Engineer | Bangalore | yrs: unread
+- [ ] https://jobicy.com/jobs/161693-finops-data-engineer | Supabase | FinOps Data Engineer | Anywhere | posted: 2026-12-13 | yrs: none stated
+- [ ] https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers | Canonical | Go (Golang) Software Engineer, Developer Tooling and Containers | APAC | posted: 2026-12-13 | yrs: none stated
+- [ ] https://jobicy.com/jobs/150364-software-engineer-python-container-images | Canonical | Software Engineer - Python - Container Images | APAC, EMEA, LATAM, Canada, USA | posted: 2026-12-13 | yrs: none stated
+- [ ] https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu | Canonical | Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU | APAC, LATAM, Canada, China, USA | posted: 2026-12-13 | yrs: none stated
+
 ## Processed
