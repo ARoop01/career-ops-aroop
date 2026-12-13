@@ -70,5 +70,29 @@
   "min_years": "",
   "note": "Supabase, fully remote. Hands-on FinOps data engineer: AWS/GCP billing, dbt/BigQuery, forecasting, Terraform; wants prior FinOps/cloud-cost data experience. Data direction fits you, but this is an experienced-hire role. Long shot.",
   "how_to_apply": "Apply on Supabase's careers page (linked from the Jobicy listing)"
+ },
+ "https://jobicy.com/jobs/168723-software-engineer-spark-apac": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.0,
+  "min_years": "",
+  "note": "Supabase Spark team (APAC remote): wants substantial backend experience and shipped production Rust plus platform/framework work. You have no Rust; experienced-hire role.",
+  "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "Small WordPress-tools startup, remote India. Product role: WordPress plugins and APIs in PHP/MySQL plus React/Next.js dashboards; wants solid WordPress plugin experience. Your React, TypeScript and REST API work fits half; WordPress and PHP are gaps.",
+  "how_to_apply": "Apply via the Himalayas listing link to PrettyWP"
  }
 }

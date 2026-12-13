@@ -567,4 +567,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobicy.com/jobs/150364-software-engineer-python-container-images | Canonical | Software Engineer - Python - Container Images | APAC, EMEA, LATAM, Canada, USA | posted: 2026-12-13 | yrs: none stated
 - [ ] https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu | Canonical | Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU | APAC, LATAM, Canada, China, USA | posted: 2026-12-13 | yrs: none stated
 
+- [ ] https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/specialist-software-engineering?utm_source=api | Vivantify Technology Solutions India Pvt. Ltd. | Specialist - Software Engineering | India | posted: 2026-12-13 | yrs: 5-7
+- [ ] https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer?utm_source=api | PrettyWP | WordPress and React Developer | India | posted: 2026-12-13 | yrs: none stated
+- [ ] https://himalayas.app/companies/infotechtion/jobs/net-and-azure-developer?utm_source=api | Infotechtion | .NET and Azure Developer | India | posted: 2026-12-13 | yrs: unread
+- [ ] https://jobicy.com/jobs/168723-software-engineer-spark-apac | Supabase | Software Engineer - Spark (APAC) | APAC | posted: 2026-12-13 | yrs: none stated
+
 ## Processed
