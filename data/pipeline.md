@@ -557,4 +557,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | GitLab | Intermediate Backend Engineer | Anywhere in the World | posted: 2026-12-12 | yrs: none stated
 - [ ] https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai?utm_source=api | Babel Audio | Tamil Conversation Partner (AI Training) - தமிழில் குழு உரையாடல் ஒலிப்பதிவு (AI- | Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, India, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States | posted: 2026-12-13 | yrs: none stated
 
+- [ ] https://himalayas.app/companies/infotechtion/jobs/jr-qa-testing-engineer?utm_source=api | Infotechtion | Jr QA/Testing Engineer | India | posted: 2026-12-13 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-ai-engineer-job-in-delhi-at-stirring-minds1797139752 | Stirring Minds | AI Engineer | Delhi | 240000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-framer-developer-job-at-maayasthra1797139694 | Maayasthra | Framer Developer | Work from home | 500000-900000 INR | yrs: unread
+
 ## Processed
