@@ -553,4 +553,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/customertimes/jobs/jr-235315-data-engineer-junior-middle?utm_source=api | Customertimes | JR-235315 Data Engineer Junior/Middle | India | posted: 2026-12-12 | yrs: 2+
 - [ ] https://internshala.com/job/detail/artificial-intelligence-ai-executive-job-in-mumbai-at-troid-fire-solutions-private-limited1797082860 | Troid Fire Solutions Private Limited | Artificial Intelligence (AI) Executive | Mumbai | 360000-420000 INR | yrs: unread
 
+- [ ] https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan | ASSPL - Karnataka | Business Analyst Support, IES Titan | Bengaluru, Karnataka, IND | posted: 2026-12-11 | yrs: unread
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | GitLab | Intermediate Backend Engineer | Anywhere in the World | posted: 2026-12-12 | yrs: none stated
+- [ ] https://himalayas.app/companies/babel-audio/jobs/tamil-conversation-partner-ai-training-ai?utm_source=api | Babel Audio | Tamil Conversation Partner (AI Training) - தமிழில் குழு உரையாடல் ஒலிப்பதிவு (AI- | Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, India, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States | posted: 2026-12-13 | yrs: none stated
+
 ## Processed
