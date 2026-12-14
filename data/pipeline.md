@@ -595,4 +595,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/associate-wordpress-developer-job-in-pune-at-the-tiny-monkey1797233416 | The Tiny Monkey | Associate WordPress Developer | Pune | 200000-300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-junior-front-end-developer-job-in-mumbai-at-zedex-info-private-limited1797229791 | Zedex Info Private Limited | Junior Front End Developer | Mumbai | 200000-300000 INR | yrs: unread
 
+- [ ] https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp | ADCI HYD 13 SEZ | Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp | Hyderabad, Telangana, IND | posted: 2026-12-13 | yrs: unread
+- [ ] https://himalayas.app/companies/infracloud/jobs/spark-developer?utm_source=api | InfraCloud | Spark Developer | India | posted: 2026-12-14 | yrs: none stated
+- [ ] https://himalayas.app/companies/openspecimen-krishagni/jobs/quality-analyst-business-analyst?utm_source=api | OpenSpecimen (Krishagni) | Quality analyst / Business analyst | India | posted: 2026-12-14 | yrs: none stated
+- [ ] https://himalayas.app/companies/webengage/jobs/data-engineer?utm_source=api | WebEngage | Data Engineer | India | posted: 2026-12-14 | yrs: 1-3
+- [ ] https://himalayas.app/companies/altisource/jobs/inspections-qc-analyst-granite?utm_source=api | Altisource | Inspections QC Analyst, Granite | India | posted: 2026-12-14 | yrs: none stated
+- [ ] https://internshala.com/job/detail/remote-software-engineer-ai-automation-job-at-docsdocs-technologies1797249340 | DocsDocs Technologies (Los Angeles, United States) | Software Engineer (AI / Automation) | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-ahmedabad-at-stealth-startup1797253391 | Stealth Startup | Software Developer | Ahmedabad | 250000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/growth-analyst-job-in-noida-at-instaastro1797249462 | InstaAstro | Growth Analyst | Noida | 300000-500000 INR | yrs: unread
+
 ## Processed
