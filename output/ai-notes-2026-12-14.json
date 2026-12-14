@@ -1,0 +1,86 @@
+{
+ "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": "",
+  "note": "Clear Demand (US retail pricing software), remote India. ML systems engineer: inference pipelines, classification, embeddings and similarity search, error analysis with precision/recall, SQL and Python, LLM/RAG evaluation. No years stated. Strong overlap with your ML/NLP projects (scikit-learn, TensorFlow, BERT, NLTK/spaCy) and Claude API work; production ML serving and vector DBs are gaps.",
+  "how_to_apply": "Apply via the Himalayas listing link to Clear Demand's careers page"
+ },
+ "https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-livehint1797174190": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "LiveHint.ai (small AI job-search startup), remote, fresher, ₹3-10 LPA. Full-stack web work with React, REST APIs, databases and AI API integration; matches your PulseFlow and FitIT projects. They expect you to study their product before applying.",
+  "how_to_apply": "Explore livehint.ai first, then apply on Internshala"
+ },
+ "https://internshala.com/job/detail/fresher-remote-part-time-junior-full-stack-developer-job-at-thaiyari-global-private-limited1797207360": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 0,
+  "note": "Thaiyari Global (small career-tech firm), remote part-time junior full-stack, ₹2.1-4.6 LPA: HTML/JS pages and MySQL queries. Easy match for your skills but part-time, low pay and not data work.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "GitLab all-remote, Intermediate Backend Engineer on CI/CD pipeline authoring (Ruby on Rails/Go). Post-junior level; you have Node backend projects but no Rails or production experience. Long shot.",
+  "how_to_apply": "Apply on GitLab's careers page (linked from the WWR listing)"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "GitLab all-remote, Intermediate Backend Engineer on Abuse Engineering (sign-up verification, spam prevention). Post-junior level in Rails/Go; long shot.",
+  "how_to_apply": "Apply on GitLab's careers page (linked from the WWR listing)"
+ },
+ "https://himalayas.app/companies/iclanz/jobs/guidewire-developer?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Staffing post for a Guidewire InsuranceNow/PolicyCenter consultant, immediate joiners; specialist insurance-platform skills you don't have.",
+  "how_to_apply": "Skip"
+ },
+ "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Upstart (US lending) Developer Platform team; staff work across US and Canada cities, so not open from India in practice.",
+  "how_to_apply": "Skip"
+ }
+}

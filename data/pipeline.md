@@ -572,4 +572,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/infotechtion/jobs/net-and-azure-developer?utm_source=api | Infotechtion | .NET and Azure Developer | India | posted: 2026-12-13 | yrs: unread
 - [ ] https://jobicy.com/jobs/168723-software-engineer-spark-apac | Supabase | Software Engineer - Spark (APAC) | APAC | posted: 2026-12-13 | yrs: none stated
 
+- [ ] https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs | Upstart | Software Engineer, Developer Platform | Anywhere in the World | posted: 2026-12-13 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs | Upstart | Software Engineer, Delivery | Anywhere in the World | posted: 2026-12-13 | yrs: 3+
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | GitLab | Intermediate Backend Engineer, Pipeline Authoring | Anywhere in the World | posted: 2026-12-13 | yrs: none stated
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs | GitLab | Intermediate Backend Engineer, Abuse Engineering | Anywhere in the World | posted: 2026-12-13 | yrs: none stated
+- [ ] https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems?utm_source=api | Clear Demand | Machine Learning Engineer - ML Systems | India | posted: 2026-12-14 | yrs: none stated
+- [ ] https://himalayas.app/companies/iclanz/jobs/guidewire-developer?utm_source=api | Iclanz | Guidewire Developer | India | posted: 2026-12-14 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-livehint1797174190 | LiveHint | Full Stack Developer | Work from home | 300000-1000000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-junior-full-stack-developer-job-at-thaiyari-global-private-limited1797207360 | Thaiyari Global Private Limited | Junior Full Stack Developer | Work from home | 210000-460000 INR | yrs: unread
+
 ## Processed
