@@ -82,5 +82,53 @@
   "min_years": "",
   "note": "Upstart (US lending) Developer Platform team; staff work across US and Canada cities, so not open from India in practice.",
   "how_to_apply": "Skip"
+ },
+ "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": 0,
+  "note": "Binance Accelerator Program (Tech Seeds 2026): 6-month full-time paid internship, remote/WFH in APAC, building LLM agent workflows, retrieval, tool use, evals and backend APIs. Open to 2026/2027 graduates (text says current students; it also invites recent graduates). Your FitIT Claude API project, NLP/BERT work and Python backend fit the bonus list well. It is an internship, not a full-time job, and a crypto company.",
+  "how_to_apply": "Apply on Binance's careers page (linked from the Jobicy listing)"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557044890&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 2,
+  "note": "Microsoft Hyderabad Software Engineer (DRI and on-call duties); asks 2+ years of professional development. Above your level.",
+  "how_to_apply": "Apply on Microsoft Careers"
+ },
+ "https://jobicy.com/jobs/168883-software-engineer-turso": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.0,
+  "min_years": "",
+  "note": "Supabase Turso core database team: wants people who have written databases, in Rust. Experienced specialist role.",
+  "how_to_apply": "Skip"
+ },
+ "https://internshala.com/job/detail/fresher-remote-part-time-python-developer-job-at-thaiyari-global-private-limited1797234051": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 0,
+  "note": "Thaiyari Global (small career-tech firm), remote part-time Python developer, ₹2.1-4.6 LPA: Python features, scripts and HTML pages. Easy fit for your Python, but part-time, low pay and not data work.",
+  "how_to_apply": "Apply on Internshala"
  }
 }

@@ -583,4 +583,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.ibm.com/careers/JobDetail?jobId=149069 | IBM | Security Consultant-AI-Driven Threat Management | MUMBAI, IN | posted: 2026-12-14 | yrs: unread
 
+- [ ] https://www.google.com/about/careers/applications/jobs/results/132583983966757574-ai-strategist-people-operations | Google | AI Strategist, People Operations | Hyderabad, Telangana, India | posted: 2026-12-14 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=146325 | IBM | Confluent - IT Support Engineer | Bangalore, IN · Remote | posted: 2026-12-14 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557044890&domain=microsoft.com | Microsoft | Software Engineer | India, Telangana, Hyderabad | posted: 2026-12-14 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-full-stack-developer-job-in-chennai-at-rickshesh-manchanda1797232401 | Rickshesh Manchanda | Full Stack Developer | Chennai | 500000-550000 INR | yrs: unread
+- [ ] https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure | Supabase | Software Engineer - AI Tooling Infrastructure | Anywhere | posted: 2026-12-14 | yrs: 5+
+- [ ] https://jobicy.com/jobs/168883-software-engineer-turso | Supabase | Software Engineer - Turso | Anywhere | posted: 2026-12-14 | yrs: none stated
+- [ ] https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer | Binance | Binance Accelerator Program - Applied AI Application Engineer | APAC | posted: 2026-12-14 | yrs: none stated
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-mumbai-at-moviix-ai-tales-llp1797235239 | Moviix AI Tales LLP | Full Stack Developer | Mumbai | 900000-1500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-python-developer-job-at-thaiyari-global-private-limited1797234051 | Thaiyari Global Private Limited | Python Developer | Work from home | 210000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/associate-wordpress-developer-job-in-pune-at-the-tiny-monkey1797233416 | The Tiny Monkey | Associate WordPress Developer | Pune | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-junior-front-end-developer-job-in-mumbai-at-zedex-info-private-limited1797229791 | Zedex Info Private Limited | Junior Front End Developer | Mumbai | 200000-300000 INR | yrs: unread
+
 ## Processed
