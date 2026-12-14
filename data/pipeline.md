@@ -581,4 +581,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-livehint1797174190 | LiveHint | Full Stack Developer | Work from home | 300000-1000000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-remote-part-time-junior-full-stack-developer-job-at-thaiyari-global-private-limited1797207360 | Thaiyari Global Private Limited | Junior Full Stack Developer | Work from home | 210000-460000 INR | yrs: unread
 
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=149069 | IBM | Security Consultant-AI-Driven Threat Management | MUMBAI, IN | posted: 2026-12-14 | yrs: unread
+
 ## Processed
