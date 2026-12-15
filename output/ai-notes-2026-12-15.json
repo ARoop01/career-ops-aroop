@@ -1,0 +1,26 @@
+{
+ "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 1,
+  "note": "Appetiser Apps (Australian app agency), remote worldwide, AUD 420-600/month (low). Junior full-stack web and mobile work; asks at least 1 year of post-graduate work experience. Your React/Node and React Native projects fit the stack, but the experience bar and pay are weak.",
+  "how_to_apply": "Apply via the Himalayas listing link to Appetiser's careers page"
+ },
+ "https://himalayas.app/companies/hire-hangar/jobs/windows-endpoint-security-developer-5490244465?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Recruiter post: Windows kernel driver and endpoint security developer (C/C++, WDM/KMDF), US time zones, prior remote and EDR/AV experience required. Not a fit.",
+  "how_to_apply": "Skip"
+ }
+}

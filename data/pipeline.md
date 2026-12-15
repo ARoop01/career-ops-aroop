@@ -604,4 +604,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-ahmedabad-at-stealth-startup1797253391 | Stealth Startup | Software Developer | Ahmedabad | 250000-300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/growth-analyst-job-in-noida-at-instaastro1797249462 | InstaAstro | Growth Analyst | Noida | 300000-500000 INR | yrs: unread
 
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557075039&domain=microsoft.com | Microsoft | Technical Support Advisory | India, Maharashtra, Pune | posted: 2026-12-14 | yrs: unread
+- [ ] https://himalayas.app/companies/hire-hangar/jobs/windows-endpoint-security-developer-5490244465?utm_source=api | Hire Hangar | Windows Endpoint Security Developer | Egypt, India, South Africa | posted: 2026-12-15 | yrs: none stated
+- [ ] https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api | Appetiser Apps | Junior Full-Stack Developer | Remote (worldwide) | posted: 2026-12-15 | yrs: 1+
+- [ ] https://himalayas.app/companies/kittyspout/jobs/ai-ugc-ad-editor-dtc?utm_source=api | KittySpout | AI UGC Ad Editor - DTC | India, Pakistan, Philippines, Poland, Romania, Ukraine | posted: 2026-12-14 | yrs: none stated
+- [ ] https://internshala.com/job/detail/it-support-executive-system-administrator-job-in-panchkula-at-arete-technologies-india-private-limited1797264791 | Arete Technologies India Private Limited | IT Support Executive (System Administrator) | Panchkula | 220000-250000 INR | yrs: unread
+
 ## Processed
