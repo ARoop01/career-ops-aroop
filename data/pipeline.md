@@ -613,4 +613,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api | Outsourced Pro Global | Full-Stack AI Engineer (React + NestJS) - INDIA | India | posted: 2026-12-15 | yrs: pref 3-5
 - [ ] https://internshala.com/job/detail/fresher-ai-stem-engineers-job-in-hyderabad-at-stemx1797313281 | STEMx | AI & STEM Engineers | Hyderabad | 250000-252000 INR | yrs: unread
 
+- [ ] https://jobs.smartrecruiters.com/swiggy/6000000001651880-legal-analyst | Swiggy | Legal Analyst | Bengaluru, India | posted: 2026-12-15 | yrs: pref 0-2
+- [ ] https://www.google.com/about/careers/applications/jobs/results/124929802489471686-cyber-security-and-applied-ai-engineering-analyst-chrome-platform-security | Google | Cyber Security and Applied AI Engineering Analyst, Chrome Platform Security | Hyderabad, Telangana, India | posted: 2026-12-15 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer | Google | Cloud Web Application Engineer | Bengaluru, Karnataka, India; Gurugram, Haryana, India | posted: 2026-12-15 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557138498&domain=microsoft.com | Microsoft | Software Engineer | India, Karnataka, Bangalore | posted: 2026-12-15 | yrs: unread
+- [ ] https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api | Arkscale Ventures | Launch your own AI product: monthly allowance from day one + profit share | Remote (worldwide) | posted: 2026-12-15 | yrs: none stated
+- [ ] https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-omnepat-enterprises-private-limited1797334056 | Omnepat Enterprises Private Limited | Business Analyst | Work from home | 600000-1300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/nodejs-developer-job-in-multiple-locations-at-lattice-innovations-private-limited1797330661 | Lattice Innovations Private Limited | Node.js Developer | Delhi | 400000-500000 INR | yrs: unread
+
 ## Processed

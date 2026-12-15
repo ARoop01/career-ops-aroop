@@ -34,5 +34,65 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-omnepat-enterprises-private-limited1797334056": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "output/cv/Aroop_Pradhan_Zevana_BA.pdf",
+  "fit": 4.0,
+  "min_years": 0,
+  "note": "Zevana (Omnepat Enterprises), D2C jewellery e-commerce, founder's-office business analyst; remote, freshers welcome, ₹6-13 LPA with health and life insurance. Work is data cleaning and validation, Excel pivots and charts, KPI tracking, dashboards and stakeholder reports. Direct fit for your data-analyst profile (Excel, SQL, Python, Power BI); a young small company, so check stability before accepting.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": 2,
+  "note": "Google Cloud web application engineer (Bengaluru/Gurugram/Hyderabad); asks 2 years of software development (1 with an advanced degree), Angular/Java/Python and agentic frameworks preferred. Above your level.",
+  "how_to_apply": "Apply on Google Careers"
+ },
+ "https://apply.careers.microsoft.com/careers?pid=1970393557138498&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 3,
+  "note": "Actually a Senior Software Engineer role (CSX Engineering) asking 3+ years of commercial software and cloud experience. Not for a fresher.",
+  "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Not a job: a venture-builder offer for founders who already have an AI product with real users, on a contractor basis. Skip.",
+  "how_to_apply": "Skip"
+ },
+ "https://jobs.smartrecruiters.com/swiggy/6000000001651880-legal-analyst": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 0,
+  "note": "Swiggy legal analyst handling law-enforcement notices and litigation support; needs a legal/para-legal background. Not a tech role.",
+  "how_to_apply": "Skip"
  }
 }
