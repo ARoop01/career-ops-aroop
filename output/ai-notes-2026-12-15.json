@@ -22,5 +22,17 @@
   "min_years": "",
   "note": "Recruiter post: Windows kernel driver and endpoint security developer (C/C++, WDM/KMDF), US time zones, prior remote and EDR/AV experience required. Not a fit.",
   "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api": {
+  "fit": 1.0,
+  "min_years": 3,
+  "note": "Asks 3-5 years of full-stack experience (TypeScript, React/Next.js, NestJS, PostgreSQL) plus shipped LLM features; Sydney-hours shift. Above your level.",
+  "how_to_apply": "Skip",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
  }
 }

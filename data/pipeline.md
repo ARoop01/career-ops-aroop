@@ -610,4 +610,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/kittyspout/jobs/ai-ugc-ad-editor-dtc?utm_source=api | KittySpout | AI UGC Ad Editor - DTC | India, Pakistan, Philippines, Poland, Romania, Ukraine | posted: 2026-12-14 | yrs: none stated
 - [ ] https://internshala.com/job/detail/it-support-executive-system-administrator-job-in-panchkula-at-arete-technologies-india-private-limited1797264791 | Arete Technologies India Private Limited | IT Support Executive (System Administrator) | Panchkula | 220000-250000 INR | yrs: unread
 
+- [ ] https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api | Outsourced Pro Global | Full-Stack AI Engineer (React + NestJS) - INDIA | India | posted: 2026-12-15 | yrs: pref 3-5
+- [ ] https://internshala.com/job/detail/fresher-ai-stem-engineers-job-in-hyderabad-at-stemx1797313281 | STEMx | AI & STEM Engineers | Hyderabad | 250000-252000 INR | yrs: unread
+
 ## Processed
