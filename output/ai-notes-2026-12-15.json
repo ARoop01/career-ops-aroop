@@ -94,5 +94,77 @@
   "min_years": 0,
   "note": "Swiggy legal analyst handling law-enforcement notices and litigation support; needs a legal/para-legal background. Not a tech role.",
   "how_to_apply": "Skip"
+ },
+ "https://www.amazon.jobs/en/jobs/10627844/business-analyst-amazon-business-india": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 1,
+  "note": "Amazon Business India (ASSPL) Bengaluru: business analyst tracking metrics, campaign/program performance and reports for execution teams. Skills match your SQL, Excel, Python and Power BI well, but basic quals ask 1+ year of data analytics plus 1+ year of business/operations analysis; your NIC internship is short of that. Worth trying.",
+  "how_to_apply": "Apply on amazon.jobs (job 10627844)"
+ },
+ "https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-vijindra-technologies-opc-private-limited1797334857": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 0,
+  "note": "Vijindra Technologies (one-person company), remote fresher full-stack, ₹2.4-3.6 LPA; the text reads like an internship (frontend, small backend tasks, mobile testing, UI drafts, basic SQL). Easy fit for your React/Node/React Native skills, but very small company and low pay.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://internshala.com/job/detail/remote-ai-automation-business-operations-executive-job-at-siddhant-chawla1797338956": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 1,
+  "note": "Shubh Bhoomi (Delhi real-estate group) remote ops executive: AI tools for research, Google Sheets/Apps Script/n8n automations, WordPress sites and export paperwork; asks about 1 year of experience, ₹2-3 LPA. Not a tech-career role.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 2,
+  "note": "Omnistrate (YC-backed SaaS control plane), remote India front-end engineer; asks 2-5 years of front-end experience. Above your level.",
+  "how_to_apply": "Apply via the Himalayas listing link"
+ },
+ "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "FansAPI (Estonia), contractor support engineer for an OnlyFans data API; Europe/Americas preferred for US time zones, Laravel/PHP. Not a fit.",
+  "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/arcturus-consulting-services/jobs/oracle-supply-chain-planning-cloud-consultant-perficient?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Staffing post for an Oracle Supply Chain Planning Cloud consultant, immediate joiners; specialist skills you don't have.",
+  "how_to_apply": "Skip"
  }
 }

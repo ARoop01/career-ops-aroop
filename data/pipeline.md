@@ -621,4 +621,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-business-analyst-job-at-omnepat-enterprises-private-limited1797334056 | Omnepat Enterprises Private Limited | Business Analyst | Work from home | 600000-1300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/nodejs-developer-job-in-multiple-locations-at-lattice-innovations-private-limited1797330661 | Lattice Innovations Private Limited | Node.js Developer | Delhi | 400000-500000 INR | yrs: unread
 
+- [ ] https://www.amazon.jobs/en/jobs/10627844/business-analyst-amazon-business-india | ASSPL - Karnataka | Business Analyst, Amazon Business India | Bengaluru, Karnataka, IND | posted: 2026-12-14 | yrs: unread
+- [ ] https://www.google.com/about/careers/applications/jobs/results/140649520231785158-cloud-technical-solutions-engineer-networking | Google | Cloud Technical Solutions Engineer, Networking | Bengaluru, Karnataka, India | posted: 2026-12-15 | yrs: unread
+- [ ] https://careers.ibm.com/careers/JobDetail?jobId=148893 | IBM | Full Stack Developer | Bangalore, IN · Hybrid | posted: 2026-12-15 | yrs: unread
+- [ ] https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs | FansAPI | Technical Support Engineer (Laravel/PHP) | Anywhere in the World | posted: 2026-12-15 | yrs: none stated
+- [ ] https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api | Omnistrate | Front End Engineer | India | posted: 2026-12-15 | yrs: 2-5
+- [ ] https://himalayas.app/companies/arcturus-consulting-services/jobs/oracle-supply-chain-planning-cloud-consultant-perficient?utm_source=api | Arcturus Consulting Services | Oracle Supply Chain Planning Cloud Consultant Perficient | India | posted: 2026-12-15 | yrs: none stated
+- [ ] https://internshala.com/job/detail/ai-full-stack-developer-job-in-gurgaon-at-warewe-consultancy-private-limited1797339004 | Warewe Consultancy Private Limited | AI Full Stack Developer | Gurgaon | 360000-480000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-cloud-ai-trainee-job-in-bangalore-at-verve-advisory-private-limited1797338774 | Verve Advisory Private Limited | Cloud AI Trainee | Bangalore | 300000-350000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-vijindra-technologies-opc-private-limited1797334857 | Vijindra Technologies (OPC) Private Limited | Full Stack Developer | Work from home | 240000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-ai-automation-business-operations-executive-job-at-siddhant-chawla1797338956 | SIDDHANT CHAWLA | AI Automation & Business Operations Executive | Work from home | 200000-300000 INR | yrs: unread
+
 ## Processed
