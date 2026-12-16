@@ -635,4 +635,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-associate-ai-engineer-job-at-aaptatt1797395763 | Aaptatt | Associate AI Engineer | Work from home | 240000-360000 INR | yrs: unread
 - [ ] https://jobicy.com/jobs/155385-ai-platform-engineer | Supabase | AI Platform Engineer | Anywhere | posted: 2026-12-16 | yrs: none stated
 
+- [ ] https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-aks-tech1797404805 | AKS Tech | Data Analytics Associate | Work from home | 725000-800000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-part-time-associate-data-scientist-job-at-thaiyari-global-private-limited1797400406 | Thaiyari Global Private Limited | Associate Data Scientist | Work from home | 210000-460000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/business-analyst-job-in-gurgaon-at-fin-maverick1797406129 | Fin Maverick | Business Analyst | Gurgaon | 400000-500000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-full-stack-developer-job-at-ost-placement-search-private-limited1797400469 | OST Placement Search Private Limited | Junior Full Stack Developer | Work from home | 396000-432000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-unity-vr-developer-hands-physics-job-at-dgvr-studios1797416642 | DGVR Studios (Sheffield, United Kingdom) | Junior Unity VR Developer, Hands & Physics | Work from home | yrs: unread
+- [ ] https://internshala.com/job/detail/php-developer-job-in-chennai-at-ninos-it-solution1797407056 | Ninos IT Solution | PHP Developer | Chennai | 280000-400000 INR | yrs: unread
+
 ## Processed

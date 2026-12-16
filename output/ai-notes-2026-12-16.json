@@ -22,5 +22,53 @@
   "min_years": 0,
   "note": "Aaptatt (cloud/DevOps services firm, about 4 years old), remote, fresher with full training, ₹2.4-3.6 LPA. Business-systems role: requirements, low-code workflow automation, reports and dashboards, AI tools. Uses your SQL, Python, data analysis and prompt skills; mostly low-code and modest pay.",
   "how_to_apply": "Apply on Internshala"
+ },
+ "https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-aks-tech1797404805": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "output/cv/Aroop_Pradhan_AKS_Data_Analytics.pdf",
+  "fit": 4.0,
+  "min_years": 0,
+  "note": "AKS Tech (IT services/consulting), remote, freshers, ₹7.25-8 LPA. Data analytics: Python, SQL, Excel, Tableau and Power BI dashboards, data models and insights. Skills list is a near-exact match for your CV. The description is generic and the company little-known, so check AKS Tech's website and reviews before sharing documents.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://internshala.com/job/detail/fresher-remote-part-time-associate-data-scientist-job-at-thaiyari-global-private-limited1797400406": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Thaiyari Global (small career-tech firm), remote part-time associate data scientist, ₹2.1-4.6 LPA: SQL extraction, Python cleaning/EDA, ML model evaluation, visualisations. Good skills match for your data/ML work; part-time and low pay.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://internshala.com/job/detail/fresher-remote-junior-full-stack-developer-job-at-ost-placement-search-private-limited1797400469": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "OST Placement Search (boutique recruiter), remote junior full-stack, freshers, ₹3.96-4.32 LPA: React/JS front end, Python or Node back end, APIs and tests. Matches your full-stack projects; not your data target.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://internshala.com/job/detail/fresher-remote-junior-unity-vr-developer-hands-physics-job-at-dgvr-studios1797416642": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 0,
+  "note": "New UK VR game studio: Unity VR contract at US$200-225/month, needs your own Meta Quest, 6-day week, unpaid test. Not a fit.",
+  "how_to_apply": "Skip"
  }
 }
