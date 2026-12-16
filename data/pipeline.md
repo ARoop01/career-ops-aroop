@@ -632,4 +632,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-vijindra-technologies-opc-private-limited1797334857 | Vijindra Technologies (OPC) Private Limited | Full Stack Developer | Work from home | 240000-360000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/remote-ai-automation-business-operations-executive-job-at-siddhant-chawla1797338956 | SIDDHANT CHAWLA | AI Automation & Business Operations Executive | Work from home | 200000-300000 INR | yrs: unread
 
+- [ ] https://internshala.com/job/detail/fresher-remote-associate-ai-engineer-job-at-aaptatt1797395763 | Aaptatt | Associate AI Engineer | Work from home | 240000-360000 INR | yrs: unread
+- [ ] https://jobicy.com/jobs/155385-ai-platform-engineer | Supabase | AI Platform Engineer | Anywhere | posted: 2026-12-16 | yrs: none stated
+
 ## Processed

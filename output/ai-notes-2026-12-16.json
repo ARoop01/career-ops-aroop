@@ -1,0 +1,26 @@
+{
+ "https://jobicy.com/jobs/155385-ai-platform-engineer": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": "",
+  "note": "Supabase (fully remote) sole engineer building its internal AI agent platform end to end: queues, durable runtime, evals, CI gates, governance. You'd own architecture alone; this is a senior role despite no years stated. Long shot.",
+  "how_to_apply": "Apply on Supabase's careers page (linked from the Jobicy listing)"
+ },
+ "https://internshala.com/job/detail/fresher-remote-associate-ai-engineer-job-at-aaptatt1797395763": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.0,
+  "min_years": 0,
+  "note": "Aaptatt (cloud/DevOps services firm, about 4 years old), remote, fresher with full training, ₹2.4-3.6 LPA. Business-systems role: requirements, low-code workflow automation, reports and dashboards, AI tools. Uses your SQL, Python, data analysis and prompt skills; mostly low-code and modest pay.",
+  "how_to_apply": "Apply on Internshala"
+ }
+}
