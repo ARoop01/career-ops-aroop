@@ -642,4 +642,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/fresher-remote-junior-unity-vr-developer-hands-physics-job-at-dgvr-studios1797416642 | DGVR Studios (Sheffield, United Kingdom) | Junior Unity VR Developer, Hands & Physics | Work from home | yrs: unread
 - [ ] https://internshala.com/job/detail/php-developer-job-in-chennai-at-ninos-it-solution1797407056 | Ninos IT Solution | PHP Developer | Chennai | 280000-400000 INR | yrs: unread
 
+- [ ] https://internshala.com/job/detail/trainee--electronics-robotics-job-in-hyderabad-at-stmarys-university1797426364 | St.Mary's University | Trainee – Electronics & Robotics | Hyderabad | 500000-1000000 INR | yrs: unread
+
 ## Processed
