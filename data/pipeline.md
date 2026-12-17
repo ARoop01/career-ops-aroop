@@ -653,4 +653,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api | Fusion Consulting | SAC UX Developer / Datasphere Developer | India | posted: 2026-12-17 | yrs: none stated
 - [ ] https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer | Canonical | Ubuntu Linux Kernel Test Engineer | APAC, China | posted: 2026-12-17 | yrs: none stated
 
+- [ ] https://www.amazon.jobs/en/jobs/10631687/business-analyst-delivery-cx-cfx-dex | ASSPL - Karnataka | Business Analyst, Delivery CX, CFX DeX | Bengaluru, Karnataka, IND | posted: 2026-12-16 | yrs: unread
+- [ ] https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss | ADCI HYD 13 SEZ | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad, Telangana, IND | posted: 2026-12-16 | yrs: unread
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557043583&domain=microsoft.com | Microsoft | Software Engineer | India, Telangana, Hyderabad | posted: 2026-12-17 | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-creative-brand-solutions-executive-client-servicing-ai-job-in-mumbai-at-excelsior-organisation1797496337 | Excelsior Organisation | Creative Brand Solutions Executive (Client Servicing & AI) | Mumbai | 240000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/articulate-storyline-developer-job-in-bangalore-at-mypace-learning-private-limited1796208269 | MyPace Learning Private Limited | Articulate Storyline 360 Developer | Bangalore | 270000-360000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/it-support-engineer-job-in-bangalore-at-globussoft-technologies1797491802 | Globussoft Technologies | IT Support Engineer | Bangalore | 300000-400000 INR | yrs: unread
+
 ## Processed

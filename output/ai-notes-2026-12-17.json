@@ -82,5 +82,29 @@
   "min_years": "",
   "note": "Experienced SAP Analytics Cloud / Datasphere developer; specialist SAP skills you don't have.",
   "how_to_apply": "Skip"
+ },
+ "https://www.amazon.jobs/en/jobs/10631687/business-analyst-delivery-cx-cfx-dex": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.5,
+  "min_years": 2,
+  "note": "Amazon Delivery CX (DeX) Bengaluru business analyst: dashboards, KPIs, root-cause analysis with SQL/Excel. Skills match your data work, but basic quals ask 2+ years of data analytics plus 2+ years of business analysis. Stretch.",
+  "how_to_apply": "Apply on amazon.jobs (job 10631687)"
+ },
+ "https://www.amazon.jobs/en/jobs/10615126/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 3,
+  "note": "Amazon ISS SDE (GenAI seller tools), Hyderabad: asks 3+ years of professional software development. Not for a fresher.",
+  "how_to_apply": "Skip"
  }
 }
