@@ -1,0 +1,50 @@
+{
+ "https://apply.careers.microsoft.com/careers?pid=1970393557027218&domain=microsoft.com": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": "",
+  "note": "Microsoft CSS Technical Support Engineer (UEX), India: 3+ years of support/IT, or a degree plus strong hands-on Remote Desktop Services, VMware, Citrix, PowerShell, WVD and FSLogix. You don't have that Windows-infrastructure experience. Long shot.",
+  "how_to_apply": "Apply on Microsoft Careers"
+ },
+ "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "Newsweek (listed as QA Engineer, but the text is a Frontend Software Engineer, React/Next.js/TypeScript) for its publishing sites, remote India. Wants strong professional production React/Next.js experience; your React/TypeScript projects fit the stack but not the experience bar.",
+  "how_to_apply": "Apply via the Himalayas listing link to Newsweek's careers page"
+ },
+ "https://himalayas.app/companies/terac/jobs/video-annotators-paid-task-on-ai-training-data?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.0,
+  "min_years": "",
+  "note": "Terac paid research task: label video clips for AI training data at $32/hour, gig work with no guaranteed hours. Fine for side income, not a career job.",
+  "how_to_apply": "Apply via the Himalayas listing link if you want side income"
+ },
+ "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-hindi-language-expertise?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 2,
+  "note": "Freelance AI-video evaluation for people with 2+ years in film, theatre, acting or animation, $18/hour, no guaranteed hours. Not your background.",
+  "how_to_apply": "Skip"
+ }
+}

@@ -644,4 +644,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://internshala.com/job/detail/trainee--electronics-robotics-job-in-hyderabad-at-stmarys-university1797426364 | St.Mary's University | Trainee – Electronics & Robotics | Hyderabad | 500000-1000000 INR | yrs: unread
 
+- [ ] https://apply.careers.microsoft.com/careers?pid=1970393557027218&domain=microsoft.com | Microsoft | Technical Support Engineer - UEX | India, Multiple Locations, Multiple Locations | posted: 2026-12-16 | yrs: unread
+- [ ] https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api | Newsweek | QA Engineer | India | posted: 2026-12-17 | yrs: none stated
+- [ ] https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-hindi-language-expertise?utm_source=api | Volga Partners | AI Performance Evaluator, Film, Theatre & Animation / Hindi Language Expertise | India | posted: 2026-12-17 | yrs: 2+
+- [ ] https://himalayas.app/companies/terac/jobs/video-annotators-paid-task-on-ai-training-data?utm_source=api | Terac | Video Annotators: Paid Task On AI Training Data | India | posted: 2026-12-17 | yrs: none stated
+
 ## Processed
