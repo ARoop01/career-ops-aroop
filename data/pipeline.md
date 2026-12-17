@@ -660,4 +660,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/articulate-storyline-developer-job-in-bangalore-at-mypace-learning-private-limited1796208269 | MyPace Learning Private Limited | Articulate Storyline 360 Developer | Bangalore | 270000-360000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/it-support-engineer-job-in-bangalore-at-globussoft-technologies1797491802 | Globussoft Technologies | IT Support Engineer | Bangalore | 300000-400000 INR | yrs: unread
 
+- [ ] https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs | Lunavia | AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses | Anywhere in the World | posted: 2026-12-17 | yrs: none stated
+- [ ] https://internshala.com/job/detail/remote-management-trainee-demand-generation-job-at-hidani-tech1797511743 | Hidani Tech | Management Trainee (Demand Generation) | Work from home | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-remote-computer-vision-executive-job-at-vision-software-solutions1797509604 | Vision Software Solutions | Computer Vision Executive | Work from home | 200000-1200000 INR | yrs: unread
+
 ## Processed
