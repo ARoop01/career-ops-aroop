@@ -649,4 +649,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-hindi-language-expertise?utm_source=api | Volga Partners | AI Performance Evaluator, Film, Theatre & Animation / Hindi Language Expertise | India | posted: 2026-12-17 | yrs: 2+
 - [ ] https://himalayas.app/companies/terac/jobs/video-annotators-paid-task-on-ai-training-data?utm_source=api | Terac | Video Annotators: Paid Task On AI Training Data | India | posted: 2026-12-17 | yrs: none stated
 
+- [ ] https://internshala.com/job/detail/fresher-remote-junior-data-analytics-associate-job-at-hbspl1797483513 | HBSPL | Junior Data Analytics Associate | Work from home | 300000-700000 INR | yrs: unread
+- [ ] https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api | Fusion Consulting | SAC UX Developer / Datasphere Developer | India | posted: 2026-12-17 | yrs: none stated
+- [ ] https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer | Canonical | Ubuntu Linux Kernel Test Engineer | APAC, China | posted: 2026-12-17 | yrs: none stated
+
 ## Processed

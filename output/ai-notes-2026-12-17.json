@@ -46,5 +46,41 @@
   "min_years": 2,
   "note": "Freelance AI-video evaluation for people with 2+ years in film, theatre, acting or animation, $18/hour, no guaranteed hours. Not your background.",
   "how_to_apply": "Skip"
+ },
+ "https://internshala.com/job/detail/fresher-remote-junior-data-analytics-associate-job-at-hbspl1797483513": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": 0.5,
+  "note": "HBSPL (Hirelyz Business Solutions, Bengaluru IT/staffing firm, 10+ years), remote junior data analyst, ₹3-7 LPA with health and life insurance. Clean/validate data, Excel/SQL/Python analysis, Power BI/Tableau dashboards: a direct match for your skills. Prefers 6 months-1 year of analytics experience; your NIC data internship (May-Aug 2025) partly covers it. As a staffing firm, the actual client may differ.",
+  "how_to_apply": "Apply on Internshala"
+ },
+ "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 2.0,
+  "min_years": "",
+  "note": "Canonical kernel test engineer, remote APAC: Python test frameworks for Linux kernels (LTP, kselftest, stress, fuzzing), Linux sysadmin. Wants significant Python and kernel-testing experience; your Python helps, kernel internals are a gap.",
+  "how_to_apply": "Apply on Canonical's careers page (linked from the Jobicy listing)"
+ },
+ "https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.0,
+  "min_years": "",
+  "note": "Experienced SAP Analytics Cloud / Datasphere developer; specialist SAP skills you don't have.",
+  "how_to_apply": "Skip"
  }
 }
