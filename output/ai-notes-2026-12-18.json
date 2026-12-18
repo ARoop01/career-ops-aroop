@@ -34,5 +34,41 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 3.5,
+  "min_years": "",
+  "note": "Paytm, Noida (your top city), AI-native product manager in its Product Pool: prototype ideas with AI coding tools, run agents for metrics and feedback triage, analyse your own data, set human-review rules in a regulated payments business. No years stated. Must-haves are daily LLM/agent use, one working prototype built with AI tools (demo link) and one automated workflow with a measured result; your FitIT Claude API app and data work support this, but it's a PM role rather than analytics and PM hires usually expect some experience.",
+  "how_to_apply": "Apply on Paytm's Lever page; include a demo link to a project"
+ },
+ "https://jobs.ashbyhq.com/thoughtworks/22a59aeb-f442-4b42-9c81-bf67333bdb61": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 2,
+  "note": "Thoughtworks Consultant Developer in Xi'an, China (remote within China); asks 2+ years. Not open to you.",
+  "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/summa-linguae-technologies/jobs/ai-video-performance-quality-evaluators?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": 2,
+  "note": "Short freelance project (17-31 Dec) evaluating AI-generated video, for people with 2+ years in film, theatre, acting or animation. Not your background.",
+  "how_to_apply": "Skip"
  }
 }

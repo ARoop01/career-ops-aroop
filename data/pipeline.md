@@ -671,4 +671,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones | Udacity | AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC) | APAC, EMEA, Canada, Europe, USA | posted: 2026-12-18 | yrs: 5+
 - [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-chandigarh-at-embolo-technologies-private-limited1797570773 | Embolo Technologies Private Limited | Software Developer | Chandigarh | 300000-420000 INR | yrs: unread
 
+- [ ] https://jobs.ashbyhq.com/thoughtworks/22a59aeb-f442-4b42-9c81-bf67333bdb61 | Thoughtworks | Consultant Developer | TW Xi'an · Xi'an · China · Remote | posted: 2026-12-18 | yrs: 2+
+- [ ] https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562 | Paytm | Business Analyst / Bangalore / Paytm Money | Bangalore, Karnataka | posted: 2026-12-10 | yrs: 3-4
+- [ ] https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11 | Paytm | Product Management - AI Product | Noida, Uttar Pradesh; Bangalore, Karnataka | posted: 2026-12-18 | yrs: none stated
+- [ ] https://himalayas.app/companies/turnitin-llc/jobs/business-intelligence-analyst-revenue-operations-india-remote-hours-1-9pm-i?utm_source=api | Turnitin, LLC | Business Intelligence Analyst, Revenue Operations (India Remote) - Hours 1-9pm I | India | posted: 2026-12-18 | yrs: 6-8
+- [ ] https://himalayas.app/companies/summa-linguae-technologies/jobs/ai-video-performance-quality-evaluators?utm_source=api | Summa Linguae Technologies | AI Video Performance Quality Evaluators | India | posted: 2026-12-18 | yrs: 2+
+- [ ] https://internshala.com/job/detail/full-stack-developer-job-in-mumbai-at-nexspherein1797594047 | nexsphere.in | Full Stack Developer | Mumbai | 300000-800000 INR | yrs: unread
+
 ## Processed
