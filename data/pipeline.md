@@ -667,4 +667,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api | Canonical | Ubuntu Software Engineer | Remote (worldwide) | posted: 2026-12-18 | yrs: 2-4
 - [ ] https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api | Saks OFF 5TH | Trainee - General Accounting | India | posted: 2026-12-18 | yrs: none stated
 
+- [ ] https://himalayas.app/companies/aries-solutions/jobs/ai-roles-pipeline?utm_source=api | Aries Solutions | AI Roles Pipeline | India | posted: 2026-12-18 | yrs: none stated
+- [ ] https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones | Udacity | AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC) | APAC, EMEA, Canada, Europe, USA | posted: 2026-12-18 | yrs: 5+
+- [ ] https://internshala.com/job/detail/fresher-software-developer-job-in-chandigarh-at-embolo-technologies-private-limited1797570773 | Embolo Technologies Private Limited | Software Developer | Chandigarh | 300000-420000 INR | yrs: unread
+
 ## Processed
