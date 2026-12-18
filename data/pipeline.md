@@ -678,4 +678,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/summa-linguae-technologies/jobs/ai-video-performance-quality-evaluators?utm_source=api | Summa Linguae Technologies | AI Video Performance Quality Evaluators | India | posted: 2026-12-18 | yrs: 2+
 - [ ] https://internshala.com/job/detail/full-stack-developer-job-in-mumbai-at-nexspherein1797594047 | nexsphere.in | Full Stack Developer | Mumbai | 300000-800000 INR | yrs: unread
 
+- [ ] https://himalayas.app/companies/first-advantage/jobs/global-noc-analyst-1031644475?utm_source=api | First Advantage | Global NOC Analyst | India | posted: 2026-12-18 | yrs: none stated
+- [ ] https://internshala.com/job/detail/fresher-artificial-intelligence-ai-trainee-job-in-bangalore-at-aseuro-technologies1797596981 | Aseuro Technologies | Artificial Intelligence (AI) Trainee | Bangalore | 300000-500000 INR | yrs: unread
+
 ## Processed

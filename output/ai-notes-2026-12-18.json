@@ -70,5 +70,17 @@
   "min_years": 2,
   "note": "Short freelance project (17-31 Dec) evaluating AI-generated video, for people with 2+ years in film, theatre, acting or animation. Not your background.",
   "how_to_apply": "Skip"
+ },
+ "https://himalayas.app/companies/first-advantage/jobs/global-noc-analyst-1031644475?utm_source=api": {
+  "fit": 1.5,
+  "min_years": "",
+  "note": "First Advantage (US background-screening company) Global NOC Analyst, India: alert monitoring, cloud deployments, SSL certificates, incident bridges, rotational 24/7 shifts; wants prior NOC/IT operations experience. Your CCNA is relevant, but it's an ops role with night shifts.",
+  "how_to_apply": "Apply via the Himalayas listing link to First Advantage's careers page",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
  }
 }

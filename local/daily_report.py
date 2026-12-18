@@ -63,7 +63,7 @@ def note(role, company):
 
 first_seen, portal = {}, {}
 with open(os.path.join(ROOT, 'data/scan-history.tsv'), newline='') as f:
-    for r in csv.DictReader(f, delimiter='\t'):
+    for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
         if r['status'] == 'added':      # date the job entered the inbox, not an earlier skip
             first_seen.setdefault(r['url'], r['first_seen'])
         portal.setdefault(r['url'], r['portal'])
