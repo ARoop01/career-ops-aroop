@@ -1,0 +1,26 @@
+{
+ "https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 1.5,
+  "min_years": 2,
+  "note": "Canonical Ubuntu Engineering, remote in any time zone: asks 2-4 years of professional software engineering after university, plus significant Rust/Go/Python/C++ and Linux distribution/packaging experience. Above your level.",
+  "how_to_apply": "Apply on Canonical's careers page"
+ },
+ "https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api": {
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": "",
+  "fit": 0.5,
+  "min_years": "",
+  "note": "Accounting trainee at Saks OFF 5TH's India office; the listing gives no duties, and it's a finance role, not tech.",
+  "how_to_apply": "Skip"
+ }
+}

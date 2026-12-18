@@ -664,4 +664,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://internshala.com/job/detail/remote-management-trainee-demand-generation-job-at-hidani-tech1797511743 | Hidani Tech | Management Trainee (Demand Generation) | Work from home | 200000-300000 INR | yrs: unread
 - [ ] https://internshala.com/job/detail/fresher-remote-computer-vision-executive-job-at-vision-software-solutions1797509604 | Vision Software Solutions | Computer Vision Executive | Work from home | 200000-1200000 INR | yrs: unread
 
+- [ ] https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api | Canonical | Ubuntu Software Engineer | Remote (worldwide) | posted: 2026-12-18 | yrs: 2-4
+- [ ] https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api | Saks OFF 5TH | Trainee - General Accounting | India | posted: 2026-12-18 | yrs: none stated
+
 ## Processed
