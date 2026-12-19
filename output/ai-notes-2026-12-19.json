@@ -10,5 +10,41 @@
   "contact": "",
   "contact_url": "",
   "cv_path": ""
+ },
+ "https://jobicy.com/jobs/153449-software-engineer-auth": {
+  "fit": 0.5,
+  "min_years": 4,
+  "note": "Supabase Auth engineer: requires 4+ years shipping Go in production and 2+ years on authentication systems. Too senior for you.",
+  "how_to_apply": "Skip",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api": {
+  "fit": 1.5,
+  "min_years": "",
+  "note": "Aqilea consultant assignment (Jan to Jul 2027, 100% remote, India) building generative-AI image/video workflows. Listed as mid-level to expert; mandatory advanced hands-on ComfyUI and gen-AI image/video work, plus security clearance. Your ML projects don't cover image/video generation.",
+  "how_to_apply": "Apply via the Himalayas listing link to Aqilea; deadline 31 Dec 2026",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
+ },
+ "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api": {
+  "fit": 1.5,
+  "min_years": "",
+  "note": "micro1 remote contractor role: backend expertise used to train AI models. Wants advanced Python and Java, FastAPI/Spring/Django, SQL and NoSQL, Docker and Kubernetes, and team leadership. No year count given, but it reads as senior. Your Python and SQL are relevant; the rest isn't on your CV.",
+  "how_to_apply": "Apply via the Himalayas listing link to micro1",
+  "pitch": "",
+  "hr_email": "",
+  "hr_email_source": "",
+  "contact": "",
+  "contact_url": "",
+  "cv_path": ""
  }
 }
