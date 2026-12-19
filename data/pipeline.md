@@ -689,4 +689,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api | Aqilea | AI Driven Creative Engineer | India | posted: 2026-12-19 | yrs: none stated
 - [ ] https://jobicy.com/jobs/153449-software-engineer-auth | Supabase | Software Engineer - Auth | Anywhere | posted: 2026-12-19 | yrs: 2+
 
+- [ ] https://internshala.com/job/detail/fresher-ai-engineer-job-in-bangalore-at-aignite-technologies1797665968 | Aignite Technologies | AI Engineer | Bangalore | 200000-300000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/remote-full-stack-developer-job-at-pandasdroid-private-limited1797665159 | Pandasdroid Private Limited | Full Stack Developer | Work from home | 300000-420000 INR | yrs: unread
+- [ ] https://internshala.com/job/detail/fresher-associate-software-developer-job-in-pune-at-shree-surveyor1797660129 | Shree Surveyor | Associate Software Developer | Pune | yrs: unread
+
 ## Processed
